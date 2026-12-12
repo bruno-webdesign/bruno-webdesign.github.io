@@ -1,4 +1,4 @@
-import {calculateSelection, campaignIsActive} from './pricing.mjs?v=20261123-bf-mensal';
+import {calculateSelection, campaignIsActive} from './pricing.mjs?v=oferta-perene-20261211';
 
 export const pageUrl = 'https://bruno-webdesign.github.io/servicos/';
 export const pageTitle = 'Criação de sites e identidade visual | Bruno Nascimento';
@@ -65,8 +65,10 @@ export function buildServicesSchema(catalog, {now = Date.now()} = {}) {
           // Base packages only: visitor selections and optional add-ons never enter this graph.
           ...(components.length === 1 ? {price: total.initial || total.monthly, priceCurrency: 'BRL'} : {}),
           priceSpecification: components.length === 1 ? components[0] : components,
-          ...(reduced ? {validFrom: catalog.campaign.starts_at,
-            validThrough: new Date(Date.parse(catalog.campaign.ends_at) - 1).toISOString()} : {}),
+          ...(reduced ? {validFrom: catalog.campaign.starts_at} : {}),
+          ...(reduced && catalog.campaign.ends_at
+            ? {validThrough: new Date(Date.parse(catalog.campaign.ends_at) - 1).toISOString()}
+            : {}),
           itemOffered: {'@type': 'Service', '@id': pageUrl + '#pacote-' + path.id + '-' + option.id,
             name, description: option.description, serviceType: path.short,
             provider: {'@id': personId}, isRelatedTo: {'@id': serviceId(path.id)}}};

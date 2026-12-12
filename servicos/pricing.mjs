@@ -5,7 +5,8 @@ const partsKey = parts => [...parts].sort().join('+');
 
 export function campaignIsActive(catalog, now = Date.now()) {
   const campaign = catalog.campaign;
-  return !!campaign && now >= Date.parse(campaign.starts_at) && now < Date.parse(campaign.ends_at);
+  return !!campaign && now >= Date.parse(campaign.starts_at)
+    && (campaign.ends_at == null || now < Date.parse(campaign.ends_at));
 }
 
 export function partCost(catalog, id, {now = Date.now(), regular = false} = {}) {
@@ -73,4 +74,13 @@ export function calculateSelection(catalog, selection, {now = Date.now(), regula
 export function projectPayments(total) {
   const entry = Math.round(cents(total) / 2);
   return {entry: reais(entry), delivery: reais(cents(total) - entry)};
+}
+
+const installmentCurrency = new Intl.NumberFormat('pt-BR', {style: 'currency', currency: 'BRL'});
+
+export function cardInstallmentLabel(total) {
+  const count = 4;
+  const totalCents = cents(total);
+  const installment = installmentCurrency.format(reais(Math.ceil(totalCents / count)));
+  return `Até ${count}× de ${installment} sem juros`;
 }

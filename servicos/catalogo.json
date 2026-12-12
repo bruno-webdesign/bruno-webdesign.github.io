@@ -17,30 +17,29 @@
             "entrada"
           ],
           "title": "Essencial",
-          "description": "Seus serviços, fotos e contatos em uma página.",
+          "description": "Design exclusivo para apresentar seus serviços, fotos e contatos em uma página.",
           "features": [
             "1 página · até 5 seções",
             "Até 5 serviços",
             "Galeria de fotos",
-            "Template premium",
+            "Design exclusivo",
             "WhatsApp, localização e redes",
             "Computador e celular",
             "Site no ar no seu domínio"
           ],
-          "label": "Black Friday",
           "recommended": false,
           "initial": 479.9,
           "monthly": 0,
           "details": [
             "Um site de 1 página, com até 5 seções.",
-            "Seu site parte de um modelo criado por mim. Adapto as cores, as fontes, as imagens e o conteúdo para apresentar seu negócio.",
+            "Crio um layout exclusivo do zero para a sua marca, com as suas imagens e o seu conteúdo.",
             "Apresentação de até 5 serviços, galeria de fotos e informações de contato.",
             "Botão de WhatsApp, localização e links para suas redes sociais ou uma agenda que você já use.",
             "Versão para computador e celular, preparação básica para buscas, conexão do domínio e publicação do site.",
             "A página reúne seus serviços e contatos. Para distribuir o conteúdo em mais páginas, escolha o Site Sob Medida."
           ],
           "limits": "Limite do site: até 20 fotos no total, incluindo a galeria.",
-          "revisions": 1,
+          "revisions": 3,
           "regular": 989,
           "feature_comparison": [
             {
@@ -56,7 +55,7 @@
               "included": true
             },
             {
-              "text": "Template premium",
+              "text": "Design exclusivo",
               "included": true
             },
             {
@@ -70,10 +69,6 @@
             {
               "text": "Site no ar no seu domínio",
               "included": true
-            },
-            {
-              "text": "Design exclusivo",
-              "included": false
             },
             {
               "text": "Formulário de contato",
@@ -93,31 +88,29 @@
             "site"
           ],
           "title": "Sob Medida",
-          "description": "Até 3 páginas para apresentar sua empresa e seus serviços, com template premium ou design exclusivo.",
+          "description": "Design exclusivo para apresentar sua empresa e seus serviços em até 3 páginas.",
           "features": [
             "Até 3 páginas",
             "Até 5 seções por página",
             "Até 10 serviços",
             "Galeria de fotos",
-            "Template premium",
             "Design exclusivo",
             "WhatsApp e localização no mapa",
             "Formulário de contato",
             "Computador e celular",
             "Site no ar no seu domínio"
           ],
-          "label": "Black Friday",
           "recommended": true,
           "initial": 1690,
           "monthly": 0,
           "details": [
-            "Um site de até 3 páginas, com até 5 seções por página, para computador e celular. Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+            "Crio um layout exclusivo para sua marca, com até 3 páginas e até 5 seções por página, para computador e celular.",
             "Apresentação da empresa, até 10 serviços e galeria de fotos.",
             "WhatsApp, mapa e formulário de contato com até 5 campos. Confiro o envio das mensagens antes da entrega.",
             "Ajustes nos títulos, nas descrições e nas imagens para ajudar nas buscas e no carregamento. Inclui conexão do domínio e publicação."
           ],
           "limits": "Limite do site: até 40 fotos no total, incluindo a galeria.",
-          "revisions": 2,
+          "revisions": 3,
           "feature_comparison": [
             {
               "text": "Até 3 páginas",
@@ -133,10 +126,6 @@
             },
             {
               "text": "Galeria de fotos",
-              "included": true
-            },
-            {
-              "text": "Template premium",
               "included": true
             },
             {
@@ -169,32 +158,30 @@
             "institucional"
           ],
           "title": "Completo",
-          "description": "Apresente até 20 serviços distribuídos em um site de até 8 páginas.",
+          "description": "Design exclusivo com até 8 páginas para apresentar até 20 serviços.",
           "features": [
             "Até 8 páginas",
             "Até 8 seções por página",
             "Até 20 serviços",
             "Galeria de fotos",
-            "Template premium",
             "Design exclusivo",
             "WhatsApp e localização no mapa",
             "Formulário de contato",
             "Computador e celular",
             "Site no ar no seu domínio"
           ],
-          "label": "Black Friday",
           "recommended": false,
           "initial": 2990,
           "monthly": 0,
           "details": [
             "Um site com até 8 páginas e até 8 seções por página, para computador e celular. As páginas podem incluir início, empresa, serviços, galeria e contato.",
-            "Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+            "Crio um layout exclusivo para sua marca, com espaço para organizar um volume maior de conteúdo.",
             "Apresentação de até 20 serviços e galeria com as fotos que você fornecer.",
             "Formulário de contato, botão de WhatsApp, mapa e links para outros canais do seu negócio.",
             "Organização do conteúdo fornecido, preparação para buscas, conexão do domínio e publicação do site."
           ],
           "limits": "Blog, acesso para você editar o site, outro idioma, área com login e conexões com outros sistemas são serviços à parte. Limite do site: até 60 fotos no total, incluindo a galeria.",
-          "revisions": 2,
+          "revisions": 3,
           "feature_comparison": [
             {
               "text": "Até 8 páginas",
@@ -210,10 +197,6 @@
             },
             {
               "text": "Galeria de fotos",
-              "included": true
-            },
-            {
-              "text": "Template premium",
               "included": true
             },
             {
@@ -319,7 +302,7 @@
             "Arquivos do logo em formato vetorial, para ampliar sem perder qualidade, e versões para uso digital."
           ],
           "limits": "Entrega dos arquivos digitais. Impressão, compra de fontes ou imagens e peças extras são orçadas à parte.",
-          "revisions": 2,
+          "revisions": 3,
           "initial": 1290,
           "regular": 1290,
           "monthly": 0
@@ -353,7 +336,7 @@
             "Os modelos para redes sociais são editáveis no Canva. O cartão de visita é uma arte de frente e verso para uma pessoa, em PDF para impressão. A assinatura de e-mail é entregue em arquivo digital para uma pessoa."
           ],
           "limits": "Entrega dos arquivos digitais. Impressão, compra de fontes ou imagens e peças extras são orçadas à parte.",
-          "revisions": 2,
+          "revisions": 3,
           "initial": 2490,
           "regular": 2490,
           "monthly": 0
@@ -388,14 +371,12 @@
             "Até 5 seções por página",
             "Até 10 serviços",
             "Galeria de fotos",
-            "Template premium",
             "Design exclusivo",
             "WhatsApp e localização no mapa",
             "Formulário de contato",
             "Computador e celular",
             "Site no ar no seu domínio"
           ],
-          "label": "Black Friday",
           "recommended": true,
           "initial": 2490,
           "monthly": 0,
@@ -404,13 +385,13 @@
             "Até 2 elementos gráficos exclusivos, como grafismos ou texturas criados para a marca.",
             "Papel timbrado com a identidade visual da empresa.",
             "Arquivos do logo em formato vetorial, para ampliar sem perder qualidade, e versões para uso digital.",
-            "Um site de até 3 páginas, com até 5 seções por página, para computador e celular. Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+            "Um site de até 3 páginas, com até 5 seções por página, para computador e celular. O site tem design exclusivo, criado para a sua marca.",
             "Apresentação de até 10 serviços e galeria de fotos, com WhatsApp, localização no mapa e formulário de até 5 campos.",
             "Aplicação da identidade visual no site, preparação para buscas, conexão do domínio e publicação.",
-            "A proposta indica em que etapas você usa as duas rodadas de ajustes, da aprovação da marca à revisão do site."
+            "A proposta indica em que etapas você usa as três rodadas de ajustes, da aprovação da marca à revisão do site."
           ],
           "limits": "Limite do site: até 40 fotos no total, incluindo a galeria.",
-          "revisions": 2,
+          "revisions": 3,
           "feature_comparison": [
             {
               "text": "Logo principal e até 2 variações",
@@ -450,10 +431,6 @@
             },
             {
               "text": "Galeria de fotos",
-              "included": true
-            },
-            {
-              "text": "Template premium",
               "included": true
             },
             {
@@ -541,14 +518,12 @@
             "Até 8 seções por página",
             "Até 20 serviços",
             "Galeria de fotos",
-            "Template premium",
             "Design exclusivo",
             "WhatsApp e localização no mapa",
             "Formulário de contato",
             "Computador e celular",
             "Site no ar no seu domínio"
           ],
-          "label": "Black Friday",
           "recommended": false,
           "initial": 4490,
           "monthly": 0,
@@ -560,13 +535,13 @@
             "Assinatura de e-mail.",
             "Modelo editável de proposta comercial com até 4 páginas.",
             "Os modelos para redes sociais são editáveis no Canva. O cartão de visita é uma arte de frente e verso para uma pessoa, em PDF para impressão. A assinatura de e-mail é entregue em arquivo digital para uma pessoa.",
-            "Um site de até 8 páginas, com até 8 seções por página, para computador e celular, com até 20 serviços e galeria de fotos. Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+            "Um site de até 8 páginas, com até 8 seções por página, para computador e celular, com até 20 serviços e galeria de fotos. O site tem design exclusivo, criado para a sua marca.",
             "Formulário de contato, WhatsApp, localização no mapa, links para outros canais do negócio, preparação para buscas, conexão do domínio e publicação.",
             "Aplicação da identidade visual no site e nos materiais do pacote.",
-            "A proposta indica em que etapas você usa as duas rodadas de ajustes, da aprovação da marca à revisão do site."
+            "A proposta indica em que etapas você usa as três rodadas de ajustes, da aprovação da marca à revisão do site."
           ],
           "limits": "Os 6 modelos para redes sociais não incluem a produção nem a publicação dos posts. Impressão, redação da proposta, peças extras, compra de fontes ou imagens e serviços mensais ficam à parte. Limite do site: até 60 fotos no total, incluindo a galeria.",
-          "revisions": 2,
+          "revisions": 3,
           "feature_comparison": [
             {
               "text": "Logo principal e até 3 variações",
@@ -622,10 +597,6 @@
             },
             {
               "text": "Galeria de fotos",
-              "included": true
-            },
-            {
-              "text": "Template premium",
               "included": true
             },
             {
@@ -711,7 +682,7 @@
             "Antes de produzir, combinamos os prazos de envio do material, a duração dos Reels e a revisão do lote. A proposta informa as condições da mensalidade promocional."
           ],
           "limits": "Você fornece as fotos e os vídeos. Stories, conteúdo para outras redes, Reels adicionais, anúncios e atendimento de comentários e mensagens são serviços à parte. As 16 publicações são para o feed.",
-          "revisions": 1
+          "revisions": 3
         },
         {
           "id": "anuncios",
@@ -740,7 +711,7 @@
             "A proposta define quando renovamos os anúncios dentro dos limites do plano. Peças além desses limites recebem orçamento separado."
           ],
           "limits": "Você aprova a verba antes da ativação e paga a mídia diretamente à plataforma. Landing page, configuração de medição e novas peças além do escopo são orçadas à parte.",
-          "revisions": 1
+          "revisions": 3
         },
         {
           "id": "seo",
@@ -768,7 +739,7 @@
             "Relatório com dados de buscas e navegação no site e sugestões para os próximos conteúdos."
           ],
           "limits": "Preciso de acesso ao site e de uma forma de editar suas páginas. Refazer o site, comprar links, criar novos modelos de página e fazer correções extensas são serviços à parte. Não há garantia de posição no Google.",
-          "revisions": 1
+          "revisions": 3
         }
       ]
     }
@@ -1044,7 +1015,7 @@
       "name": "Site personalizado",
       "price": 1990,
       "includes": [
-        "Um site de até 3 páginas, com até 5 seções por página, para computador e celular. Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+        "Um site de até 3 páginas, com até 5 seções por página, para computador e celular. O site tem design exclusivo, criado para a sua marca.",
         "Apresentação da empresa, até 10 serviços e galeria de fotos.",
         "WhatsApp, mapa e formulário de contato com até 5 campos. Confiro o envio das mensagens antes da entrega.",
         "Ajustes nos títulos, nas descrições e nas imagens para ajudar nas buscas e no carregamento. Inclui conexão do domínio e publicação."
@@ -1057,7 +1028,7 @@
       "price": 3490,
       "includes": [
         "Um site com até 8 páginas e até 8 seções por página, para computador e celular. As páginas podem incluir início, empresa, serviços, galeria e contato.",
-        "Você pode escolher um Template premium adaptado à sua marca ou um Design exclusivo.",
+        "O site tem design exclusivo, criado para a sua marca.",
         "Apresentação de até 20 serviços e galeria com as fotos que você fornecer.",
         "Formulário de contato, botão de WhatsApp, mapa e links para outros canais do seu negócio.",
         "Organização do conteúdo fornecido, preparação para buscas, conexão do domínio e publicação do site."
@@ -1095,7 +1066,7 @@
       "promo": 479.9,
       "includes": [
         "Um site de 1 página, com até 5 seções.",
-        "Seu site parte de um modelo criado por mim. Adapto as cores, as fontes, as imagens e o conteúdo para apresentar seu negócio.",
+        "Crio um layout exclusivo do zero para a sua marca, com as suas imagens e o seu conteúdo.",
         "Apresentação de até 5 serviços, galeria de fotos e informações de contato.",
         "Botão de WhatsApp, localização e links para suas redes sociais ou uma agenda que você já use.",
         "Versão para computador e celular, preparação básica para buscas, conexão do domínio e publicação do site."
@@ -1535,10 +1506,9 @@
     }
   ],
   "campaign": {
-    "id": "black-friday-2026",
+    "id": "oferta-perene",
     "starts_at": "2026-11-14T00:00:00-03:00",
-    "ends_at": "2026-12-01T00:00:00-03:00",
-    "deadline_label": "30/11/2026",
+    "ends_at": null,
     "part_prices": {
       "entrada": 479.9,
       "site": 1690,
@@ -1556,10 +1526,9 @@
       "delivery_percent": 50
     },
     "terms": [
-      "Contratações até 30/11/2026. A agenda de execução é combinada na proposta.",
+      "A agenda de execução é combinada na proposta.",
       "Projetos: 50% de entrada e 50% na entrega. Serviços mensais têm cobrança separada.",
-      "Instagram: mensalidade promocional de R$ 749 para contratações até 30/11/2026.",
-      "Nos projetos, o preço promocional é confirmado com a aprovação da proposta e o pagamento da entrada dentro do período da campanha.",
+      "Nos projetos, o preço da oferta é confirmado com a aprovação da proposta e o pagamento da entrada.",
       "As entregas e as rodadas de ajustes de cada pacote permanecem as descritas.",
       "Os complementos mantêm seus valores. Para as mesmas entregas, aplico a condição mais vantajosa entre o total vigente e os combinados disponíveis, sem acumular descontos sobre a mesma parcela."
     ]

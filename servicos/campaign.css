@@ -25,3 +25,6 @@
 .offer-panel .price-row--discount .price{font-size:clamp(36px,8.5cqi,46px);letter-spacing:-1.5px}
 .discount-percent{color:#e41f30;font-size:clamp(27px,6.5cqi,36px);line-height:1;letter-spacing:-1px;font-weight:300;white-space:nowrap}
 .offer-panel .price-row>.term{align-self:flex-end;margin-bottom:4px}
+
+.payment-total .payment-installments,.contact-selected-totals .payment-installments{width:fit-content;margin:8px 0 0;padding:5px 9px;border-radius:6px;background:#ffdb29;color:#19150b;font-size:13px;font-weight:700;line-height:1.35}
+.contact-selected-totals .payment-installments{margin-top:2px}

@@ -1,7 +1,7 @@
 (async () => {
   'use strict';
-  const {calculateSelection,partCost,campaignIsActive,projectPayments,addonQuantity,addonQuantityLimit}=await import('./pricing.mjs?v=20261123-textos-por-unidade');
-  const {buildServicesSchema,serializeSchema}=await import('./schema.mjs?v=bf-mensal-20261123');
+  const {calculateSelection,cardInstallmentLabel,partCost,campaignIsActive,projectPayments,addonQuantity,addonQuantityLimit}=await import('./pricing.mjs?v=parcelas-padrao-20261211');
+  const {buildServicesSchema,serializeSchema}=await import('./schema.mjs?v=oferta-perene-20261211');
   const $=s=>document.querySelector(s);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(n);
@@ -96,29 +96,25 @@
     $('#services-schema').textContent=serializeSchema(buildServicesSchema(data));
     const regular=calculateSelection(data,selection(),{regular:true});
     const regularTotal=regular.initial;
-    const blackFridayReduction=activeCampaign?Math.max(0,regularTotal-t.initial):0;
+    const projectReduction=activeCampaign?Math.max(0,regularTotal-t.initial):0;
     const monthlyReduction=activeCampaign?Math.max(0,regular.monthly-t.monthly):0;
-    const offerLabel=blackFridayReduction>0||monthlyReduction>0?'Oferta Black Friday':'';
     const formatDiscount=(regularPrice,discount)=>{
       const rate=regularPrice?100*discount/regularPrice:0;
       return (rate>=1?Math.floor(rate):Math.floor(rate*10)/10).toLocaleString('pt-BR',{maximumFractionDigits:1});
     };
-    const discountPercent=formatDiscount(regularTotal,blackFridayReduction);
+    const discountPercent=formatDiscount(regularTotal,projectReduction);
     const monthlyDiscountPercent=formatDiscount(regular.monthly,monthlyReduction);
     const payment=projectPayments(t.initial);
-    $('#campaign-art-logo').hidden=!activeCampaign;
-    $('#campaign-conditions').hidden=!activeCampaign;
     displayedCampaignActive=activeCampaign;
     const entryPrice=partCost(data,'entrada').initial;
     const [entryWhole,entryCents]=entryPrice.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}).split(',');
     if($('.process-offer-price'))$('.process-offer-price').innerHTML='<span class="process-mini-currency">R$</span><span class="process-mini-whole">'+entryWhole+'</span><sup>'+entryCents+'</sup>';
     if($('.process-offer-old')){$('.process-offer-old').innerHTML='De <s>'+money(data.packages.entrada.price)+'</s>';$('.process-offer-old').hidden=!activeCampaign;}
     const entryDiscount=activeCampaign?Math.max(0,Math.floor(100*(data.packages.entrada.price-entryPrice)/data.packages.entrada.price)):0;
-    if($('.process-mini-promo'))$('.process-mini-promo').hidden=!entryDiscount;
     if($('.process-mini-discount')){$('.process-mini-discount').textContent='−'+entryDiscount+'%';$('.process-mini-discount').hidden=!entryDiscount;}
 
     const highlightedPrices=[
-      t.initial?`<div class="payment-total" data-payment="initial">${blackFridayReduction?`<p class="regular-comparison">De <s>${money(regularTotal)}</s></p>`:''}<div class="price-row${blackFridayReduction?' price-row--discount':''}">${blackFridayReduction?`<span class="discount-percent">−${discountPercent}%</span>`:''}${priceMarkup(t.initial)}</div></div>`:'',
+      t.initial?`<div class="payment-total" data-payment="initial">${projectReduction?`<p class="regular-comparison">De <s>${money(regularTotal)}</s></p>`:''}<div class="price-row${projectReduction?' price-row--discount':''}">${projectReduction?`<span class="discount-percent">−${discountPercent}%</span>`:''}${priceMarkup(t.initial)}</div><p class="payment-installments">${esc(cardInstallmentLabel(t.initial))}</p></div>`:'',
       t.monthly?`<div class="payment-total" data-payment="monthly">${monthlyReduction?`<p class="regular-comparison">De <s>${money(regular.monthly)}</s></p>`:''}<div class="price-row${monthlyReduction?' price-row--discount':''}">${monthlyReduction?`<span class="discount-percent">−${monthlyDiscountPercent}%</span>`:''}${priceMarkup(t.monthly)}<span class="term">/mês</span></div></div>`:''
     ].join('');
     const mediaBudgetNote = o.id === "anuncios" || extras.some(addon => addon.id === "anuncios_instagram")
@@ -127,11 +123,10 @@
     const purchasedIds = new Set();
     const addonFeature = addon => ({
       text: addon.quantity ? addonLabel(addon) : addon.feature ?? addon.title,
-      note: 'Adicionado ao pedido',
       included: true,
       addonId: addon.id
     });
-    const featureMarkup=feature=>`<li${feature.included?'':` class="feature-unavailable" aria-label="${esc(feature.text)}: fora deste pacote"`}${feature.addonId?` data-included-addon="${esc(feature.addonId)}"`:''}><span>${esc(feature.text)}${feature.note?` <small class="feature-note">${esc(feature.note)}</small>`:''}</span></li>`;
+    const featureMarkup=feature=>`<li${feature.included?'':` class="feature-unavailable" aria-label="${esc(feature.text)}: fora deste pacote"`}${feature.addonId?` data-included-addon="${esc(feature.addonId)}" aria-label="${esc(feature.text)}: complemento"`:''}><span>${esc(feature.text)}</span></li>`;
     const deliveryMarkup = feature => {
       const purchased = !feature.included && extras.find(addon => addon.id === feature.addon);
       if (!purchased) return featureMarkup(feature);
@@ -144,10 +139,12 @@
     const baseDeliveries = o.brandFeatures
       ? groupMarkup(comparison.filter(feature=>o.brandFeatures.includes(feature.text)).map(deliveryMarkup).join(''),
           comparison.filter(feature=>!o.brandFeatures.includes(feature.text)).map(deliveryMarkup).join(''))
-      : '<ul>'+comparison.map(deliveryMarkup).join('')+'</ul>';
+      : comparison.map(deliveryMarkup).join('');
     const extraFeatures = extras.filter(addon => !addon.quote && !purchasedIds.has(addon.id))
       .map(addon => featureMarkup(addonFeature(addon))).join('');
-    const deliveries = baseDeliveries + (extraFeatures ? '<ul>'+extraFeatures+'</ul>' : '');
+    const deliveries = o.brandFeatures
+      ? baseDeliveries + (extraFeatures ? '<ul>'+extraFeatures+'</ul>' : '')
+      : '<ul>'+baseDeliveries+extraFeatures+'</ul>';
     const scopeContents = o.brandDetails
       ? groupMarkup(scopeItems(o.brandDetails),scopeItems(o.details.filter(text=>!o.brandDetails.includes(text))))
       : '<ul>'+scopeItems(o.details)+'</ul>';
@@ -170,8 +167,9 @@
     }).join('');
     const pendingQuotes=selectedAddons().filter(addon=>addon.quote).map(addon=>addon.title);
     const panel=$('#offer-panel'),existingOptions=panel.querySelector('.offer-options');
+    const optionLabel = item => esc(item.title).replace(/ \(SEO\)$/, ' <span class="desktop-label-suffix">(SEO)</span>');
     const nextPanel=document.createElement('div');
-    nextPanel.innerHTML=`<div class="offer-options ${p.options.length===2?'two':''}" role="group" aria-label="Pacotes de ${esc(p.short)}">${p.options.map(item=>`<button type="button" data-option="${item.id}" aria-pressed="${item.id===o.id}"><span>${esc(item.title)}</span></button>`).join('')}</div><h3>${esc(o.title)}</h3><p class="offer-description">${esc(o.description)}</p><div class="offer-overview"><div class="offer-values">${offerLabel?`<span class="offer-label">${esc(offerLabel)}</span>`:''}<div class="price-summary">${highlightedPrices}</div>${mediaBudgetNote}</div><div class="included${o.brandFeatures?' grouped-included':''}"><span>${o.feature_comparison?'Entregas do pacote':'O que inclui'}</span>${deliveries}</div></div><details class="scope" ${scopeOpen?'open':''}><summary>Detalhes do pacote</summary>${scopeContents}<p>${esc(publicLimits)}</p>${t.initial?`<p class="scope-payment">Pagamento do projeto: 50% de entrada (${money(payment.entry)}) e 50% na entrega (${money(payment.delivery)}).</p>`:''}<p>Ajustes: ${o.revisions===1?'1 rodada':'2 rodadas'}. Reúna os pedidos de cada rodada em uma lista${o.monthly?', para os conteúdos produzidos, quando houver.':', dentro das entregas combinadas.'}</p></details><details class="addons-details" ${additions?'':'hidden'} ${addonsOpen?'open':''}><summary>Complemente seu pacote</summary><div class="addons-list">${additions}</div></details>${choice().addons.length?`<div class="chosen-total" aria-live="polite">${pendingQuotes.length?`<p>Itens sob orçamento: ${esc(pendingQuotes.join(", "))}. Serão cotados à parte.</p>`:""}${t.initial?`<p>Projeto e complementos <b>${money(t.initial)}</b></p>`:''}${t.monthly?`<p>Serviços mensais <b>${money(t.monthly)}/mês</b></p>`:''}${t.extraInitialSaving>0||t.extraMonthlySaving>0?`<p class="saving">Valor combinado aplicado: redução de ${priceLabel(Math.max(0,t.extraInitialSaving),Math.max(0,t.extraMonthlySaving))} nesta seleção.</p>`:''}</div>`:''}<button type="button" class="offer-cta" data-contact="package"><span class="package-cta-icon" aria-hidden="true"><img src="assets/contact-smile/package-face.svg?v=straight" width="28" height="24" alt=""></span><span class="offer-cta-copy">Quero este pacote <span class="offer-cta-arrow">↗</span></span></button><p class="panel-caption">Confira sua escolha e fale comigo pelo WhatsApp.</p><span class="package-corner-smile" aria-hidden="true"><svg width="265" height="264" viewBox="0 0 265 264" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="132.69" cy="131.967" rx="117.5" ry="117" transform="rotate(-7.67407 132.69 131.967)" fill="currentColor"/><g clip-path="url(#pricing-smile-clip)"><path d="M117.686 121.114C101.257 133.8 77.5712 130.755 64.8847 114.325C63.6885 112.776 63.9745 110.551 65.5237 109.355C67.0728 108.159 69.2978 108.445 70.494 109.994C80.7907 123.329 100.02 125.801 113.355 115.504C126.69 105.207 129.162 85.978 118.865 72.6432C117.669 71.094 117.955 68.869 119.504 67.6728C121.054 66.4766 123.279 66.7627 124.475 68.3118C137.161 84.7416 134.116 108.427 117.686 121.114Z" fill="black"/><path d="M62.3122 86.8531C58.0056 90.1785 56.8025 96.037 59.183 100.718C59.6829 101.7 60.9603 101.98 61.8344 101.305L73.5695 92.2433C76.2729 90.1558 75.4487 85.8789 72.1664 84.9493C68.8808 84.0222 65.2181 84.6093 62.3122 86.8531Z" fill="black"/><path d="M98.5469 58.8741C95.641 61.1179 94.1466 64.513 94.2132 67.9203C94.279 71.3336 98.2117 73.2102 100.915 71.1227L112.65 62.0613C113.524 61.3863 113.577 60.0798 112.753 59.3476C108.827 55.8606 102.854 55.5427 98.5477 58.8681L98.5469 58.8741Z" fill="black"/></g><defs><clipPath id="pricing-smile-clip"><rect width="75.2875" height="60.96" fill="white" transform="translate(50.6345 95.8701) rotate(-37.6741)"/></clipPath></defs></svg></span>`;
+    nextPanel.innerHTML=`<div class="offer-options ${p.options.length===2?'two':''}" role="group" aria-label="Pacotes de ${esc(p.short)}">${p.options.map(item=>`<button type="button" data-option="${item.id}" aria-pressed="${item.id===o.id}"><span>${optionLabel(item)}</span></button>`).join('')}</div><h3>${esc(o.title)}</h3><p class="offer-description">${esc(o.description)}</p><div class="offer-overview"><div class="offer-values"><div class="price-summary">${highlightedPrices}</div>${mediaBudgetNote}</div><div class="included${o.brandFeatures?' grouped-included':''}"><span>${o.feature_comparison?'Entregas do pacote':'O que inclui'}</span>${deliveries}</div></div><details class="scope" ${scopeOpen?'open':''}><summary>Detalhes do pacote</summary>${scopeContents}<p>${esc(publicLimits)}</p>${t.initial?`<p class="scope-payment">No Pix, 50% de entrada (${money(payment.entry)}) e 50% na entrega (${money(payment.delivery)}).</p>`:''}<p>Ajustes: ${o.revisions} ${o.revisions===1?'rodada':'rodadas'}. Reúna os pedidos de cada rodada em uma lista${o.monthly?', para os conteúdos produzidos, quando houver.':', dentro das entregas combinadas.'}</p></details><details class="addons-details" ${additions?'':'hidden'} ${addonsOpen?'open':''}><summary>Complemente seu pacote</summary><div class="addons-list">${additions}</div></details>${choice().addons.length&&(pendingQuotes.length||t.monthly||t.extraInitialSaving>0||t.extraMonthlySaving>0)?`<div class="chosen-total" aria-live="polite">${pendingQuotes.length?`<p>Itens sob orçamento: ${esc(pendingQuotes.join(", "))}. Serão cotados à parte.</p>`:""}${t.monthly?`<p>Serviços mensais <b>${money(t.monthly)}/mês</b></p>`:''}${t.extraInitialSaving>0||t.extraMonthlySaving>0?`<p class="saving">Valor combinado aplicado: redução de ${priceLabel(Math.max(0,t.extraInitialSaving),Math.max(0,t.extraMonthlySaving))} nesta seleção.</p>`:''}</div>`:''}<button type="button" class="offer-cta" data-contact="package"><span class="package-cta-icon" aria-hidden="true"><img src="assets/contact-smile/package-face.svg?v=straight" width="28" height="24" alt=""></span><span class="offer-cta-copy">Quero este pacote <span class="offer-cta-arrow">↗</span></span></button><span class="package-corner-smile" aria-hidden="true"><svg width="265" height="264" viewBox="0 0 265 264" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="132.69" cy="131.967" rx="117.5" ry="117" transform="rotate(-7.67407 132.69 131.967)" fill="currentColor"/><g clip-path="url(#pricing-smile-clip)"><path d="M117.686 121.114C101.257 133.8 77.5712 130.755 64.8847 114.325C63.6885 112.776 63.9745 110.551 65.5237 109.355C67.0728 108.159 69.2978 108.445 70.494 109.994C80.7907 123.329 100.02 125.801 113.355 115.504C126.69 105.207 129.162 85.978 118.865 72.6432C117.669 71.094 117.955 68.869 119.504 67.6728C121.054 66.4766 123.279 66.7627 124.475 68.3118C137.161 84.7416 134.116 108.427 117.686 121.114Z" fill="black"/><path d="M62.3122 86.8531C58.0056 90.1785 56.8025 96.037 59.183 100.718C59.6829 101.7 60.9603 101.98 61.8344 101.305L73.5695 92.2433C76.2729 90.1558 75.4487 85.8789 72.1664 84.9493C68.8808 84.0222 65.2181 84.6093 62.3122 86.8531Z" fill="black"/><path d="M98.5469 58.8741C95.641 61.1179 94.1466 64.513 94.2132 67.9203C94.279 71.3336 98.2117 73.2102 100.915 71.1227L112.65 62.0613C113.524 61.3863 113.577 60.0798 112.753 59.3476C108.827 55.8606 102.854 55.5427 98.5477 58.8681L98.5469 58.8741Z" fill="black"/></g><defs><clipPath id="pricing-smile-clip"><rect width="75.2875" height="60.96" fill="white" transform="translate(50.6345 95.8701) rotate(-37.6741)"/></clipPath></defs></svg></span>`;
     // Keep this row mounted so its column widths can transition between selections.
     if(existingOptions&&panel.dataset.path===state.path){
       nextPanel.querySelector('.offer-options').remove();
@@ -192,22 +190,17 @@
     if(quotes.length)text+='Quero um orçamento para: '+quotes.map(addon=>addon.title).join(', ')+'.\n';
     if(t.initial)text+='Projeto e complementos: '+money(t.initial)+'.\n';
     if(t.monthly)text+='Serviços mensais: '+money(t.monthly)+'/mês.\n';
-    if(t.initial){const payment=projectPayments(t.initial);text+='Pagamento do projeto: 50% de entrada ('+money(payment.entry)+') e 50% na entrega ('+money(payment.delivery)+').\n';}
-    const regular=calculateSelection(data,selection(),{regular:true});
-    if(campaignIsActive(data)&&t.initial<regular.initial)text+='Black Friday: contratações até 30/11/2026, com proposta aprovada e entrada paga no período. Agenda de execução combinada na proposta.\n';
-    if(campaignIsActive(data)&&t.monthly<regular.monthly)text+='Mensalidade Black Friday para contratações até '+data.campaign.deadline_label+'.\n';
+    if(t.initial){const payment=projectPayments(t.initial);text+='No Pix, 50% de entrada ('+money(payment.entry)+') e 50% na entrega ('+money(payment.delivery)+').\n';}
     text+='Domínio, hospedagem, ferramentas e verba de anúncios, quando necessários, ficam à parte.';
     return text;
   }
   function compactSelection(){
     const t=calculate(),addons=selectedAddons().map(addon=>addonLabel(addon)+(addon.quote?' (sob orçamento)':''));
-    const payment=projectPayments(t.initial);
     return '<div class="contact-selected-heading"><strong>'+esc(option().title)+'</strong><small>'+esc(path().short)+'</small></div>'
       +'<div class="contact-selected-totals">'
-      +(t.initial?'<span><small>Pagamento único</small><b>'+esc(money(t.initial))+'</b></span>':'')
+      +(t.initial?'<span><small>Valor do projeto</small><b>'+esc(money(t.initial))+'</b><span class="payment-installments">'+esc(cardInstallmentLabel(t.initial))+'</span></span>':'')
       +(t.monthly?'<span><small>Mensalidade</small><b>'+esc(money(t.monthly))+'<small>/mês</small></b></span>':'')
       +'</div>'
-      +(t.initial?'<p class="contact-payment-split">50% de entrada: '+esc(money(payment.entry))+' · 50% na entrega: '+esc(money(payment.delivery))+'</p>':'')
       +(addons.length?'<div class="contact-selected-addons"><span>Complementos</span><p>'+addons.map(title=>'<span>✓ '+esc(title)+'</span>').join('')+'</p></div>':'');
   }
   function show(dialog){previousFocus=document.activeElement;dialog.showModal();}
@@ -291,6 +284,9 @@
     }
     sanitize();save();render(`[data-addon="${id}"]`);
   });
+  $('#contact-details').addEventListener('input',()=>{if(data)updateContactDraft();});
+  $('#contact-details').addEventListener('submit',event=>event.preventDefault());
+  $('#whatsapp-link').addEventListener('click',event=>{if(!validateContact())event.preventDefault();});
   // Match the reference slider's 500 ms ease, independently of native scroll timing.
   const benefitTrack=$('#benefit-track'),benefitCards=[...benefitTrack.querySelectorAll('article')];
   let benefitFrame=0,benefitTarget=null;
@@ -317,5 +313,9 @@
   $('#contact-details').addEventListener('input',()=>{if(data)updateContactDraft();});
   $('#contact-details').addEventListener('submit',event=>event.preventDefault());
   $('#whatsapp-link').addEventListener('click',event=>{if(!validateContact())event.preventDefault();});
-  fetch('./catalogo.json?v=revisao-pacotes-20261123').then(r=>{if(!r.ok)throw Error('catalog');return r.json();}).then(catalog=>{data=catalog;sanitize();render();}).catch(()=>{$('#offer-panel').setAttribute('aria-busy','false');announce('Não foi possível carregar a seleção. Os detalhes dos pacotes continuam disponíveis abaixo.');});
+  fetch('./catalogo.json?v=rodadas-incluidas-20261211').then(r=>{if(!r.ok)throw Error('catalog');return r.json();}).then(catalog=>{
+    data = { ...catalog, paths: catalog.paths.map(service => ({ ...service, options: service.options.filter(plan => !plan.in_review) })) };
+    sanitize();
+    render();
+  }).catch(()=>{$('#offer-panel').setAttribute('aria-busy','false');announce('Não foi possível carregar a seleção. Os detalhes dos pacotes continuam disponíveis abaixo.');});
 })();
