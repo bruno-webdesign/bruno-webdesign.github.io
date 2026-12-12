@@ -5,18 +5,37 @@
 
   const endpoint = 'https://bruno-webdesign-catalogo.bruniversamente.workers.dev/api/chat';
   const log = dialog.querySelector('.secretaria-chat-log');
+  const greeting = log.firstElementChild;
+  const status = dialog.querySelector('.secretaria-chat-status');
   const form = dialog.querySelector('form');
   const input = form.elements.question;
   const send = form.querySelector('[type="submit"]');
   const conversation = [];
 
-  function showMessage(text, user = false) {
-    const line = document.createElement('p');
-    if (user) line.classList.add('secretaria-chat-user');
-    line.textContent = text;
-    log.append(line);
+  function appendMessage(message) {
+    log.append(message);
     log.scrollTop = log.scrollHeight;
-    return line;
+  }
+
+  function newMessage(text, user = false) {
+    const message = greeting.cloneNode(true);
+    message.querySelector('.secretaria-chat-bubble').textContent = text;
+    if (user) {
+      message.classList.add('secretaria-chat-user');
+      message.setAttribute('aria-label', 'Você');
+    }
+    return message;
+  }
+
+  function showTyping() {
+    const message = newMessage('');
+    message.classList.add('secretaria-chat-typing');
+    message.setAttribute('aria-hidden', 'true');
+    const bubble = message.querySelector('.secretaria-chat-bubble');
+    bubble.append(document.createElement('span'), document.createElement('span'), document.createElement('span'));
+    status.textContent = 'Estou preparando a resposta.';
+    appendMessage(message);
+    return message;
   }
 
   trigger.addEventListener('click', () => dialog.showModal());
@@ -29,9 +48,10 @@
     if (!question || send.disabled) return;
     send.disabled = true;
     input.value = '';
-    showMessage(question, true);
-    const waiting = showMessage('Estou conferindo…');
+    appendMessage(newMessage(question, true));
+    const waiting = showTyping();
     const messages = [...conversation, { role: 'user', content: question }].slice(-8);
+    let reply;
     try {
       const response = await fetch(endpoint, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -40,14 +60,16 @@
       if (!response.ok) throw new Error(String(response.status));
       const { answer } = await response.json();
       if (typeof answer !== 'string' || !answer.trim()) throw new Error('invalid_answer');
-      waiting.textContent = answer;
+      reply = answer;
       conversation.splice(0, conversation.length, ...messages, { role: 'assistant', content: answer.slice(0, 1200) });
     } catch {
-      waiting.textContent = 'Não consegui responder agora. Você pode tentar de novo ou falar comigo pelo botão de contato da página.';
+      reply = 'Não consegui responder agora. Você pode tentar de novo ou falar comigo pelo botão de contato da página.';
       if (!input.value) input.value = question;
     } finally {
+      waiting.remove();
+      status.textContent = '';
+      appendMessage(newMessage(reply));
       send.disabled = false;
-      log.scrollTop = log.scrollHeight;
     }
   });
 })();
