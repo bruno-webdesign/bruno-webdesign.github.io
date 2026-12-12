@@ -1,0 +1,57 @@
+[
+  {
+    "id": 46,
+    "demo": true,
+    "title": "Centro Cívico",
+    "phone": "(41) 0000-0001",
+    "address": {
+      "name": "Rua Pátio das Nuvens, 120, sala 301, Curitiba – PR",
+      "link": "https://www.google.com/maps/search/?api=1&query=Centro+C%C3%ADvico%2C+Curitiba"
+    },
+    "workHours": [
+      { "day": "Seg. a qui.", "hour": "8h30 às 17h" },
+      { "day": "Sexta", "hour": "8h30 às 14h" }
+    ],
+    "image": {
+      "normal": "./about-reference/images/contact/centro-civico.webp",
+      "medium": "./about-reference/images/contact/centro-civico-medium.webp"
+    },
+    "emailTo": ""
+  },
+  {
+    "id": 47,
+    "demo": true,
+    "title": "Batel",
+    "phone": "(41) 0000-0002",
+    "address": {
+      "name": "Alameda Jardim de Vidro, 245, sala 402, Curitiba – PR",
+      "link": "https://www.google.com/maps/search/?api=1&query=Batel%2C+Curitiba"
+    },
+    "workHours": [
+      { "day": "Seg. a qui.", "hour": "8h às 16h" }
+    ],
+    "image": {
+      "normal": "./about-reference/images/contact/batel.webp",
+      "medium": "./about-reference/images/contact/batel-medium.webp"
+    },
+    "emailTo": ""
+  },
+  {
+    "id": 48,
+    "demo": true,
+    "title": "Água Verde",
+    "phone": "(41) 0000-0003",
+    "address": {
+      "name": "Avenida Bosque das Janelas, 370, sala 204, Curitiba – PR",
+      "link": "https://www.google.com/maps/search/?api=1&query=%C3%81gua+Verde%2C+Curitiba"
+    },
+    "workHours": [
+      { "day": "Seg. a sex.", "hour": "8h30 às 17h" }
+    ],
+    "image": {
+      "normal": "./about-reference/images/contact/agua-verde.webp",
+      "medium": "./about-reference/images/contact/agua-verde-medium.webp"
+    },
+    "emailTo": ""
+  }
+]

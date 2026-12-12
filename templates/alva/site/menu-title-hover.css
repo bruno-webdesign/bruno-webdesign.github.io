@@ -1,0 +1,55 @@
+#mobile-nav {
+  background:
+    radial-gradient(ellipse at 88% 78%, #171923, transparent 59%),
+    radial-gradient(ellipse at 72% 5%, #1b1b23, transparent 52%),
+    #24242c;
+}
+
+.menu-title > [aria-hidden] {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .menu-title {
+    display: grid;
+    overflow: clip;
+    padding: .5rem .25rem;
+    margin: -.5rem -.25rem;
+  }
+
+  .menu-title > span {
+    grid-area: 1 / 1;
+    transition: transform .8s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .menu-title > [aria-hidden] {
+    display: block;
+    font-family: InstrumentItalic, Georgia, serif;
+    font-style: italic;
+    transform: translateY(calc(100% + .5rem));
+  }
+
+  .menu-main > a:focus-visible .menu-title > :first-child {
+    transform: translateY(calc(-100% - 1rem));
+  }
+
+  .menu-main > a:focus-visible .menu-title > [aria-hidden] {
+    transform: translateY(0);
+  }
+
+  @media (hover: hover) {
+    .menu-main > a:hover .menu-title > :first-child {
+      transform: translateY(calc(-100% - 1rem));
+    }
+
+    .menu-main > a:hover .menu-title > [aria-hidden] {
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .menu-title > span {
+      transition: none;
+    }
+  }
+}

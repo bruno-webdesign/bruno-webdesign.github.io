@@ -1,0 +1,1 @@
+Deacon Black e Deacon Condensed Black exportadas do inventario nativo da referencia Burrito Madre em16/11/2026. Pesos900 declarados no CSS recebido. Licenca comercial de publicacao nao verificada: somente revisao local. Figtree variavel copiada da familia Google Fonts ja existente no workspace, sem alterar a origem compartilhada; familia/peso conferidos no navegador.

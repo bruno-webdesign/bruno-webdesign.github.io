@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "question": "O que faz um laboratório odontológico?",
+    "answer": "<p>O laboratório produz e ajusta peças como coroas e facetas a partir do planejamento feito no consultório.</p>"
+  },
+  {
+    "id": 2,
+    "question": "Como a equipe escolhe a cor de uma restauração?",
+    "answer": "<p>A equipe observa o tom dos dentes ao redor e usa registros fotográficos como referência para avaliar a cor e a translucidez.</p>"
+  },
+  {
+    "id": 3,
+    "question": "Como o escaneamento entra nesse processo?",
+    "answer": "<p>O escaneamento cria um modelo digital da boca. A equipe pode usá-lo como referência para desenhar uma peça e revisar o encaixe.</p>"
+  },
+  {
+    "id": 4,
+    "question": "Preciso escolher um tratamento antes?",
+    "answer": "<p>Você pode solicitar uma consulta antes de decidir qual tratamento quer discutir.</p>"
+  },
+  {
+    "id": 5,
+    "question": "Posso escolher o período de atendimento?",
+    "answer": "<p>O formulário da página inicial permite indicar uma preferência de período.</p>"
+  },
+  {
+    "id": 6,
+    "question": "O que acontece depois de preencher?",
+    "answer": "<p>O formulário valida os campos e exibe uma confirmação de envio simulado.</p>"
+  },
+  {
+    "id": 7,
+    "question": "Preciso enviar exames ou informações de saúde?",
+    "answer": "<p>Este formulário não pede exames, fotos ou relato clínico. Informações de saúde devem ser conversadas com o profissional durante o atendimento.</p>"
+  }
+]

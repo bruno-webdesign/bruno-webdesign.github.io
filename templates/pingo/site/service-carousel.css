@@ -1,0 +1,192 @@
+.service-slides {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.service-slides > * {
+  scroll-snap-align: start;
+}
+
+.service-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.service-dots button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.service-dots button::before {
+  width: 8px;
+  height: 8px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  content: '';
+}
+
+.service-dots button[aria-current="true"]::before {
+  border-color: var(--service-accent, #ffb65b);
+  background: var(--service-accent, #ffb65b);
+}
+
+.service-benefits {
+  --benefit-padding: 100px;
+  padding-block: var(--benefit-padding);
+  color: var(--service-ink, var(--ink));
+}
+
+.service-benefits-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 7vw, 100px);
+  width: min(1300px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.service-benefits-media {
+  position: relative;
+}
+
+.service-benefits-media .service-slides {
+  aspect-ratio: 1;
+  grid-template-rows: minmax(0, 1fr);
+  overflow-y: hidden;
+  border-radius: 18px 18px 44px 18px;
+}
+
+.service-benefits-media :is(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-benefits-media .service-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  color: white;
+}
+
+.service-benefits-copy {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 424px;
+}
+
+.service-benefits-copy .service-label {
+  margin-bottom: 32px;
+  font: 400 1.125rem/1.5 PingoBuenos, NunitoSans, sans-serif;
+}
+
+.service-benefits-copy h2 {
+  font-size: clamp(2.1875rem, 3.8vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.service-benefits-copy h2 + p {
+  margin-top: 24px;
+}
+
+.service-benefit-panels:has([aria-hidden]) {
+  display: grid;
+}
+
+.service-benefit-panels > [aria-hidden] {
+  grid-area: 1 / 1;
+}
+
+.service-benefit-panels > [aria-hidden="true"] {
+  visibility: hidden;
+}
+
+.service-benefit-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.service-dots[hidden],
+.service-benefit-controls[hidden] {
+  display: none;
+}
+
+.service-benefit-controls button {
+  padding: 5px 18px;
+  border: 1px solid currentColor;
+  border-radius: 100px;
+  background: transparent;
+  color: inherit;
+  font: 400 1rem/24px PingoBuenos, NunitoSans, sans-serif;
+  text-align: center;
+  transition: background-color .3s ease, border-color .3s ease;
+}
+
+.service-benefit-controls button:hover {
+  background-color: var(--service-paper, #fffdfa);
+}
+
+.service-benefit-controls button[aria-pressed="true"] {
+  border-color: var(--service-accent, #ffb65b);
+  background-color: var(--service-accent, #ffb65b);
+}
+
+.service-benefits-dog {
+  position: absolute;
+  grid-column: 2 / 3;
+  inset-inline-start: clamp(18px, 3.4vw, 46px);
+  inset-block-end: calc(-1 * var(--benefit-padding));
+  width: 150px;
+  height: auto;
+  pointer-events: none;
+}
+
+@media (width < 768px) {
+  .service-benefits {
+    --benefit-padding: 60px;
+  }
+
+  .service-benefits-layout {
+    grid-template-columns: minmax(0, 1fr);
+    width: calc(100% - 40px);
+    gap: 40px;
+  }
+
+  .service-benefits-media .service-slides {
+    aspect-ratio: 10 / 7;
+  }
+
+  .service-benefits-copy {
+    min-height: 0;
+  }
+
+  .service-benefits-copy .service-label {
+    margin-bottom: 24px;
+  }
+
+  .service-benefits-copy h2 + p {
+    margin-top: 20px;
+  }
+
+  .service-benefit-controls {
+    margin-top: 24px;
+  }
+
+  .service-benefits-dog {
+    display: none;
+  }
+}

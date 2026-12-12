@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Tecnologia | Alva Odontologia</title>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const target = params.has('interesse') ? 'contato.html' + location.search + '#solicitacao'
+      : location.hash === '#duvidas' ? 'laboratorio.html#duvidas' : 'tecnologia.html';
+    location.replace(target);
+  </script>
+</head>
+<body>
+  <a href="tecnologia.html">Ir para Tecnologia</a>
+</body>
+</html>

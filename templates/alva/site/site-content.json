@@ -1,0 +1,48 @@
+{
+  "project": "Alva Odontologia",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "clinica.html",
+      "name": "A clínica"
+    },
+    {
+      "file": "laboratorio.html",
+      "name": "Laboratório"
+    },
+    {
+      "file": "prevencao.html",
+      "name": "Prevenção"
+    },
+    {
+      "file": "restauracao.html",
+      "name": "Restauração"
+    },
+    {
+      "file": "estetica.html",
+      "name": "Estética dental"
+    },
+    {
+      "file": "tecnologia.html",
+      "name": "Tecnologia"
+    },
+    {
+      "file": "contato.html",
+      "name": "Contato"
+    }
+  ],
+  "reference": {
+    "name": "Aventura Dental Arts",
+    "url": "https://aventuradentalarts.com/",
+    "desktop": "../../../webdesign-2026/assets/sector-04-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-04-mobile.jpg"
+  },
+  "logos": [
+    "a",
+    "b"
+  ]
+}

@@ -1,0 +1,1175 @@
+.pingo-home {
+  --home-ink: var(--ink);
+  --home-cream: #fffbf5;
+  --home-orange: #ffbb67;
+  --home-blue: var(--blue);
+  --home-gutter: clamp(20px, 4vw, 64px);
+  --home-edge: 20px;
+  --home-width: 1296px;
+  --home-spacing: clamp(54px, 7vw, 104px);
+  background: #fff;
+}
+
+.pingo-home main {
+  display: flow-root;
+  color: var(--home-ink);
+  font-family: NunitoSans, Arial, sans-serif;
+}
+
+.pingo-home main :is(h1, h2, h3) {
+  font-family: Lora, Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+
+.pingo-home main h2 {
+  font-size: clamp(2rem, 3.8vw, 3.5rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.pingo-home main h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.home-wrap {
+  width: min(var(--home-width), calc(100% - 2 * var(--home-gutter)));
+  margin-inline: auto;
+}
+
+.home-frame,
+.home-hero-media {
+  width: min(1600px, calc(100% - 2 * var(--home-edge)));
+  margin-inline: auto;
+}
+
+.home-section {
+  padding-block: var(--home-spacing);
+}
+
+.pingo-home :where(#apresentacao, #beneficios, #servicos, #visita, #sobre, #planos, #espaco, #novidades) {
+  scroll-margin-top: 76px;
+}
+
+.home-hero-media {
+  position: relative;
+  height: var(--responsive-video-height, min(600px, 77svh));
+  overflow: hidden;
+  margin-top: var(--home-edge);
+  border-radius: 22px 22px 64px 22px;
+  background: #d9cebf;
+}
+
+.home-hero-media::after {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 170px;
+  background: linear-gradient(rgb(var(--ink-rgb) / 0.8667), transparent);
+  content: '';
+  pointer-events: none;
+}
+
+.home-hero-media video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-intro {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: min(1300px, calc(100% - 24px));
+  text-align: center;
+}
+
+.home-intro-dog {
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-end: 0;
+  width: clamp(120px, 14vw, 176px);
+  height: auto;
+}
+
+.pingo-home .home-intro h1 {
+  max-width: 16ch;
+  font-size: clamp(2.75rem, 6.4vw, 6rem);
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.home-intro > p {
+  max-width: 43ch;
+  margin-top: 24px;
+  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.home-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+
+.home-intro .home-actions {
+  justify-content: center;
+}
+
+.pingo-home .home-primary {
+  min-height: 48px;
+  padding-inline: 22px;
+  background: var(--home-orange);
+  border-color: var(--home-orange);
+  color: var(--home-ink);
+  font: 750 1rem/1.3 NunitoSans, Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.pingo-home .home-primary:is(:hover, :focus-visible) {
+  background: transparent;
+}
+
+.pingo-home .home-primary span {
+  display: inline;
+}
+
+.home-link {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  font-size: .98rem;
+  font-weight: 750;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+
+.home-link span {
+  display: inline-block;
+  transition: transform .24s ease;
+}
+
+.home-link:is(:hover, :focus-visible) span {
+  transform: translateX(3px);
+}
+
+.home-benefits {
+  padding-block: 100px 40px;
+  background: var(--home-cream);
+  text-align: center;
+}
+
+.home-benefits-inner {
+  width: min(1300px, calc(100% - 24px));
+  margin-inline: auto;
+}
+
+.pingo-home main .home-benefits h2 {
+  font-size: 3.25rem;
+}
+
+.home-benefits-carousel {
+  position: relative;
+  margin-top: 80px;
+}
+
+.home-benefits-slides {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 48px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-benefit {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 80px;
+  min-width: 0;
+}
+
+.home-benefit-photo {
+  position: relative;
+  width: 50%;
+  aspect-ratio: 9 / 5;
+  overflow: hidden;
+  border-radius: 13px;
+  background: var(--home-blue);
+}
+
+.home-benefit-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-benefit-portrait img {
+  object-position: center 36%;
+}
+
+.home-benefit-copy {
+  width: 35%;
+}
+
+.pingo-home main .home-benefit-copy h3 {
+  font-size: 2.25rem;
+  line-height: 1.17;
+}
+
+.home-benefit-copy p {
+  margin-top: 40px;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+.home-benefits-slides[data-enhanced] {
+  isolation: isolate;
+  gap: 0;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+
+.home-benefits-slides[data-enhanced] .home-benefit {
+  grid-area: 1 / 1;
+}
+
+.home-benefits-slides[data-enhanced] .home-benefit-photo {
+  transform: translateX(calc(var(--benefit-direction, 1) * var(--benefit-offset, 0%) + var(--benefit-drag, 0px))) scale(var(--benefit-scale, 1));
+  opacity: var(--benefit-photo-opacity, 1);
+  transition: transform .5s ease, opacity 1s ease;
+}
+
+.home-benefits-slides[data-enhanced] .home-benefit-photo::after {
+  position: absolute;
+  inset: 0;
+  background: var(--home-cream);
+  opacity: var(--benefit-veil, 0);
+  transition: opacity .5s ease;
+  content: "";
+  pointer-events: none;
+}
+
+.home-benefits-slides[data-enhanced] .home-benefit-copy {
+  transform: translateX(calc(var(--benefit-position, 0) * 142.86% + var(--benefit-drag, 0px)));
+  opacity: 0;
+  transition: transform .5s ease, opacity .5s ease;
+}
+
+.home-benefit[data-benefit-position="0"] {
+  z-index: 3;
+}
+
+.home-benefits-slides[data-enhanced] .home-benefit[data-benefit-position="0"] .home-benefit-copy {
+  opacity: 1;
+}
+
+.home-benefit[data-benefit-position^="-"] {
+  --benefit-direction: -1;
+}
+
+.home-benefit:is([data-benefit-position="-1"], [data-benefit-position="1"]) {
+  --benefit-offset: 35%;
+  --benefit-scale: .8;
+  --benefit-veil: .6;
+  z-index: 2;
+}
+
+.home-benefit:is([data-benefit-position="-2"], [data-benefit-position="2"]) {
+  --benefit-offset: 60%;
+  --benefit-scale: .7;
+  --benefit-veil: .9;
+  z-index: 1;
+}
+
+.home-benefit:is([data-benefit-position="-3"], [data-benefit-position="3"]) {
+  --benefit-offset: 90%;
+  --benefit-scale: .7;
+  --benefit-veil: .9;
+  --benefit-photo-opacity: 0;
+}
+
+.home-benefits-slides[data-dragging] :is(.home-benefit-photo, .home-benefit-copy),
+.home-benefits-slides .home-benefit[data-resetting] :is(.home-benefit-photo, .home-benefit-copy) {
+  transition: none;
+}
+
+.home-benefits-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.home-benefits-controls button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  color: var(--home-ink);
+  background: transparent;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-benefits-controls button {
+    transition: transform .5s ease;
+  }
+
+  .home-benefits-controls button:hover {
+    transform: translateX(5px);
+  }
+
+  .home-benefits-controls [data-benefit-step="-1"]:hover {
+    transform: translateX(-5px);
+  }
+}
+
+.home-benefits-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-benefits-slides[data-enhanced] :is(.home-benefit-photo, .home-benefit-copy),
+  .home-benefits-slides[data-enhanced] .home-benefit-photo::after {
+    transition: none;
+  }
+}
+
+.home-visit {
+  position: relative;
+  display: grid;
+  min-height: 782px;
+  place-items: center;
+  overflow: hidden;
+  margin-top: var(--home-edge);
+  padding: 90px 24px;
+  border-radius: 22px 22px 60px 22px;
+  background: var(--home-ink);
+}
+
+.home-visit::after {
+  position: absolute;
+  inset: 0;
+  background: rgb(var(--ink-rgb) / 74%);
+  content: '';
+  pointer-events: none;
+}
+
+.home-visit-media {
+  position: absolute;
+  inset: 0;
+}
+
+.pingo-home .home-visit-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: 52% 46%;
+}
+
+.home-visit-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  width: min(1000px, 100%);
+  color: white;
+  text-align: center;
+}
+
+.pingo-home main .home-visit-copy h2 {
+  font-size: clamp(3rem, 7.3vw, 6.25rem);
+  line-height: 1.03;
+}
+
+.home-visit-copy p {
+  display: grid;
+  align-items: center;
+  max-width: 650px;
+  min-height: 140px;
+  font-size: 1.125rem;
+  line-height: 28px;
+}
+
+.home-visit-copy .home-actions {
+  justify-content: center;
+  margin-top: 0;
+}
+
+.home-visit .home-actions .home-primary {
+  min-height: 36px;
+  padding: 5px 20px;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+.home-services {
+  --services-gutter: clamp(12px, 2.2vw, 30px);
+  padding-inline: var(--services-gutter);
+}
+
+.home-services-intro {
+  max-width: 600px;
+  margin: 0 auto clamp(38px, 5.5vw, 76px);
+  text-align: center;
+}
+
+.home-services-intro p {
+  max-width: 50ch;
+  margin: 20px auto 0;
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.55;
+}
+
+.home-services-track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: min(100%, var(--home-width));
+  margin-inline: auto;
+}
+
+.home-service-link {
+  display: block;
+  height: 100%;
+  border-radius: 16px 16px 36px 16px;
+}
+
+.home-service-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  min-height: 542px;
+  padding: 32px clamp(18px, 2vw, 28px) 28px;
+  border-radius: inherit;
+  background: var(--home-blue);
+  text-align: center;
+}
+
+.home-service-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 216px;
+  margin-bottom: 8px;
+  isolation: isolate;
+}
+
+.home-service-art::before {
+  position: absolute;
+  inset: 11% 5% 12%;
+  z-index: -1;
+  border-radius: 46% 54% 62% 38% / 60% 38% 62% 40%;
+  background: var(--blue-medium);
+  content: "";
+}
+
+.home-services-track article:nth-child(even) .home-service-art::before {
+  border-radius: 61% 39% 42% 58% / 42% 57% 43% 58%;
+}
+
+.home-service-art img {
+  width: 100%;
+  height: 194px;
+  max-width: 238px;
+  object-fit: contain;
+}
+
+.pingo-home main .home-service-tile h3 {
+  font-size: clamp(1.625rem, 2.55vw, 2.125rem);
+  overflow-wrap: anywhere;
+}
+
+.home-service-tile p {
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.home-service-action {
+  display: inline-grid;
+  place-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 8px 23px;
+  border: 1px solid var(--home-orange);
+  border-radius: 100px;
+  background: var(--home-orange);
+  color: var(--home-ink);
+  font-size: .9375rem;
+  font-weight: 700;
+  transition: background .3s ease, border-color .3s ease;
+}
+
+.home-service-link:is(:hover, :focus-visible) .home-service-action {
+  background: transparent;
+}
+
+@media (any-hover: hover) and (any-pointer: fine) {
+  :is(.home-service-link, .home-location-card) {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23a0a0a0' fill-opacity='.5'/%3E%3C/svg%3E") 16 16, auto;
+  }
+}
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-service-tile,
+  .pingo-home .home-locations .home-location-card img {
+    transform: translate(var(--pointer-shift, 0px, 0px));
+    transition: transform .5s ease-out;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1000px) {
+  .home-service-tile {
+    min-height: 460px;
+    padding-inline: 14px;
+  }
+
+  .home-service-art {
+    height: 150px;
+  }
+
+  .pingo-home main .home-service-tile h3 {
+    font-size: clamp(1.1rem, 2.45vw, 1.6rem);
+    overflow-wrap: anywhere;
+  }
+}
+
+.pingo-home main .story-collage-copy h2 {
+  margin-bottom: 20px;
+  font-size: clamp(3.25rem, 7.3vw, 6.25rem);
+  line-height: 1.03;
+}
+
+.story-collage-copy p {
+  min-height: 84px;
+}
+
+.pingo-home .home-story-motion {
+  display: none;
+}
+
+.pingo-home .story-collage-copy .home-primary {
+  min-height: 36px;
+  padding: 5px 20px;
+  line-height: 24px;
+}
+
+.home-dark {
+  padding-block: var(--home-edge);
+  background: var(--home-ink);
+  color: white;
+}
+
+.home-booking {
+  position: relative;
+  display: grid;
+  min-height: 651px;
+  place-items: center;
+  overflow: hidden;
+  padding: 64px 24px;
+  border-radius: 22px 22px 60px 22px;
+  isolation: isolate;
+}
+
+.home-booking figure,
+.home-booking::before {
+  position: absolute;
+  inset: 0;
+}
+
+.home-booking figure {
+  z-index: -2;
+  background: var(--ink);
+}
+
+.home-booking::before {
+  z-index: -1;
+  background: rgb(var(--ink-rgb) / 72%);
+  content: '';
+}
+
+.pingo-home .home-booking img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center 47%;
+}
+
+.home-booking-copy {
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.pingo-home main .home-booking h2 {
+  font-size: clamp(3.25rem, 7.3vw, 6.25rem);
+  line-height: 1.03;
+}
+
+.home-booking-copy p {
+  display: grid;
+  align-items: center;
+  max-width: 650px;
+  min-height: 112px;
+  font-size: 1.125rem;
+  line-height: 28px;
+}
+
+.home-booking-copy .home-actions {
+  justify-content: center;
+  margin-top: 0;
+}
+
+.pingo-home .home-booking-copy .home-primary {
+  min-height: 36px;
+  padding: 5px 20px;
+  line-height: 24px;
+}
+
+.pingo-home :is(.home-visit, .home-dark) .home-primary:is(:hover, :focus-visible) {
+  color: white;
+}
+
+.home-dark :is(.home-link, .home-primary):focus-visible {
+  outline-color: var(--home-cream);
+}
+
+.home-locations {
+  width: min(1300px, calc(100% - 40px));
+  margin-inline: auto;
+  padding-block: 100px;
+}
+
+.home-locations-heading {
+  display: grid;
+  grid-template-columns: 1fr min(38%, 380px);
+  gap: 32px;
+  min-height: 160px;
+  margin-bottom: 100px;
+}
+
+.home-locations-heading p {
+  margin-top: 20px;
+  font-size: 1.125rem;
+  line-height: 28px;
+}
+
+.pingo-home .home-location-card figure {
+  background: var(--ink);
+}
+
+.pingo-home .home-location-card figure::after {
+  background: linear-gradient(transparent 55%, rgb(var(--ink-rgb) / 88%));
+}
+
+.pingo-home .home-location-card img {
+  border-radius: 0;
+}
+
+.pingo-home .home-location-card h3 {
+  font-size: clamp(1.75rem, 3.8vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.home-location-card span {
+  box-shadow: inset 0 0 0 1px var(--home-orange);
+  transition: background-color .3s ease, color .3s ease;
+}
+
+.home-location-card:is(:hover, :focus-visible) span {
+  background: transparent;
+  color: white;
+}
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .pingo-home a.home-location-card img {
+    position: absolute;
+    inset: -20px;
+    width: calc(100% + 40px);
+    max-width: none;
+    height: calc(100% + 40px);
+  }
+}
+
+.home-news {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 80px clamp(20px, 5vw, 70px) 44px;
+  border-radius: 16px;
+  background: var(--ink);
+  text-align: center;
+}
+
+.home-news-media,
+.home-news::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.home-news-media {
+  z-index: -2;
+  object-fit: cover;
+}
+
+.home-news::before {
+  z-index: -1;
+  background: rgb(var(--ink-rgb) / 80%);
+  content: '';
+}
+
+.home-news-note {
+  margin-top: 40px;
+  font-size: .875rem;
+  line-height: 22px;
+}
+
+.home-news-heading p {
+  max-width: 640px;
+  margin: 20px auto 0;
+  font-size: 1.125rem;
+  line-height: 28px;
+}
+
+.home-news form {
+  max-width: 960px;
+  margin: 50px auto 0;
+}
+
+.home-news-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 20px;
+}
+
+.home-news-fields input {
+  width: 100%;
+  min-width: 0;
+  min-height: 54px;
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  background: white;
+  color: var(--home-ink);
+  font: inherit;
+}
+
+.home-news-fields input:focus-visible {
+  outline: 2px solid var(--home-orange);
+  outline-offset: 3px;
+}
+
+.pingo-home .home-news .home-primary {
+  min-height: 36px;
+  margin-top: 42px;
+  padding: 5px 22px;
+  line-height: 24px;
+}
+
+.home-news form p {
+  margin-top: 28px;
+  font-size: .875rem;
+  line-height: 24px;
+}
+
+.home-news p[role="status"]:empty {
+  margin: 0;
+}
+
+.home-news p[role="status"]:not(:empty) {
+  margin-top: 8px;
+  color: var(--home-orange);
+}
+
+@media (width <= 1300px) {
+  .home-hero-media {
+    height: max(0px, calc(min(56vw, 80svh) - 2 * var(--home-edge)));
+    margin-bottom: var(--home-edge);
+  }
+
+  .home-hero-media::after {
+    display: none;
+  }
+}
+
+@media (width < 768px) {
+  .home-hero-media {
+    height: max(0px, calc(70svh - 2 * var(--home-edge)));
+    border-radius: 15px;
+  }
+
+  .home-hero-media video {
+    object-position: 15% center;
+  }
+
+  .home-intro {
+    padding-block: 60px 0;
+  }
+
+  .home-wrap {
+    width: calc(100% - 40px);
+  }
+
+  .pingo-home .home-intro h1 {
+    max-width: none;
+    font-size: clamp(2.25rem, 12vw, 3rem);
+    line-height: 1.0625;
+  }
+
+  .home-intro > p {
+    max-width: 650px;
+    margin-top: 60px;
+    line-height: 24px;
+  }
+
+  .home-intro .home-actions {
+    margin-top: 40px;
+  }
+
+  .home-intro-dog {
+    position: static;
+    width: 176px;
+    height: 100px;
+    margin-top: 40px;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .pingo-home main .home-primary {
+    min-height: 40px;
+    padding: 8px 20px;
+    font: 400 .875rem/22px PingoBuenos, sans-serif;
+  }
+
+  .home-benefits {
+    padding-block: 60px 50px;
+  }
+
+  .home-benefits-inner {
+    width: calc(100% - 40px);
+  }
+
+  .pingo-home main .home-benefits h2 {
+    font-size: 2.1875rem;
+  }
+
+  .home-benefit {
+    gap: 50px;
+  }
+
+  .home-benefit-photo {
+    width: calc(100% - 40px);
+    aspect-ratio: 39 / 29;
+  }
+
+  .home-benefit-copy {
+    width: 70%;
+    min-height: clamp(173px, calc(458px - 71vw), 230px);
+  }
+
+  .pingo-home main .home-benefit-copy h3 {
+    font-size: 1.75rem;
+  }
+
+  .home-benefit-copy p {
+    margin-top: 20px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .home-benefits-controls {
+    margin-top: 30px;
+  }
+
+  .home-visit {
+    min-height: 689px;
+    margin-bottom: var(--home-edge);
+    padding: 100px 20px;
+    border-radius: 15px;
+  }
+
+  .pingo-home main .home-visit-copy h2 {
+    max-width: 310px;
+    font-size: clamp(2.3rem, 12.31vw, 3rem);
+    line-height: 1.0625;
+  }
+
+  .home-visit-copy h2 br {
+    display: none;
+  }
+
+  .home-visit-copy p {
+    max-width: 650px;
+    min-height: 216px;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .home-visit-copy .home-actions {
+    column-gap: clamp(12px, calc(100vw - 360px), 24px);
+  }
+
+  .home-visit .home-actions .home-primary {
+    padding: 8px 20px;
+    font-size: .875rem;
+    line-height: 22px;
+  }
+
+  .home-services {
+    --services-gutter: 20px;
+    padding-block: 60px;
+  }
+
+  .home-services-intro {
+    margin-bottom: 40px;
+  }
+
+  .home-services-intro p {
+    max-width: none;
+    margin-top: 40px;
+    line-height: 24px;
+  }
+
+  .pingo-home main :is(.home-services-intro, .home-locations-heading, .home-news-heading) h2 {
+    font-size: 35px;
+    line-height: 38px;
+  }
+
+  .home-service-link {
+    border-radius: 13px;
+  }
+
+  .home-service-tile {
+    gap: 0;
+    min-height: 0;
+    padding: 30px;
+  }
+
+  .home-service-art {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 30px;
+  }
+
+  .home-service-art img {
+    position: absolute;
+    inset: 0;
+    max-width: none;
+    height: 100%;
+  }
+
+  .pingo-home main .home-service-tile h3 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    line-height: 33px;
+  }
+
+  .home-service-tile p {
+    min-height: 88px;
+    margin-bottom: 20px;
+    font-size: .875rem;
+    line-height: 22px;
+  }
+
+  .home-service-action {
+    min-height: 40px;
+    padding: 8px 20px;
+    font: 400 .875rem/22px PingoBuenos, sans-serif;
+  }
+
+  :is(.home-services, .home-locations) > .related-dots:not(:empty) {
+    margin-top: 40px;
+  }
+
+  .pingo-home :is(.story-collage-room, .story-collage-grooming) {
+    --story-tilt: -5deg;
+  }
+
+  .pingo-home :is(.story-collage-dog, .story-collage-tools) {
+    --story-tilt: 4deg;
+  }
+
+  .pingo-home .story-collage-dog {
+    --story-left: calc(100% - 120px);
+  }
+
+  .pingo-home .story-collage-tools {
+    --story-left: calc(100% - 136px);
+  }
+
+  .pingo-home .story-collage-frame :is(img, video) {
+    border-radius: 15px;
+  }
+
+  .pingo-home :is(.story-collage-dog, .story-collage-grooming, .story-collage-tools) > img {
+    display: none;
+  }
+
+  .pingo-home .home-story-motion {
+    display: block;
+  }
+
+  .pingo-home main .story-collage-copy h2 {
+    font-size: clamp(2.35rem, 12.31vw, 3rem);
+    line-height: 1.0625;
+  }
+
+  .story-collage-copy p {
+    min-height: 120px;
+  }
+
+  .pingo-home .story-collage-copy .home-primary {
+    padding: 8px 20px;
+    line-height: 22px;
+  }
+
+  .home-booking {
+    min-height: 614px;
+    padding: 100px 20px;
+    border-radius: 15px;
+  }
+
+  .pingo-home main .home-booking h2 {
+    font-size: clamp(2.5rem, 12vw, 3rem);
+    line-height: 1.0625;
+  }
+
+  .home-booking-copy p {
+    min-height: 0;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .home-booking-copy .home-actions {
+    column-gap: 24px;
+  }
+
+  .pingo-home .home-booking-copy .home-primary {
+    padding: 8px 20px;
+    line-height: 22px;
+  }
+
+}
+
+@media (width < 768px) {
+  .home-locations {
+    padding-block: 60px;
+  }
+
+  .home-locations-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    min-height: 0;
+    margin-bottom: 60px;
+  }
+
+  .home-locations-heading p {
+    margin-top: 0;
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .home-locations .related-grid {
+    padding-block-end: 0;
+  }
+
+  .pingo-home .home-location-card > div {
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .pingo-home .home-location-card h3 {
+    font-size: clamp(1.5rem, 8.7vw, 2.1875rem);
+    line-height: 1.1;
+  }
+
+  .home-location-card span {
+    padding: 8px clamp(10px, calc(12vw - 28px), 20px);
+    line-height: 24px;
+  }
+
+  .home-news {
+    padding: 60px 20px 20px;
+  }
+
+  .home-news-heading p {
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .home-news-fields {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .home-news-fields input {
+    min-height: 46px;
+    padding-block: 9px;
+  }
+
+  .pingo-home .home-news .home-primary {
+    min-height: 40px;
+    margin-top: 60px;
+    padding: 8px 20px;
+    line-height: 22px;
+  }
+}
+
+@media (480px <= width < 768px) {
+  .home-benefit-copy {
+    min-height: 125px;
+  }
+
+  .home-visit {
+    min-height: clamp(467px, calc(839px - 52vw), 689px);
+    padding-block: 85px;
+  }
+
+  .home-visit-copy p {
+    min-height: 0;
+  }
+
+  .home-service-tile p {
+    min-height: 66px;
+  }
+
+  .home-booking {
+    min-height: clamp(467px, calc(685px - 27vw), 614px);
+    padding-block: 85px;
+  }
+}
+
+@media (700px <= width < 768px) {
+  .home-benefit-copy {
+    min-height: 101px;
+  }
+}

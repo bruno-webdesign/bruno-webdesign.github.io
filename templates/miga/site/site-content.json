@@ -1,0 +1,175 @@
+{
+  "id": "miga",
+  "name": "Miga Confeitaria",
+  "short": "miga",
+  "sector": "Confeitaria e encomendas",
+  "theme": "miga",
+  "ref": "food-01",
+  "reference": "Yann Couvreur",
+  "lead": "Confeitaria de pequenos lotes",
+  "title": "Uma pausa.<br>Um doce<br>da Miga.",
+  "intro": "Tortas, bolos e doces feitos por encomenda. Escolha o sabor, veja as porções e combine a retirada.",
+  "action": "Encomendar",
+  "section": "A vitrine da Miga",
+  "sectionIntro": "Para dividir à mesa ou guardar um pedaço para depois.",
+  "categories": [
+    "Todos",
+    "Bolos e tortas",
+    "Doces",
+    "Para o café"
+  ],
+  "items": [
+    {
+      "id": "chocolate",
+      "name": "Bolo de chocolate",
+      "category": "Bolos e tortas",
+      "price": 128,
+      "unit": "bolo de 15 cm · 8 fatias",
+      "description": "Massa de cacau, recheio cremoso e cobertura de ganache. Um bolo pequeno para dividir depois do almoço.",
+      "ingredients": "Chocolate, cacau, farinha de trigo, ovos, leite e manteiga.",
+      "cell": 0
+    },
+    {
+      "id": "morango",
+      "name": "Torta de morango",
+      "category": "Bolos e tortas",
+      "price": 112,
+      "unit": "torta de 18 cm · 8 fatias",
+      "description": "Massa amanteigada, creme de baunilha e morangos frescos. Montamos perto da retirada para preservar a fruta.",
+      "ingredients": "Morangos, farinha de trigo, leite, ovos, manteiga e baunilha.",
+      "cell": 1
+    },
+    {
+      "id": "choux",
+      "name": "Choux de baunilha",
+      "category": "Doces",
+      "price": 36,
+      "unit": "caixa com 3 unidades",
+      "description": "Massa leve, creme de baunilha e uma casquinha fina de caramelo. Vai em caixa para levar.",
+      "ingredients": "Farinha de trigo, ovos, leite, manteiga, açúcar e baunilha.",
+      "cell": 2
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie da casa",
+      "category": "Doces",
+      "price": 42,
+      "unit": "caixa com 4 unidades",
+      "description": "Casquinha por fora e miolo úmido. Cortamos em quadrados que acompanham bem uma xícara de café.",
+      "ingredients": "Chocolate, cacau, farinha de trigo, ovos, manteiga e açúcar.",
+      "cell": 3
+    },
+    {
+      "id": "limao",
+      "name": "Torta de limão",
+      "category": "Bolos e tortas",
+      "price": 18,
+      "unit": "porção individual",
+      "description": "Creme de limão sobre massa crocante, com merengue tostado na hora do acabamento.",
+      "ingredients": "Limão, farinha de trigo, leite, ovos, manteiga e açúcar.",
+      "cell": 4
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant de amêndoas",
+      "category": "Para o café",
+      "price": 21,
+      "unit": "unidade",
+      "description": "Massa folhada, recheio de amêndoas e lascas douradas. Para quem gosta de café com alguma coisa boa do lado.",
+      "ingredients": "Farinha de trigo, amêndoas, ovos, leite e manteiga.",
+      "cell": 5
+    },
+    {
+      "id": "bolo-laranja",
+      "name": "Bolo de laranja",
+      "category": "Bolos e tortas",
+      "price": 86,
+      "unit": "bolo de 16 cm · 8 fatias",
+      "description": "Bolo de laranja com massa macia e glacê cítrico. As raspas de laranja dão o acabamento.",
+      "ingredients": "Laranja, farinha de trigo, ovos, manteiga e açúcar.",
+      "cell": 6
+    },
+    {
+      "id": "bombons-avela",
+      "name": "Bombons de avelã",
+      "category": "Doces",
+      "price": 32,
+      "unit": "caixa com 4 unidades",
+      "description": "Casquinha de chocolate amargo com recheio cremoso de avelã tostada.",
+      "ingredients": "Chocolate amargo, avelãs, creme de leite e açúcar.",
+      "cell": 7
+    },
+    {
+      "id": "palha-italiana",
+      "name": "Palha italiana",
+      "category": "Doces",
+      "price": 28,
+      "unit": "caixa com 4 unidades",
+      "description": "Brigadeiro de cacau com pedaços de biscoito e uma camada fina de açúcar de confeiteiro.",
+      "ingredients": "Leite condensado, cacau, manteiga, biscoito de trigo e açúcar de confeiteiro.",
+      "cell": 8
+    },
+    {
+      "id": "pao-canela",
+      "name": "Pão de canela",
+      "category": "Para o café",
+      "price": 16,
+      "unit": "unidade",
+      "description": "Massa macia enrolada com canela e açúcar mascavo, com um fio de glacê de baunilha.",
+      "ingredients": "Farinha de trigo, leite, ovos, manteiga, fermento, açúcar mascavo, canela e baunilha.",
+      "cell": 9
+    },
+    {
+      "id": "madeleines-limao",
+      "name": "Madeleines de limão",
+      "category": "Para o café",
+      "price": 24,
+      "unit": "caixa com 3 unidades",
+      "description": "Bolinhos amanteigados em formato de concha, com raspas de limão na massa.",
+      "ingredients": "Farinha de trigo, manteiga, ovos, açúcar, limão e fermento.",
+      "cell": 10
+    },
+    {
+      "id": "cookie-chocolate",
+      "name": "Cookie de chocolate",
+      "category": "Para o café",
+      "price": 14,
+      "unit": "unidade",
+      "description": "Cookie dourado nas bordas e macio no centro, com pedaços de chocolate amargo.",
+      "ingredients": "Farinha de trigo, chocolate amargo, manteiga, ovos, açúcar mascavo e fermento.",
+      "cell": 11
+    }
+  ],
+  "storyTitle": "Tem uma mesa<br>para reunir?",
+  "story": "Um aniversário em casa, um café no escritório ou uma visita no fim de semana. Conte quantas pessoas vão estar e a data que você tem em mente.",
+  "facts": [
+    [
+      "Entrega",
+      "Consulte a disponibilidade de entrega ao encomendar."
+    ],
+    [
+      "Compra na loja",
+      "Consulte a disponibilidade dos doces para compra presencial."
+    ],
+    [
+      "Encomende e retire",
+      "Consulte com 48 horas de antecedência e combine a retirada."
+    ]
+  ],
+  "faqs": [
+    [
+      "Posso misturar os sabores?",
+      "Sim. Você pode incluir doces diferentes na consulta. Para caixas especiais, conte a quantidade e a ocasião."
+    ],
+    [
+      "Como informo uma restrição alimentar?",
+      "Descreva a restrição na consulta e confirme os ingredientes antes de encomendar. A cozinha trabalha com trigo, leite, ovos e castanhas."
+    ],
+    [
+      "A consulta confirma a encomenda?",
+      "A encomenda depende de disponibilidade, valor e retirada combinados. Nesta demonstração, você prepara um resumo para copiar; nada é enviado."
+    ]
+  ],
+  "officialLogo": "b",
+  "logoUrl": "/templates/miga/site/assets/logo-b-dark.svg"
+}

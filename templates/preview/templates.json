@@ -1,0 +1,832 @@
+{
+  "nove-patios": {
+    "name": "Nove Pátios",
+    "root": "/templates/nove-patios/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "projetos.html",
+        "name": "Projetos",
+        "group": ""
+      },
+      {
+        "file": "casa-do-patio.html",
+        "name": "Casa do Pátio",
+        "group": ""
+      },
+      {
+        "file": "apartamento-ipe.html",
+        "name": "Apartamento Ipê",
+        "group": ""
+      },
+      {
+        "file": "casa-da-encosta.html",
+        "name": "Casa da Encosta",
+        "group": ""
+      },
+      {
+        "file": "servicos.html",
+        "name": "Serviços",
+        "group": ""
+      },
+      {
+        "file": "estudio.html",
+        "name": "Estúdio",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato",
+        "group": ""
+      }
+    ]
+  },
+  "alva": {
+    "name": "Alva",
+    "root": "/templates/alva/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "clinica.html",
+        "name": "A clínica",
+        "group": ""
+      },
+      {
+        "file": "laboratorio.html",
+        "name": "Laboratório",
+        "group": ""
+      },
+      {
+        "file": "prevencao.html",
+        "name": "Prevenção",
+        "group": ""
+      },
+      {
+        "file": "restauracao.html",
+        "name": "Restauração",
+        "group": ""
+      },
+      {
+        "file": "estetica.html",
+        "name": "Estética dental",
+        "group": ""
+      },
+      {
+        "file": "tecnologia.html",
+        "name": "Tecnologia",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato",
+        "group": ""
+      }
+    ]
+  },
+  "dobra": {
+    "name": "Dobra",
+    "root": "/templates/dobra/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "estudio.html",
+        "name": "O estúdio",
+        "group": ""
+      },
+      {
+        "file": "aulas.html",
+        "name": "Aulas",
+        "group": ""
+      },
+      {
+        "file": "cafe.html",
+        "name": "Café",
+        "group": ""
+      },
+      {
+        "file": "precos.html",
+        "name": "Valores",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Agendar aula",
+        "group": ""
+      }
+    ]
+  },
+  "matiz": {
+    "name": "Matiz",
+    "root": "/templates/matiz/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "estudio.html",
+        "name": "O estúdio",
+        "group": ""
+      },
+      {
+        "file": "servicos.html",
+        "name": "Serviços",
+        "group": ""
+      },
+      {
+        "file": "artigos.html",
+        "name": "Artigos",
+        "group": ""
+      },
+      {
+        "file": "staff-nina-duarte.html",
+        "name": "Nina Duarte",
+        "group": "Equipe"
+      },
+      {
+        "file": "staff-clara-reis.html",
+        "name": "Clara Reis",
+        "group": "Equipe"
+      },
+      {
+        "file": "staff-rafael-nunes.html",
+        "name": "Rafael Nunes",
+        "group": "Equipe"
+      },
+      {
+        "file": "staff-beatriz-lima.html",
+        "name": "Beatriz Lima",
+        "group": "Equipe"
+      },
+      {
+        "file": "artigo-leave-in-e-condicionador.html",
+        "name": "Leave-in e condicionador. Quando usar cada um?",
+        "group": "Artigos"
+      },
+      {
+        "file": "artigo-antes-de-mudar-a-cor.html",
+        "name": "O que conversar antes de mudar a cor do cabelo",
+        "group": "Artigos"
+      },
+      {
+        "file": "artigo-finalizar-cachos-sem-pesar.html",
+        "name": "Como finalizar cachos sem pesar",
+        "group": "Artigos"
+      },
+      {
+        "file": "artigo-secar-o-cabelo-com-menos-calor.html",
+        "name": "Secador e chapinha. Como usar menos calor",
+        "group": "Artigos"
+      },
+      {
+        "file": "artigo-corte-em-camadas.html",
+        "name": "Corte em camadas para a sua rotina",
+        "group": "Artigos"
+      }
+    ]
+  },
+  "pingo": {
+    "name": "Pingo",
+    "root": "/templates/pingo/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "nossa-historia.html",
+        "name": "Nossa história",
+        "group": ""
+      },
+      {
+        "file": "batel.html",
+        "name": "Batel",
+        "group": ""
+      },
+      {
+        "file": "tosa.html",
+        "name": "Tosa",
+        "group": ""
+      },
+      {
+        "file": "duvidas.html",
+        "name": "Perguntas frequentes",
+        "group": ""
+      },
+      {
+        "file": "planos.html",
+        "name": "Planos",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato",
+        "group": ""
+      }
+    ]
+  },
+  "dito": {
+    "name": "Dito",
+    "root": "/templates/dito/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "a-dito.html",
+        "name": "A Dito",
+        "group": ""
+      },
+      {
+        "file": "como-funciona.html",
+        "name": "Como funciona",
+        "group": ""
+      },
+      {
+        "file": "conversa.html",
+        "name": "Vamos conversar",
+        "group": ""
+      },
+      {
+        "file": "casos.html",
+        "name": "Casos ilustrativos",
+        "group": ""
+      },
+      {
+        "file": "caso-fila-de-pedidos.html",
+        "name": "Uma fila de pedidos",
+        "group": "Casos"
+      },
+      {
+        "file": "diagnostico.html",
+        "name": "Diagnóstico",
+        "group": ""
+      },
+      {
+        "file": "gestao-de-pessoas.html",
+        "name": "Gestão de pessoas",
+        "group": ""
+      },
+      {
+        "file": "recursos.html",
+        "name": "Recursos",
+        "group": ""
+      },
+      {
+        "file": "artigo-mapa-de-pedidos.html",
+        "name": "Onde os pedidos esperam?",
+        "group": "Artigos"
+      },
+      {
+        "file": "artigos.html",
+        "name": "Artigos",
+        "group": ""
+      },
+      {
+        "file": "podcasts.html",
+        "name": "Conversas em roteiro",
+        "group": ""
+      }
+    ]
+  },
+  "vespera": {
+    "name": "Véspera",
+    "root": "/templates/vespera/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "destinos.html",
+        "name": "Destinos",
+        "group": ""
+      },
+      {
+        "file": "cartoes-presente.html",
+        "name": "Cartões-presente",
+        "group": ""
+      },
+      {
+        "file": "arredores.html",
+        "name": "Conceito",
+        "group": ""
+      },
+      {
+        "file": "sao-francisco-de-paula.html",
+        "name": "São Francisco de Paula",
+        "group": ""
+      },
+      {
+        "file": "cambara-do-sul.html",
+        "name": "Cambará do Sul",
+        "group": ""
+      },
+      {
+        "file": "sao-joaquim.html",
+        "name": "São Joaquim",
+        "group": ""
+      },
+      {
+        "file": "campo.html",
+        "name": "Cabana Campo",
+        "group": "Cabanas"
+      },
+      {
+        "file": "horizonte.html",
+        "name": "Cabana Horizonte",
+        "group": "Cabanas"
+      },
+      {
+        "file": "escarpa.html",
+        "name": "Cabana Escarpa",
+        "group": "Cabanas"
+      },
+      {
+        "file": "mirante.html",
+        "name": "Cabana Mirante",
+        "group": "Cabanas"
+      },
+      {
+        "file": "macieira.html",
+        "name": "Cabana Macieira",
+        "group": "Cabanas"
+      },
+      {
+        "file": "pomar.html",
+        "name": "Cabana Pomar",
+        "group": "Cabanas"
+      }
+    ]
+  },
+  "miga": {
+    "name": "Miga",
+    "root": "/templates/miga/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "doces.html",
+        "name": "Os doces",
+        "group": ""
+      },
+      {
+        "file": "a-casa.html",
+        "name": "A casa",
+        "group": ""
+      },
+      {
+        "file": "lojas.html",
+        "name": "Lojas",
+        "group": ""
+      },
+      {
+        "file": "doce-chocolate.html",
+        "name": "Bolo de chocolate",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-morango.html",
+        "name": "Torta de morango",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-choux.html",
+        "name": "Choux de baunilha",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-brownie.html",
+        "name": "Brownie da casa",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-limao.html",
+        "name": "Torta de limão",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-croissant.html",
+        "name": "Croissant de amêndoas",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-bolo-laranja.html",
+        "name": "Bolo de laranja",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-bombons-avela.html",
+        "name": "Bombons de avelã",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-palha-italiana.html",
+        "name": "Palha italiana",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-pao-canela.html",
+        "name": "Pão de canela",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-madeleines-limao.html",
+        "name": "Madeleines de limão",
+        "group": "Doces"
+      },
+      {
+        "file": "doce-cookie-chocolate.html",
+        "name": "Cookie de chocolate",
+        "group": "Doces"
+      }
+    ]
+  },
+  "taco-da-rua": {
+    "name": "Taco da Rua",
+    "root": "/templates/taco-da-rua/site/",
+    "home": "inicio.html",
+    "pages": [
+      {
+        "file": "inicio.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "index.html",
+        "name": "Cardápio",
+        "group": ""
+      },
+      {
+        "file": "a-cozinha.html",
+        "name": "A cozinha",
+        "group": ""
+      },
+      {
+        "file": "fidelidade.html",
+        "name": "Fidelidade",
+        "group": ""
+      },
+      {
+        "file": "eventos.html",
+        "name": "Eventos",
+        "group": ""
+      },
+      {
+        "file": "faq.html",
+        "name": "Dúvidas",
+        "group": ""
+      },
+      {
+        "file": "sobre.html",
+        "name": "Sobre",
+        "group": ""
+      },
+      {
+        "file": "carreiras.html",
+        "name": "Carreiras",
+        "group": ""
+      },
+      {
+        "file": "localizacoes.html",
+        "name": "Localizações",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato",
+        "group": ""
+      },
+      {
+        "file": "prato-frango.html",
+        "name": "Tacos de frango",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-burrito.html",
+        "name": "Burrito de carne",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-bowl-frango.html",
+        "name": "Bowl de frango e milho",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-quesadilla.html",
+        "name": "Quesadilla de queijo",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-nachos.html",
+        "name": "Nachos com cheddar",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-chips-guacamole.html",
+        "name": "Chips com guacamole",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-churros.html",
+        "name": "Churros com chocolate",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-limonada-classica.html",
+        "name": "Limonada clássica",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "termos-de-servico.html",
+        "name": "Termos de Serviço",
+        "group": ""
+      },
+      {
+        "file": "prato-veggie.html",
+        "name": "Tacos de feijão e milho",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-taco-carne.html",
+        "name": "Tacos de carne desfiada",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-taco-porco.html",
+        "name": "Tacos de porco e abacaxi",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-burrito-frango.html",
+        "name": "Burrito de frango picante",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-burrito-carnitas.html",
+        "name": "Burrito de carnitas",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-burrito-cogumelos.html",
+        "name": "Burrito de cogumelos",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-bowl.html",
+        "name": "Bowl de cogumelos",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-bowl-carne.html",
+        "name": "Bowl de carne desfiada",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-bowl-abacate.html",
+        "name": "Bowl de abacate e feijão",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-quesadilla-frango.html",
+        "name": "Quesadilla de frango",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-churros-doce-de-leite.html",
+        "name": "Churros com doce de leite",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-bolo-tres-leites.html",
+        "name": "Bolo três leites",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-pudim-caramelo.html",
+        "name": "Pudim de caramelo",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-limonada-morango.html",
+        "name": "Limonada de morango",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-limonada-hortela.html",
+        "name": "Limonada com hortelã",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-limonada-maracuja.html",
+        "name": "Limonada de maracujá",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-suco-laranja.html",
+        "name": "Suco de laranja",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-suco-abacaxi.html",
+        "name": "Suco de abacaxi",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-suco-uva.html",
+        "name": "Suco de uva",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-suco-goiaba.html",
+        "name": "Suco de goiaba",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-refri-cola.html",
+        "name": "Cola",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-refri-cola-zero.html",
+        "name": "Cola zero",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-refri-limao.html",
+        "name": "Refrigerante de limão",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-refri-guarana.html",
+        "name": "Guaraná",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-agua-sem-gas.html",
+        "name": "Água sem gás",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-agua-com-gas.html",
+        "name": "Água com gás",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-agua-sem-gas-grande.html",
+        "name": "Água sem gás grande",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-agua-com-gas-grande.html",
+        "name": "Água com gás grande",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-cerveja-lager.html",
+        "name": "Lager",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-cerveja-pilsen.html",
+        "name": "Pilsen",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-cerveja-ipa.html",
+        "name": "IPA",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "prato-cerveja-zero.html",
+        "name": "Lager sem álcool",
+        "group": "Itens do cardápio"
+      },
+      {
+        "file": "localizacao-batel.html",
+        "name": "Batel",
+        "group": "Localizações"
+      },
+      {
+        "file": "localizacao-centro.html",
+        "name": "Centro",
+        "group": "Localizações"
+      },
+      {
+        "file": "localizacao-agua-verde.html",
+        "name": "Água Verde",
+        "group": "Localizações"
+      },
+      {
+        "file": "localizacao-juveve.html",
+        "name": "Juvevê",
+        "group": "Localizações"
+      },
+      {
+        "file": "localizacao-santa-felicidade.html",
+        "name": "Santa Felicidade",
+        "group": "Localizações"
+      },
+      {
+        "file": "localizacao-merces.html",
+        "name": "Mercês",
+        "group": "Localizações"
+      }
+    ]
+  },
+  "haste": {
+    "name": "Haste",
+    "root": "/templates/haste/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início",
+        "group": ""
+      },
+      {
+        "file": "sobre.html",
+        "name": "A Haste",
+        "group": ""
+      },
+      {
+        "file": "buques.html",
+        "name": "Buquês",
+        "group": ""
+      },
+      {
+        "file": "arranjos.html",
+        "name": "Arranjos de mesa",
+        "group": ""
+      },
+      {
+        "file": "duvidas.html",
+        "name": "Dúvidas",
+        "group": ""
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato",
+        "group": ""
+      },
+      {
+        "file": "loja.html",
+        "name": "A loja",
+        "group": ""
+      },
+      {
+        "file": "escola.html",
+        "name": "Escola",
+        "group": ""
+      },
+      {
+        "file": "nupcial.html",
+        "name": "Nupcial",
+        "group": ""
+      },
+      {
+        "file": "producao.html",
+        "name": "Produção floral",
+        "group": ""
+      },
+      {
+        "file": "colecao.html",
+        "name": "Coleção",
+        "group": ""
+      },
+      {
+        "file": "sob-encomenda.html",
+        "name": "Uma combinação sua",
+        "group": ""
+      }
+    ]
+  }
+}

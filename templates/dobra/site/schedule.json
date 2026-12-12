@@ -1,0 +1,307 @@
+{
+  "days": [
+    {
+      "id": "seg",
+      "name": "Segunda"
+    },
+    {
+      "id": "ter",
+      "name": "Terça"
+    },
+    {
+      "id": "qua",
+      "name": "Quarta"
+    },
+    {
+      "id": "qui",
+      "name": "Quinta"
+    },
+    {
+      "id": "sex",
+      "name": "Sexta"
+    }
+  ],
+  "modalities": [
+    {
+      "id": "aparelhos",
+      "name": "Pilates em aparelhos"
+    },
+    {
+      "id": "solo",
+      "name": "Solo e mobilidade"
+    },
+    {
+      "id": "barre",
+      "name": "Barre",
+      "room": "solo",
+      "description": "Sequências inspiradas no balé, com exercícios de equilíbrio, força e controle."
+    },
+    {
+      "id": "yoga-aquecido",
+      "name": "Yoga aquecido",
+      "room": "solo",
+      "description": "Posturas de yoga em sala aquecida, com atenção à respiração e ao ritmo de cada movimento."
+    },
+    {
+      "id": "pilates-aquecido",
+      "name": "Pilates aquecido",
+      "room": "solo",
+      "description": "Exercícios de pilates no colchonete em sala aquecida, com foco em estabilidade e controle."
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "room": "solo",
+      "description": "Uma prática de posturas e respiração para trabalhar equilíbrio e mobilidade."
+    },
+    {
+      "id": "hiit",
+      "name": "HIIT",
+      "room": "solo",
+      "description": "Treino em intervalos com exercícios de força e condicionamento, intercalados com pausas."
+    }
+  ],
+  "slots": [
+    {
+      "id": "seg-0700-aparelhos",
+      "occupied": 4,
+      "day": "seg",
+      "dayName": "Segunda",
+      "time": "07:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "seg-0800-solo",
+      "occupied": 5,
+      "day": "seg",
+      "dayName": "Segunda",
+      "time": "08:00",
+      "period": "manha",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "seg-1800-aparelhos",
+      "occupied": 6,
+      "day": "seg",
+      "dayName": "Segunda",
+      "time": "18:00",
+      "period": "noite",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "seg-1900-solo",
+      "occupied": 7,
+      "day": "seg",
+      "dayName": "Segunda",
+      "time": "19:00",
+      "period": "noite",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "ter-0700-solo",
+      "occupied": 6,
+      "day": "ter",
+      "dayName": "Terça",
+      "time": "07:00",
+      "period": "manha",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "ter-0900-aparelhos",
+      "occupied": 4,
+      "day": "ter",
+      "dayName": "Terça",
+      "time": "09:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "ter-1800-solo",
+      "occupied": 8,
+      "day": "ter",
+      "dayName": "Terça",
+      "time": "18:00",
+      "period": "noite",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "ter-1900-aparelhos",
+      "occupied": 5,
+      "day": "ter",
+      "dayName": "Terça",
+      "time": "19:00",
+      "period": "noite",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qua-0700-aparelhos",
+      "occupied": 4,
+      "day": "qua",
+      "dayName": "Quarta",
+      "time": "07:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qua-0800-aparelhos",
+      "occupied": 6,
+      "day": "qua",
+      "dayName": "Quarta",
+      "time": "08:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qua-1800-solo",
+      "occupied": 6,
+      "day": "qua",
+      "dayName": "Quarta",
+      "time": "18:00",
+      "period": "noite",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "qua-1900-aparelhos",
+      "occupied": 3,
+      "day": "qua",
+      "dayName": "Quarta",
+      "time": "19:00",
+      "period": "noite",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qui-0700-solo",
+      "occupied": 7,
+      "day": "qui",
+      "dayName": "Quinta",
+      "time": "07:00",
+      "period": "manha",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "qui-0900-aparelhos",
+      "occupied": 3,
+      "day": "qui",
+      "dayName": "Quinta",
+      "time": "09:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qui-1800-aparelhos",
+      "occupied": 5,
+      "day": "qui",
+      "dayName": "Quinta",
+      "time": "18:00",
+      "period": "noite",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "qui-1900-solo",
+      "occupied": 8,
+      "day": "qui",
+      "dayName": "Quinta",
+      "time": "19:00",
+      "period": "noite",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "sex-0700-aparelhos",
+      "occupied": 3,
+      "day": "sex",
+      "dayName": "Sexta",
+      "time": "07:00",
+      "period": "manha",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "sex-0800-solo",
+      "occupied": 6,
+      "day": "sex",
+      "dayName": "Sexta",
+      "time": "08:00",
+      "period": "manha",
+      "modality": "solo",
+      "label": "Solo e mobilidade"
+    },
+    {
+      "id": "sex-1800-aparelhos",
+      "occupied": 6,
+      "day": "sex",
+      "dayName": "Sexta",
+      "time": "18:00",
+      "period": "noite",
+      "modality": "aparelhos",
+      "label": "Pilates em aparelhos"
+    },
+    {
+      "id": "seg-1000-barre",
+      "occupied": 4,
+      "day": "seg",
+      "dayName": "Segunda",
+      "time": "10:00",
+      "period": "manha",
+      "modality": "barre",
+      "label": "Barre"
+    },
+    {
+      "id": "ter-1700-yoga-aquecido",
+      "occupied": 5,
+      "day": "ter",
+      "dayName": "Terça",
+      "time": "17:00",
+      "period": "noite",
+      "modality": "yoga-aquecido",
+      "label": "Yoga aquecido"
+    },
+    {
+      "id": "qua-1000-pilates-aquecido",
+      "occupied": 6,
+      "day": "qua",
+      "dayName": "Quarta",
+      "time": "10:00",
+      "period": "manha",
+      "modality": "pilates-aquecido",
+      "label": "Pilates aquecido"
+    },
+    {
+      "id": "qui-1700-yoga",
+      "occupied": 3,
+      "day": "qui",
+      "dayName": "Quinta",
+      "time": "17:00",
+      "period": "noite",
+      "modality": "yoga",
+      "label": "Yoga"
+    },
+    {
+      "id": "sex-1000-hiit",
+      "occupied": 6,
+      "day": "sex",
+      "dayName": "Sexta",
+      "time": "10:00",
+      "period": "manha",
+      "modality": "hiit",
+      "label": "HIIT"
+    }
+  ],
+  "demonstrative": true
+}

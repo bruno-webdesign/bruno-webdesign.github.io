@@ -1,0 +1,136 @@
+{
+  "categories": [
+    {
+      "id": "todos",
+      "name": "Todos"
+    },
+    {
+      "id": "cor",
+      "name": "Cor"
+    },
+    {
+      "id": "iluminacao",
+      "name": "Iluminação"
+    },
+    {
+      "id": "corte",
+      "name": "Corte e finalização"
+    }
+  ],
+  "items": [
+    {
+      "id": "castanho-mel",
+      "title": "Castanho com luz mel",
+      "categories": [
+        "iluminacao"
+      ],
+      "service": "iluminacao",
+      "image": "castanho-mel",
+      "alt": "Imagem conceitual de cabelo castanho ondulado com iluminação mel, visto de três quartos por trás"
+    },
+    {
+      "id": "ruivo-cobre",
+      "title": "Ruivo acobreado",
+      "categories": [
+        "cor",
+        "corte"
+      ],
+      "service": "cor",
+      "image": "ruivo-cobre",
+      "alt": "Retrato conceitual de mulher com cabelo ruivo acobreado na altura dos ombros"
+    },
+    {
+      "id": "loiro-manteiga",
+      "title": "Loiro com raiz natural",
+      "categories": [
+        "cor",
+        "iluminacao"
+      ],
+      "service": "iluminacao",
+      "image": "loiro-manteiga",
+      "alt": "Imagem conceitual de cabelo loiro de comprimento médio a longo, com raiz mais escura"
+    },
+    {
+      "id": "cachos-castanhos",
+      "title": "Cachos em camadas",
+      "categories": [
+        "corte"
+      ],
+      "service": "corte",
+      "image": "cachos-castanhos",
+      "alt": "Retrato conceitual de mulher negra com cabelo cacheado castanho em camadas"
+    },
+    {
+      "id": "textura",
+      "title": "Textura e reflexos",
+      "categories": [
+        "iluminacao"
+      ],
+      "service": "iluminacao",
+      "image": "textura",
+      "alt": "Detalhe conceitual de mechas castanhas com reflexos mel e textura ondulada"
+    },
+    {
+      "id": "resultado-mel",
+      "title": "Castanho com luz mel",
+      "categories": [
+        "iluminacao"
+      ],
+      "service": "iluminacao",
+      "image": "resultado-mel",
+      "alt": "Cabelo castanho longo com mechas mel e ondas soltas"
+    },
+    {
+      "id": "resultado-ruivo",
+      "title": "Ruivo acobreado",
+      "categories": [
+        "cor",
+        "corte"
+      ],
+      "service": "cor",
+      "image": "resultado-ruivo",
+      "alt": "Cabelo ruivo acobreado na altura dos ombros, com franja e camadas"
+    },
+    {
+      "id": "resultado-loiro",
+      "title": "Loiro bege",
+      "categories": [
+        "cor",
+        "iluminacao"
+      ],
+      "service": "iluminacao",
+      "image": "resultado-loiro",
+      "alt": "Cabelo loiro bege com raiz esfumada e pontas escovadas"
+    },
+    {
+      "id": "resultado-cachos",
+      "title": "Cachos definidos",
+      "categories": [
+        "corte"
+      ],
+      "service": "corte",
+      "image": "resultado-cachos",
+      "alt": "Cachos castanhos com corte arredondado e camadas"
+    },
+    {
+      "id": "resultado-bob",
+      "title": "Bob reto",
+      "categories": [
+        "corte"
+      ],
+      "service": "corte",
+      "image": "resultado-bob",
+      "alt": "Cabelo castanho-escuro em corte bob reto na altura do queixo"
+    },
+    {
+      "id": "resultado-pixie",
+      "title": "Pixie grisalho",
+      "categories": [
+        "corte"
+      ],
+      "service": "corte",
+      "image": "resultado-pixie",
+      "alt": "Cabelo grisalho curto em corte pixie texturizado"
+    }
+  ]
+}

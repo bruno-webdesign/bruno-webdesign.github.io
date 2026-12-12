@@ -1,0 +1,100 @@
+{
+  "project": "Dito Gestão para Pequenos Negócios",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "a-dito.html",
+      "name": "A Dito"
+    },
+    {
+      "file": "como-funciona.html",
+      "name": "Como funciona"
+    },
+    {
+      "file": "conversa.html",
+      "name": "Vamos conversar"
+    },
+    {
+      "file": "casos.html",
+      "name": "Casos ilustrativos"
+    },
+    {
+      "file": "caso-fila-de-pedidos.html",
+      "name": "Uma fila de pedidos"
+    },
+    {
+      "file": "diagnostico.html",
+      "name": "Diagnóstico"
+    },
+    {
+      "file": "gestao-de-pessoas.html",
+      "name": "Gestão de pessoas"
+    },
+    {
+      "file": "recursos.html",
+      "name": "Recursos"
+    },
+    {
+      "file": "artigo-mapa-de-pedidos.html",
+      "name": "Onde os pedidos esperam?"
+    },
+    {
+      "file": "artigos.html",
+      "name": "Artigos"
+    },
+    {
+      "file": "podcasts.html",
+      "name": "Conversas em roteiro"
+    }
+  ],
+  "reference": {
+    "name": "The Ready",
+    "url": "https://www.theready.com/",
+    "desktop": "../../../webdesign-2026/assets/sector-21-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-21-mobile.jpg"
+  },
+  "logos": [
+    "a",
+    "b"
+  ],
+  "topics": [
+    {
+      "id": "rotina",
+      "name": "Rotina e processos",
+      "short": "Rotina",
+      "description": "Entender como uma tarefa começa, passa de uma pessoa para outra e termina.",
+      "file": "como-funciona.html#como-avancar",
+      "image": "painel"
+    },
+    {
+      "id": "responsabilidades",
+      "name": "Responsabilidades",
+      "short": "Responsabilidades",
+      "description": "Conversar sobre quem acompanha, participa e decide cada atividade.",
+      "file": "como-funciona.html#como-avancar",
+      "image": "equipe"
+    },
+    {
+      "id": "prioridades",
+      "name": "Prioridades",
+      "short": "Prioridades",
+      "description": "Escolher o próximo passo e o que acompanhar ao longo do trabalho.",
+      "file": "como-funciona.html#como-avancar",
+      "image": "acompanhamento"
+    }
+  ],
+  "photoAlt": {
+    "encontro-vertical": "Cena conceitual de três pessoas organizando cartões em uma mesa, em enquadramento vertical",
+    "encontro-horizontal": "Enquadramento horizontal conceitual do mesmo grupo e sala de trabalho",
+    "painel": "Cena conceitual de duas mulheres organizando cartões no painel de papel",
+    "materiais": "Detalhe conceitual de mãos, cartões, cadernos e jarra azul sobre a mesa",
+    "conversa": "Conversa conceitual entre duas mulheres à mesa do estúdio",
+    "equipe": "Grupo conceitual de três pessoas discutindo atividades à mesa",
+    "acompanhamento": "Cena conceitual do mesmo grupo acompanhando cartões no painel",
+    "espaco": "Ambiente conceitual do estúdio, com mesa de madeira, cadeiras e janelas laterais"
+  }
+}

@@ -1,0 +1,16 @@
+@font-face{font-family:'Anton';src:url('fonts/Anton-Regular.ttf') format('truetype');font-weight:400;font-display:swap;}
+@font-face{font-family:'InterTight';src:url('fonts/InterTight[wght].ttf') format('truetype');font-weight:100 900;font-display:swap;}
+@font-face{font-family:'Karla';src:url('fonts/Karla[wght].ttf') format('truetype');font-weight:200 800;font-display:swap;}
+@font-face{font-family:'Cormorant';src:url('fonts/CormorantGaramond[wght].ttf') format('truetype');font-weight:300 700;font-display:swap;}
+@font-face{font-family:'PublicSans';src:url('fonts/PublicSans[wght].ttf') format('truetype');font-weight:100 900;font-display:swap;}
+@font-face{font-family:'Figtree';src:url('fonts/Figtree[wght].ttf') format('truetype');font-weight:300 900;font-display:swap;}
+@font-face{font-family:'BodoniModa';src:url('fonts/BodoniModa[opsz,wght].ttf') format('truetype');font-weight:400 900;font-display:swap;}
+@font-face{font-family:'Lato';src:url('fonts/Lato-Regular.ttf') format('truetype');font-weight:400;font-display:swap;}
+@font-face{font-family:'Lato';src:url('fonts/Lato-Bold.ttf') format('truetype');font-weight:700;font-display:swap;}
+@font-face{font-family:'PlexMono';src:url('fonts/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400;font-display:swap;}
+@font-face{font-family:'Fraunces';src:url('fonts/Fraunces[SOFT,WONK,opsz,wght].ttf') format('truetype');font-weight:100 900;font-display:swap;}
+@font-face{font-family:'Overused';src:url('fonts/overused.woff2') format('woff2');font-weight:300 900;font-display:swap;}
+@font-face{font-family:'Instrument';src:url('fonts/instrument.ttf') format('truetype');font-weight:400;font-display:swap;}
+@font-face{font-family:'InstrumentItalic';font-style:italic;src:url('fonts/instrument-italic.ttf') format('truetype');font-weight:400;font-display:swap;}
+
+body[data-fidelity] h1 br,body[data-fidelity] h2 br{display:initial}

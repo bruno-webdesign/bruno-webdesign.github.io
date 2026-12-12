@@ -1,0 +1,7 @@
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const menuButton=document.querySelector('.menu-toggle,.menu-button');
+if(menuButton){const syncMenu=()=>{document.body.style.overflow=menuButton.getAttribute('aria-expanded')==='true'?'hidden':''};new MutationObserver(syncMenu).observe(menuButton,{attributes:true,attributeFilter:['aria-expanded']});document.querySelector('.menu-dialog')?.addEventListener('close',()=>{document.body.style.overflow=''});}
+document.querySelector('#mobile-nav')?.addEventListener('click',e=>{if(e.target.closest('a'))document.body.style.overflow=''});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.style.overflow=''});
+
+const stage=document.querySelector('.alva-scroll-stage');const track=document.querySelector('.alva-scroll-track');if(stage&&track){let frame=false;function update(){frame=false;if(motion.matches||innerWidth<=800){track.style.transform='';return}const box=stage.getBoundingClientRect();const progress=Math.min(1,Math.max(0,-box.top/innerHeight));track.style.transform=`translateX(${-progress*50}%)`}addEventListener('scroll',()=>{if(!frame){frame=true;requestAnimationFrame(update)}},{passive:true});addEventListener('resize',update);motion.addEventListener('change',update);document.querySelector('.hero-scroll')?.addEventListener('click',e=>{if(motion.matches||innerWidth<=800)return;e.preventDefault();window.scrollTo({top:stage.offsetTop+innerHeight,behavior:'smooth'})});update()}

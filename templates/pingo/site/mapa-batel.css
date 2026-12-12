@@ -1,0 +1,62 @@
+.space-location-map .space-map-surface {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: inherit;
+}
+.space-location-map .leaflet-tile-pane {
+  filter: invert(.86) grayscale(.6) sepia(.28) hue-rotate(175deg) saturate(1.5) brightness(1.12);
+}
+.space-location-map .leaflet-container img.leaflet-tile { border-radius: 0; }
+.space-location-map .space-map-pin {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--space-orange);
+  color: var(--space-ink);
+  box-shadow: 0 2px 6px #23283480;
+  font: 600 1.15rem/1 PingoBuenos, sans-serif;
+}
+.space-location-map .space-map-pin:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+.space-location-map .leaflet-popup-content {
+  color: var(--space-ink);
+  font: 400 .875rem/1.5 PingoBuenos, sans-serif;
+}
+.space-location-map .leaflet-popup-content p { margin: 6px 0; }
+.space-location-map .leaflet-popup-content a { text-decoration: underline; text-underline-offset: .22em; }
+.space-location-map .leaflet-container .leaflet-control-attribution {
+  background: #202637;
+  color: white;
+  padding: 2px 6px;
+}
+.space-location-map .leaflet-control-attribution a { color: inherit; text-decoration: underline; }
+.space-map-fallback {
+  position: absolute;
+  z-index: 1;
+  inset: 50% 16px auto;
+  transform: translateY(-50%);
+  text-align: center;
+  pointer-events: none;
+}
+.space-map-fallback p:not(:empty) { margin-bottom: 8px; }
+.space-map-fallback a { text-decoration: underline; text-underline-offset: .22em; pointer-events: auto; }
+
+#unidade-batel .space-location-map {
+  --space-ink: var(--ink);
+  --space-orange: #ffbb67;
+  position: relative;
+  height: clamp(250px, 42dvh, 340px);
+  margin-block-start: 16px;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #464958 url('assets/mapa-ilustrativo-batel.webp') center / cover no-repeat;
+  color: white;
+}
+#unidade-batel .space-map-fallback {
+  inset: auto 12px 12px;
+  transform: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #202637;
+}

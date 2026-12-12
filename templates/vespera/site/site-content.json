@@ -1,0 +1,208 @@
+{
+  "project": "Véspera Cabanas",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "destinos.html",
+      "name": "Destinos"
+    },
+    {
+      "file": "cartoes-presente.html",
+      "name": "Cartões-presente"
+    },
+    {
+      "file": "arredores.html",
+      "name": "Conceito"
+    },
+    {
+      "file": "sao-francisco-de-paula.html",
+      "name": "São Francisco de Paula"
+    },
+    {
+      "file": "cambara-do-sul.html",
+      "name": "Cambará do Sul"
+    },
+    {
+      "file": "sao-joaquim.html",
+      "name": "São Joaquim"
+    },
+    {
+      "file": "campo.html",
+      "name": "Cabana Campo"
+    },
+    {
+      "file": "horizonte.html",
+      "name": "Cabana Horizonte"
+    },
+    {
+      "file": "escarpa.html",
+      "name": "Cabana Escarpa"
+    },
+    {
+      "file": "mirante.html",
+      "name": "Cabana Mirante"
+    },
+    {
+      "file": "macieira.html",
+      "name": "Cabana Macieira"
+    },
+    {
+      "file": "pomar.html",
+      "name": "Cabana Pomar"
+    }
+  ],
+  "cabins": [
+    {
+      "id": "campo",
+      "name": "Campo",
+      "area": 40,
+      "capacity": 2,
+      "bed": "Uma cama king",
+      "view": "Campo e araucárias",
+      "description": "Um pavilhão térreo de madeira escura, com cobertura plana e fachada de vidro. O deck fica de frente para o campo e a copa de apoio atende duas pessoas.",
+      "features": [
+        "Cama king",
+        "Copa de apoio",
+        "Deck com duas cadeiras",
+        "Climatização"
+      ],
+      "image": "campo",
+      "architecture": "Pavilhão de vidro",
+      "outdoor": "Deck para dois"
+    },
+    {
+      "id": "mata",
+      "name": "Mata",
+      "area": 32,
+      "capacity": 2,
+      "bed": "Uma cama queen",
+      "view": "Borda da mata",
+      "description": "O telhado triangular de metal escuro desce quase até o chão. A janela alta acompanha o desenho da fachada e abre a vista para as araucárias. A varanda fica suspensa sobre as samambaias.",
+      "features": [
+        "Cama queen",
+        "Copa de apoio",
+        "Varanda junto à mata",
+        "Climatização"
+      ],
+      "image": "mata-a-frame",
+      "architecture": "Cabana triangular",
+      "outdoor": "Varanda junto à mata"
+    },
+    {
+      "id": "horizonte",
+      "name": "Horizonte",
+      "area": 48,
+      "capacity": 4,
+      "bed": "Uma cama king e sofá-cama",
+      "view": "Colinas ao longe",
+      "description": "Dois volumes com telhados de duas águas separam a sala do quarto. O terraço se abre para as colinas, com mesa para quatro pessoas.",
+      "features": [
+        "Cama king e sofá-cama",
+        "Copa de apoio",
+        "Terraço para quatro",
+        "Climatização"
+      ],
+      "image": "horizonte-dois-volumes",
+      "architecture": "Dois volumes de duas águas",
+      "outdoor": "Terraço para quatro"
+    },
+    {
+      "id": "pedra",
+      "name": "Pedra",
+      "area": 38,
+      "capacity": 2,
+      "bed": "Uma cama queen",
+      "view": "Encosta de campo aberto",
+      "architecture": "Basalto e cobertura verde",
+      "outdoor": "Pátio de pedra",
+      "description": "Encaixada na encosta, a cabana tem paredes grossas de basalto e cobertura verde. Uma janela recuada, com banco de madeira, enquadra o campo.",
+      "features": [
+        "Cama queen",
+        "Copa de apoio",
+        "Banco junto à janela",
+        "Pátio de pedra"
+      ],
+      "image": "pedra-basalto"
+    },
+    {
+      "id": "ninho",
+      "name": "Ninho",
+      "area": 30,
+      "capacity": 2,
+      "bed": "Uma cama queen",
+      "view": "Copas das araucárias",
+      "architecture": "Octógono elevado",
+      "outdoor": "Varanda ao redor da cabana",
+      "description": "Oito faces de madeira formam uma cabana elevada entre as araucárias. Uma escada dá acesso à varanda, que acompanha o contorno da construção.",
+      "features": [
+        "Cama queen",
+        "Copa de apoio",
+        "Banco com vista para as copas",
+        "Varanda elevada"
+      ],
+      "image": "ninho-octogonal"
+    },
+    {
+      "id": "bruma",
+      "name": "Bruma",
+      "area": 36,
+      "capacity": 2,
+      "bed": "Uma cama queen",
+      "view": "Campo e mata ao amanhecer",
+      "architecture": "Cobertura em arco",
+      "outdoor": "Pátio junto ao campo",
+      "description": "Uma cobertura contínua de zinco curva-se até perto do chão. Por dentro, as costelas de madeira acompanham o arco até a fachada envidraçada, voltada para o campo.",
+      "features": [
+        "Cama queen",
+        "Copa de apoio",
+        "Janela de ponta a ponta",
+        "Pátio de pedra"
+      ],
+      "image": "bruma-arco"
+    }
+  ],
+  "photoAlt": {
+    "capa": "Vista conceitual da cabana de madeira escura entre campos e araucárias ao amanhecer",
+    "capa-mobile": "Vista vertical conceitual da cabana entre araucárias ao entardecer",
+    "campo": "Cabana Campo fictícia com vidro frontal e deck sobre o gramado",
+    "mata": "Cabana Mata fictícia na borda da floresta de araucárias",
+    "horizonte": "Cabana Horizonte fictícia com deck comprido e vista para colinas",
+    "interior": "Interior conceitual da Campo com cama de linho claro e mesa junto ao vidro",
+    "cafe": "Café da manhã conceitual para duas pessoas junto à janela",
+    "trilha": "Caminho conceitual entre árvores e samambaias na serra",
+    "mata-a-frame": "Cabana Mata triangular entre araucárias e samambaias",
+    "mata-a-frame-lateral": "Lateral do telhado inclinado e varanda da Mata",
+    "mata-a-frame-interior": "Interior da Mata com estrutura triangular de madeira",
+    "mata-a-frame-detalhe": "Detalhe da entrada da cabana Mata",
+    "horizonte-dois-volumes": "Os dois volumes da Horizonte na crista de uma colina",
+    "horizonte-dois-volumes-lateral": "Vista lateral da Horizonte com terraço voltado para as colinas",
+    "horizonte-dois-volumes-interior": "Interior da Horizonte com forro inclinado e mesa de jantar",
+    "horizonte-dois-volumes-detalhe": "Terraço e caixilhos da cabana Horizonte",
+    "pedra-basalto": "Cabana Pedra com fachada de basalto e cobertura verde integrada à encosta",
+    "pedra-basalto-lateral": "Entrada e muros de basalto da cabana Pedra",
+    "pedra-basalto-interior": "Interior da Pedra com banco de madeira junto à janela recuada",
+    "pedra-basalto-detalhe": "Detalhe da abertura na parede de basalto da Pedra",
+    "ninho-octogonal": "Cabana octogonal Ninho sobre pilares de madeira entre araucárias",
+    "ninho-octogonal-lateral": "Escada e varanda elevada em outro ângulo da Ninho",
+    "ninho-octogonal-interior": "Interior facetado da Ninho com vigas radiais",
+    "ninho-octogonal-detalhe": "Detalhe da varanda de madeira da cabana Ninho",
+    "bruma-arco": "Cabana Bruma com cobertura em arco em um campo com névoa",
+    "bruma-arco-lateral": "Vista lateral do arco metálico da cabana Bruma",
+    "bruma-arco-interior": "Interior da Bruma com costelas curvas de madeira",
+    "bruma-arco-detalhe": "Detalhe da fachada envidraçada e do pátio da Bruma"
+  },
+  "reference": {
+    "name": "Stay ÖÖD",
+    "url": "https://stayood.com/home",
+    "desktop": "../../../webdesign-2026/assets/sector-23-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-23-mobile.jpg"
+  },
+  "logos": [
+    "a",
+    "b"
+  ]
+}

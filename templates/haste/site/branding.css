@@ -1,0 +1,5 @@
+/* Official logo B. Original site layout, colors, fonts and content preserved. */
+.brand.brand-official{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.brand.brand-official .official-logo{display:block;object-fit:contain;width:168px;height:auto;max-width:100%}
+.site-footer .brand.brand-official .official-logo{width:143px}
+@media(max-width:700px){.brand.brand-official .official-logo{width:124px}.site-footer .brand.brand-official .official-logo{width:124px}}

@@ -1,0 +1,193 @@
+{
+  "approvedDirection": "A",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "projetos.html",
+      "name": "Projetos"
+    },
+    {
+      "file": "casa-do-patio.html",
+      "name": "Casa do Pátio"
+    },
+    {
+      "file": "apartamento-ipe.html",
+      "name": "Apartamento Ipê"
+    },
+    {
+      "file": "casa-da-encosta.html",
+      "name": "Casa da Encosta"
+    },
+    {
+      "file": "servicos.html",
+      "name": "Serviços"
+    },
+    {
+      "file": "estudio.html",
+      "name": "Estúdio"
+    },
+    {
+      "file": "contato.html",
+      "name": "Contato"
+    }
+  ],
+  "projects": [
+    {
+      "id": "patio",
+      "file": "casa-do-patio.html",
+      "name": "Casa do Pátio",
+      "title": "Casa do <em>Pátio.</em>",
+      "category": "Arquitetura residencial",
+      "filter": "casas",
+      "cover": "casa-patio.webp",
+      "intro": "Um jardim no centro da casa aproxima os ambientes, a luz e a rotina de quem mora.",
+      "heading": "A vida em torno<br>de um <em>jardim.</em>",
+      "description": "O pátio organiza este estudo de casa térrea. A sala se abre para a árvore, e a circulação acompanha o jardim. Grandes planos de vidro permitem perceber essa relação de diferentes pontos da casa.",
+      "second": "A madeira acompanha o teto e a marcenaria; a pedra clara mantém a continuidade entre o estar e o espaço externo. No quarto, cortinas de linho filtram a luz junto ao jardim.",
+      "materials": [
+        [
+          "Madeira",
+          "Teto, esquadrias e marcenaria em carvalho."
+        ],
+        [
+          "Pedra clara",
+          "Piso contínuo entre a sala e o pátio."
+        ],
+        [
+          "Linho",
+          "Textura suave nos móveis e nas cortinas."
+        ]
+      ],
+      "detailTitle": "A passagem entre<br>dentro e <em>fora.</em>",
+      "detail": "O encontro entre a madeira, o vidro e o piso de pedra participa do desenho desde o início. Neste estudo, a abertura da sala permite aproximar o jardim do uso cotidiano da casa.",
+      "images": [
+        [
+          "casa-patio.webp",
+          "Sala aberta para o pátio interno e sua árvore.",
+          "Sala em madeira, sofá de linho e pátio com jabuticabeira"
+        ],
+        [
+          "patio-jardim.webp",
+          "Do jardim, o olhar retorna à sala.",
+          "Vista do pátio em direção à sala com caixilhos de madeira"
+        ],
+        [
+          "patio-quarto.webp",
+          "O quarto acompanha a luz do jardim.",
+          "Quarto com cama de linho e abertura para a árvore do pátio"
+        ],
+        [
+          "patio-detalhe.webp",
+          "Madeira, vidro e pedra no mesmo encontro.",
+          "Detalhe da esquadria de carvalho e do piso de pedra clara"
+        ]
+      ]
+    },
+    {
+      "id": "ipe",
+      "file": "apartamento-ipe.html",
+      "name": "Apartamento Ipê",
+      "title": "Apartamento <em>Ipê.</em>",
+      "category": "Interiores e reforma",
+      "filter": "interiores",
+      "cover": "apartamento-ipe.webp",
+      "intro": "Marcenaria, pedra natural e luz junto à janela conectam os ambientes da área social.",
+      "heading": "Espaço para<br>o <em>cotidiano.</em>",
+      "description": "Este estudo de reforma aproxima a sala de jantar e a cozinha. A marcenaria concentra o armazenamento, enquanto as aberturas existentes orientam a posição da mesa e a circulação entre os ambientes.",
+      "second": "O carvalho aquece os planos de armários e o piso. Na cozinha, o grafite organiza a bancada e os armários superiores. A mesa em travertino cria um ponto de encontro junto à janela.",
+      "materials": [
+        [
+          "Carvalho",
+          "Armários, piso e integração entre ambientes."
+        ],
+        [
+          "Travertino",
+          "Mesa com bordas arredondadas e textura aparente."
+        ],
+        [
+          "Grafite",
+          "Bancada e armários superiores da cozinha."
+        ]
+      ],
+      "detailTitle": "Materiais que<br>se <em>encontram.</em>",
+      "detail": "A borda da mesa, o desenho das cadeiras e a continuidade dos painéis de madeira definem a escala próxima do projeto. Os detalhes mantêm a relação entre uso, textura e conforto.",
+      "images": [
+        [
+          "ipe-jantar.webp",
+          "A área de jantar conecta a janela e a cozinha.",
+          "Sala de jantar com mesa de travertino, cadeiras de madeira e janela ampla"
+        ],
+        [
+          "apartamento-ipe.webp",
+          "Marcenaria integrada à área social.",
+          "Vista vertical da mesa em pedra e dos armários de carvalho"
+        ],
+        [
+          "ipe-cozinha.webp",
+          "Madeira e grafite na cozinha.",
+          "Cozinha com armários de madeira, bancada grafite e janela para a cidade"
+        ],
+        [
+          "ipe-material.webp",
+          "Texturas e bordas na escala do uso.",
+          "Detalhe da mesa em travertino, cadeira com palhinha e marcenaria"
+        ]
+      ]
+    },
+    {
+      "id": "encosta",
+      "file": "casa-da-encosta.html",
+      "name": "Casa da Encosta",
+      "title": "Casa da <em>Encosta.</em>",
+      "category": "Arquitetura residencial",
+      "filter": "casas",
+      "cover": "casa-encosta.webp",
+      "intro": "Uma casa de dois pavimentos considera o relevo, a vegetação e as vistas do terreno.",
+      "heading": "Morar junto<br>à <em>paisagem.</em>",
+      "description": "A implantação deste estudo acompanha a inclinação do terreno. O embasamento em pedra aproxima a casa do solo, enquanto o pavimento superior combina planos de madeira e aberturas voltadas para a vegetação.",
+      "second": "O beiral protege as superfícies envidraçadas. Na área de estar, o teto em madeira, a pedra escura e o enquadramento das árvores continuam a linguagem da fachada.",
+      "materials": [
+        [
+          "Basalto",
+          "Embasamento e superfícies de pedra escura."
+        ],
+        [
+          "Madeira",
+          "Forro do beiral e planos verticais da fachada."
+        ],
+        [
+          "Vidro",
+          "Aberturas protegidas e relação com a vegetação."
+        ]
+      ],
+      "detailTitle": "Proteção e<br><em>abertura.</em>",
+      "detail": "A alternância entre madeira, pedra e vidro orienta este estudo de fachada. O desenho aproxima a escala do detalhe da leitura do conjunto e da relação com as árvores.",
+      "images": [
+        [
+          "casa-encosta.webp",
+          "Pedra e madeira em meio à vegetação.",
+          "Fachada de casa de dois pavimentos com basalto, madeira e araucária"
+        ],
+        [
+          "encosta-lateral.webp",
+          "A implantação acompanha o terreno.",
+          "Vista lateral da casa sobre terreno inclinado com vegetação nativa"
+        ],
+        [
+          "encosta-estar.webp",
+          "O estar se volta para as árvores.",
+          "Sala com teto de madeira, lareira em pedra e vidro para a floresta"
+        ],
+        [
+          "encosta-detalhe.webp",
+          "O encontro dos planos da fachada.",
+          "Detalhe das lâminas de madeira, basalto e vidro da fachada"
+        ]
+      ]
+    }
+  ],
+  "scope": "Estudo autoral local, sem envio externo de contato."
+}

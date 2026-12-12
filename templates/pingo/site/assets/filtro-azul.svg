@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="azul" color-interpolation-filters="sRGB">
+    <feFlood flood-color="#002E45" result="azul"/>
+    <feComposite in="azul" in2="SourceAlpha" operator="in"/>
+  </filter>
+</svg>

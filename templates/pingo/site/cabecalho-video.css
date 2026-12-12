@@ -1,0 +1,43 @@
+:is(.pingo-home, .story-page) .site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  height: auto;
+  padding: 54px max(clamp(20px, 4vw, 64px), calc((100% - 1296px) / 2)) 17px;
+  gap: clamp(16px, 3vw, 40px);
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  color: white;
+  transition: padding .3s ease, background-color .3s ease, color .3s ease, border-color .3s ease;
+}
+
+:is(.pingo-home, .story-page) .site-header.scrolled {
+  padding-top: 14px;
+  background-color: white;
+  border-bottom-color: rgb(var(--ink-rgb) / 0.09804);
+  color: var(--ink);
+}
+
+:is(.pingo-home, .story-page) .site-header .brand {
+  width: clamp(120px, 12vw, 155px);
+}
+
+:is(.pingo-home, .story-page) .site-header .brand-logo {
+  width: 100%;
+  height: 54px;
+  filter: brightness(0) invert(1);
+  transition: filter .3s ease;
+}
+
+:is(.pingo-home, .story-page) .site-header.scrolled .brand-logo {
+  filter: var(--logo-ink-filter);
+}
+
+:is(.pingo-home, .story-page) .desktop-nav {
+  font: 650 clamp(.875rem, 1.4vw, 1rem)/1.4 NunitoSans, Arial, sans-serif;
+}
+
+:is(.pingo-home, .story-page) .header-cta {
+  font-family: NunitoSans, Arial, sans-serif;
+  font-weight: 750;
+}
+

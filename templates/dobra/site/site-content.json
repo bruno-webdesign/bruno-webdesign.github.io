@@ -1,0 +1,40 @@
+{
+  "project": "Dobra Pilates e Movimento",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "estudio.html",
+      "name": "O estúdio"
+    },
+    {
+      "file": "aulas.html",
+      "name": "Aulas"
+    },
+    {
+      "file": "cafe.html",
+      "name": "Café"
+    },
+    {
+      "file": "precos.html",
+      "name": "Valores"
+    },
+    {
+      "file": "contato.html",
+      "name": "Agendar aula"
+    }
+  ],
+  "reference": {
+    "name": "Casa Corpo",
+    "url": "https://www.casacorpo.com/",
+    "desktop": "../../../webdesign-2026/assets/sector-07-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-07-mobile.jpg"
+  },
+  "logos": [
+    "a",
+    "b"
+  ]
+}

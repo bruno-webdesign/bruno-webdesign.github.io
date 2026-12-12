@@ -1,0 +1,179 @@
+.story-collage {
+  position: relative;
+  display: grid;
+  min-height: var(--story-collage-height, 1113px);
+  place-items: center;
+  overflow: clip;
+  padding: 250px 12px;
+  background: white;
+  view-timeline: --pingo-story block;
+}
+
+.story-collage-copy {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  width: min(650px, 84%);
+  text-align: center;
+}
+
+.story-collage-media {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.story-collage-frame {
+  position: absolute;
+  top: var(--story-top);
+  left: var(--story-left);
+  width: clamp(110px, 14vw, 190px);
+  aspect-ratio: 19 / 23;
+  transform: rotate(var(--story-tilt));
+}
+
+.story-collage-frame :is(img, video) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px 15px 30px 15px;
+  background: var(--home-blue, var(--blue));
+  pointer-events: none;
+}
+
+.story-collage-room {
+  --story-top: 16.1%;
+  --story-left: 13.3%;
+  --story-tilt: -.5deg;
+  --story-start: translate(15px, -27px) rotate(-5deg);
+  --story-late: translate(-6px, 19px) rotate(2.2deg);
+  --story-end: translate(-24px, 19px) rotate(4deg);
+  width: clamp(130px, 17vw, 230px);
+  aspect-ratio: 23 / 19;
+}
+
+.story-collage-dog {
+  --story-top: 4%;
+  --story-left: 52%;
+  --story-tilt: -.5deg;
+  --story-start: translate(7px, -67px) rotate(-5deg);
+  --story-late: translate(-5px, 43px) rotate(2.2deg);
+  --story-end: translate(-16px, 58px) rotate(4deg);
+}
+
+.story-collage-film {
+  --story-top: 29.2%;
+  --story-left: 88.7%;
+  --story-tilt: -5deg;
+}
+
+.story-collage-grooming {
+  --story-top: 63.4%;
+  --story-left: 16.5%;
+  --story-tilt: -2deg;
+  --story-start: translate(39px, -16px) rotate(-5deg);
+  --story-late: translate(-20px, 8px) rotate(-.2deg);
+  --story-end: translate(-34px, 17px) rotate(1deg);
+}
+
+.story-collage-tools {
+  --story-top: 69.8%;
+  --story-left: 55.8%;
+  --story-tilt: -3.5deg;
+  --story-start: translate(22px, -21px) rotate(-5deg);
+  --story-late: translate(-13px, 11px) rotate(-2.6deg);
+  --story-end: translate(-21px, 21px) rotate(-2deg);
+}
+
+.story-collage-copy p {
+  font-size: 1.125rem;
+  line-height: 28px;
+}
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .story-collage-frame :is(img, video) {
+    transform: translate(var(--pointer-shift, 0px, 0px));
+    transition: transform .5s ease-out;
+  }
+
+  .story-collage-frame {
+    pointer-events: auto;
+  }
+}
+
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: --pingo-story) {
+    html:not(.capture) .story-collage-frame:not(.story-collage-film) {
+      animation: story-collage-drift linear both;
+      animation-timeline: --pingo-story;
+    }
+  }
+}
+
+@keyframes story-collage-drift {
+  0%, 29% {
+    transform: var(--story-start);
+  }
+
+  50% {
+    transform: translate(0, 0) rotate(var(--story-tilt));
+  }
+
+  62.5% {
+    transform: var(--story-late);
+  }
+
+  71%, 100% {
+    transform: var(--story-end);
+  }
+}
+
+@media (width < 768px) {
+  .story-collage {
+    min-height: 780px;
+    padding-block: 190px;
+  }
+
+  .story-collage-copy {
+    width: min(100%, 420px);
+  }
+
+  .story-collage-frame {
+    --story-tilt: 0deg;
+    width: 108px;
+    aspect-ratio: 108 / 151;
+  }
+
+  .story-collage-room {
+    --story-top: 44px;
+    --story-left: 12px;
+    width: 151px;
+    aspect-ratio: 151 / 108;
+  }
+
+  .story-collage-dog {
+    --story-top: 44px;
+    --story-left: 68%;
+  }
+
+  .story-collage-film {
+    display: none;
+  }
+
+  .story-collage-grooming {
+    --story-top: 75%;
+    --story-left: 28px;
+  }
+
+  .story-collage-tools {
+    --story-top: 75%;
+    --story-left: 64%;
+  }
+
+  .story-collage-copy p {
+    font-size: 1rem;
+    line-height: 24px;
+  }
+}

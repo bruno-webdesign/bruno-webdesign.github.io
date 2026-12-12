@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html data-original-version="dito-navegacao-editorial" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><meta content="Dito, estudo autoral de branding e web design para serviços profissionais e pequenos negócios." name="description"/><title>Vamos conversar · Dito</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><script>if(new URLSearchParams(location.search).has('captura'))document.documentElement.classList.add('capture');</script><link as="font" crossorigin="" href="assets/fonts/onest.ttf" rel="preload" type="font/ttf"/><script src="site.js?v=contato-ref" type="module"></script><link href="original.css?v=dito-navegacao-editorial" rel="stylesheet"/><link href="conversa.css?v=contato-layout" rel="stylesheet"/></head><body class="page-conversa" data-fidelity="dito" data-original-page="conversa"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a aria-label="Dito, início" class="brand" href="index.html"><img alt="Dito" class="brand-logo" data-color="grafite" height="70" src="assets/logo-d-palavra-grafite.svg" width="130"/></a><nav aria-label="Principal" class="desktop-nav"><div class="nav-folder"><button type="button" aria-controls="work-dropdown" aria-expanded="false">O que fazemos</button><div class="nav-panel" id="work-dropdown" hidden><a href="como-funciona.html">Como funciona</a><a href="casos.html">Casos ilustrativos</a></div></div><a href="a-dito.html">Quem somos</a><div class="nav-folder"><button type="button" aria-controls="ideas-dropdown" aria-expanded="false">Como pensamos</button><div class="nav-panel" id="ideas-dropdown" hidden><a href="diagnostico.html">Diagnóstico</a><a href="gestao-de-pessoas.html">Gestão de pessoas</a><a href="podcasts.html">Conversas em roteiro</a><a href="recursos.html">Recursos</a></div></div></nav><a class="button header-cta" href="conversa.html">Pronto para conversar?<span aria-hidden="true"></span></a><button aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle"><span></span><span></span></button></header><nav aria-label="Menu mobile" hidden id="mobile-nav"><div class="menu-main"><button aria-controls="menu-work" aria-expanded="false" class="folder-open" type="button">O que fazemos<span aria-hidden="true"></span></button><a href="a-dito.html">Quem somos</a><button aria-controls="menu-ideas" aria-expanded="false" class="folder-open" type="button">Como pensamos<span aria-hidden="true"></span></button></div><div class="menu-work" id="menu-work" hidden><button class="folder-back" type="button">‹ Voltar</button><a href="como-funciona.html">Como funciona</a><a href="casos.html">Casos ilustrativos</a></div><div class="menu-work" id="menu-ideas" hidden><button class="folder-back" type="button">‹ Voltar</button><a href="diagnostico.html">Diagnóstico</a><a href="gestao-de-pessoas.html">Gestão de pessoas</a><a href="podcasts.html">Conversas em roteiro</a><a href="recursos.html">Recursos</a></div><a class="button menu-contact" href="conversa.html">Pronto para conversar?</a></nav>
+<main id="conteudo" class="contact-page">
+  <section class="contact-heading" aria-labelledby="contato-titulo">
+    <h1 id="contato-titulo">Vamos conversar?</h1>
+  </section>
+  <section class="contact-section section" id="solicitacao" aria-label="Formulário de contato">
+    <aside>
+      <p>O seu negócio importa para nós.</p>
+      <p>Vamos conversar para investigar o trabalho, decidir prioridades e agir de outro jeito.</p>
+    </aside>
+    <div class="form-column">
+      <form id="contact-form" aria-describedby="contato-nota">
+        <div class="contact-field">
+          <label for="nome">Nome<span aria-hidden="true">*</span></label>
+          <input id="nome" autocomplete="given-name" required>
+          <small class="field-error" id="nome-error" hidden></small>
+        </div>
+        <div class="contact-field">
+          <label for="sobrenome">Sobrenome<span aria-hidden="true">*</span></label>
+          <input id="sobrenome" autocomplete="family-name" required>
+          <small class="field-error" id="sobrenome-error" hidden></small>
+        </div>
+        <div class="contact-field">
+          <label for="email">E-mail<span aria-hidden="true">*</span></label>
+          <input id="email" type="email" autocomplete="email" required>
+          <small class="field-error" id="email-error" hidden></small>
+        </div>
+        <div class="contact-field">
+          <label for="negocio">Organização<span aria-hidden="true">*</span></label>
+          <input id="negocio" autocomplete="organization" required>
+          <small class="field-error" id="negocio-error" hidden></small>
+        </div>
+        <div class="contact-field">
+          <label for="origem">Como você ouviu falar da Dito?<span aria-hidden="true">*</span></label>
+          <input id="origem" required>
+          <small class="field-error" id="origem-error" hidden></small>
+        </div>
+        <div class="contact-field">
+          <label for="mensagem">Como podemos ajudar?<span aria-hidden="true">*</span></label>
+          <textarea id="mensagem" rows="3" required></textarea>
+          <small class="field-error" id="mensagem-error" hidden></small>
+        </div>
+        <p class="contact-demo" id="contato-nota">Formulário demonstrativo. Nenhuma mensagem é enviada.</p>
+        <button class="button contact-action" type="submit" disabled>Fale com a gente</button>
+        <p id="form-error" role="alert" hidden></p>
+      </form>
+      <section id="request-review" aria-labelledby="contato-revisao" hidden>
+        <h2 id="contato-revisao">Revise seu contato</h2>
+        <dl id="request-summary"></dl>
+        <button class="button contact-action" id="confirm-request" type="button">Concluir demonstração</button>
+        <button class="text-link" id="edit-request" type="button">Editar informações</button>
+      </section>
+      <section id="request-success" aria-labelledby="contato-conclusao" hidden>
+        <h2 id="contato-conclusao">Demonstração concluída</h2>
+        <p>Nenhuma mensagem foi enviada e nenhuma conversa foi agendada.</p>
+        <button class="text-link" id="restart-request" type="button">Preencher outra vez</button>
+      </section>
+    </div>
+  </section>
+</main>
+<script src="original.js?v=dito-navegacao-editorial" type="module"></script></body></html>

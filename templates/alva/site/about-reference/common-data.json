@@ -1,0 +1,355 @@
+{
+  "services": [
+    {
+      "id": 91,
+      "slug": "esthetic-dentistry",
+      "title": "Estética dental",
+      "hero": {
+        "title": "Estética dental"
+      }
+    },
+    {
+      "id": 84,
+      "slug": "restorative-dentistry",
+      "title": "Restauração dental",
+      "hero": {
+        "title": "Restauração dental"
+      }
+    },
+    {
+      "id": 87,
+      "slug": "preventive-care",
+      "title": "Prevenção bucal",
+      "hero": {
+        "title": "Prevenção bucal"
+      }
+    }
+  ],
+  "solutions": [],
+  "beforeAfters": [],
+  "technologies": [],
+  "testimonials": [],
+  "socials": [],
+  "locations": [
+    {
+      "id": 46,
+      "title": "Curitiba",
+      "phone": "(41) 0000-0000",
+      "address": {
+        "name": "Rua Pátio das Nuvens, 120, sala 301 · Curitiba – PR, CEP 00000-000",
+        "link": "/templates/alva/site/contato.html"
+      },
+      "workHours": [
+        {
+          "day": "Seg. a qui.",
+          "hour": "8h30 às 17h"
+        },
+        {
+          "day": "Sexta",
+          "hour": "8h30 às 14h"
+        }
+      ],
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/clinica-01.jpg",
+        "medium": "/templates/alva/site/about-reference/images/alva/clinica-01.jpg"
+      },
+      "emailTo": ""
+    }
+  ],
+  "faqs": [],
+  "teams": [
+    {
+      "id": 170,
+      "name": "Helena Prado",
+      "position": "Estética dental",
+      "type": "founder",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-01.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-01.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Escuta o que você gostaria de conversar sobre o sorriso e ajuda a entender as possibilidades da avaliação.",
+      "bio": "<p>Escuta o que você gostaria de conversar sobre o sorriso e ajuda a entender as possibilidades da avaliação.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 171,
+      "name": "Rafael Menezes",
+      "position": "Restauração dental",
+      "type": "founder",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-02.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-02.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Explica o que pode ajudar a recuperar a forma e a função dos dentes e orienta a sequência do cuidado.",
+      "bio": "<p>Explica o que pode ajudar a recuperar a forma e a função dos dentes e orienta a sequência do cuidado.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 164,
+      "name": "Lívia Andrade",
+      "position": "Prevenção bucal",
+      "type": "founder",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-03.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-03.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Conversa sobre a rotina de cuidados e o que faz sentido acompanhar ao longo do tempo.",
+      "bio": "<p>Conversa sobre a rotina de cuidados e o que faz sentido acompanhar ao longo do tempo.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 157,
+      "name": "Marcelo Vieira",
+      "position": "Avaliação inicial",
+      "type": "associate",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-04.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-04.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Conversa com você sobre o que percebe e reúne informações para a avaliação.",
+      "bio": "<p>Conversa com você sobre o que percebe e reúne informações para a avaliação.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 156,
+      "name": "Camila Rocha",
+      "position": "Planejamento odontológico",
+      "type": "associate",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-05.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-05.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Organiza as possibilidades de cuidado para que cada etapa possa ser discutida com clareza.",
+      "bio": "<p>Organiza as possibilidades de cuidado para que cada etapa possa ser discutida com clareza.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 167,
+      "name": "Ana Ribeiro",
+      "position": "Acompanhamento preventivo",
+      "type": "associate",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-06.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-06.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Ajuda a adaptar os cuidados preventivos à rotina de cada pessoa.",
+      "bio": "<p>Ajuda a adaptar os cuidados preventivos à rotina de cada pessoa.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 133,
+      "name": "Tiago Moura",
+      "position": "Odontologia restauradora",
+      "type": "associate",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-07.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-07.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Acompanha a escolha dos materiais e das etapas de restauração.",
+      "bio": "<p>Acompanha a escolha dos materiais e das etapas de restauração.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 136,
+      "name": "Beatriz Costa",
+      "position": "Coordenação de atendimento",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-08.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-08.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Orienta a chegada e ajuda a organizar o retorno após a consulta.",
+      "bio": "<p>Orienta a chegada e ajuda a organizar o retorno após a consulta.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 97,
+      "name": "Gabriel Martins",
+      "position": "Apoio clínico",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-09.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-09.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Prepara a sala e os materiais de apoio para cada atendimento.",
+      "bio": "<p>Prepara a sala e os materiais de apoio para cada atendimento.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 130,
+      "name": "Clara Nunes",
+      "position": "Recepção",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-10.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-10.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Recebe quem chega à Alva e responde às primeiras dúvidas sobre a visita.",
+      "bio": "<p>Recebe quem chega à Alva e responde às primeiras dúvidas sobre a visita.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 168,
+      "name": "Ricardo Luz",
+      "position": "Laboratório",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-11.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-11.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Prepara os modelos usados pela equipe no planejamento.",
+      "bio": "<p>Prepara os modelos usados pela equipe no planejamento.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 140,
+      "name": "Marina Farias",
+      "position": "Apoio clínico",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-12.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-12.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Apoia a organização das salas e a rotina de atendimento.",
+      "bio": "<p>Apoia a organização das salas e a rotina de atendimento.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 143,
+      "name": "Isabel Dias",
+      "position": "Acompanhamento",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-13.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-13.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Acompanha dúvidas práticas sobre os próximos passos da consulta.",
+      "bio": "<p>Acompanha dúvidas práticas sobre os próximos passos da consulta.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 138,
+      "name": "Paulo Ramos",
+      "position": "Laboratório",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-14.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-14.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Organiza materiais e modelos que ajudam a explicar o planejamento.",
+      "bio": "<p>Organiza materiais e modelos que ajudam a explicar o planejamento.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 139,
+      "name": "Daniela Silva",
+      "position": "Atendimento",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-15.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-15.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Ajuda a equipe a organizar os horários e o canal de retorno.",
+      "bio": "<p>Ajuda a equipe a organizar os horários e o canal de retorno.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    },
+    {
+      "id": 163,
+      "name": "Pedro Lima",
+      "position": "Apoio clínico",
+      "type": "other",
+      "image": {
+        "normal": "/templates/alva/site/about-reference/images/alva/equipe-16.png",
+        "medium": "/templates/alva/site/about-reference/images/alva/equipe-16.png"
+      },
+      "experienceYears": "",
+      "shortBio": "Acompanha a preparação do ambiente e dos materiais clínicos.",
+      "bio": "<p>Acompanha a preparação do ambiente e dos materiais clínicos.</p>",
+      "locations": [
+        46
+      ],
+      "solutions": [],
+      "socials": []
+    }
+  ],
+  "cases": [],
+  "global": {
+    "patientFormLink": "/templates/alva/site/contato.html#solicitacao"
+  },
+  "legal": {}
+}

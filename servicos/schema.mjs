@@ -1,6 +1,6 @@
 import {calculateSelection, campaignIsActive} from './pricing.mjs?v=oferta-perene-20261211';
 
-export const pageUrl = 'https://bruno-webdesign.github.io/servicos/';
+export const pageUrl = 'https://bruno-webdesign.github.io/';
 export const pageTitle = 'Criação de sites e identidade visual | Bruno Nascimento';
 export const pageDescription = 'Sites, identidade visual e marketing digital para pequenos negócios. Compare pacotes, conheça os trabalhos e fale direto com Bruno.';
 const siteUrl = 'https://bruno-webdesign.github.io/';
@@ -29,7 +29,7 @@ export function buildServicesSchema(catalog, {now = Date.now()} = {}) {
     {'@type': 'WebSite', '@id': websiteId, name: 'Bruno Nascimento', url: siteUrl,
       publisher: {'@id': personId}, inLanguage: ['pt-BR', 'en-US', 'es-ES']},
     {'@type': 'ImageObject', '@id': pageUrl + '#imagem',
-      url: pageUrl + 'assets/social/servicos-bruno-nascimento.jpg', width: 1200, height: 630,
+      url: pageUrl + 'servicos/assets/social/servicos-bruno-nascimento.jpg', width: 1200, height: 630,
       caption: 'Seu negócio merece ser visto. Sites, marca e conteúdo por Bruno Nascimento.'},
     {'@type': 'WebPage', '@id': pageUrl + '#webpage', url: pageUrl,
       name: pageTitle,

@@ -7,10 +7,10 @@
   const image=card?.querySelector('img');
   if(!card||!image||!title||!tabs)return;
   const content={
-    sites:{label:'Web design',colors:'azul e violeta',first:'Seu negócio.',last:'Na web.',src:'assets/project-card/site-blue.webp'},
-    identidade:{label:'Marca',colors:'tons de verde',first:'Sua marca.',last:'Com identidade.',src:'assets/project-card/marca-green.png'},
-    marca:{label:'Marca + site',colors:'rosa e violeta',first:'Sua marca.',last:'Bem apresentada.',src:'assets/project-card/marca-pink.webp'},
-    divulgacao:{label:'Divulgação',colors:'laranja e amarelo',first:'Sua próxima',last:'campanha.',src:'assets/project-card/divulgacao-orange.webp'}
+    sites:{label:'Web design',colors:'azul e violeta',first:'Seu negócio.',last:'Na web.',src:'/servicos/assets/project-card/site-blue.webp'},
+    identidade:{label:'Marca',colors:'tons de verde',first:'Sua marca.',last:'Com identidade.',src:'/servicos/assets/project-card/marca-green.png'},
+    marca:{label:'Marca + site',colors:'rosa e violeta',first:'Sua marca.',last:'Bem apresentada.',src:'/servicos/assets/project-card/marca-pink.webp'},
+    divulgacao:{label:'Divulgação',colors:'laranja e amarelo',first:'Sua próxima',last:'campanha.',src:'/servicos/assets/project-card/divulgacao-orange.webp'}
   };
   // Decode a service card only when requested, preserving the visible card during a switch.
   const ready=new Map();
@@ -41,15 +41,3 @@
   update();
 })();
 
-// Keep the campaign logo above the service guide on phones, restoring its desktop slot.
-(() => {
-  const logo=document.querySelector('#campaign-art-logo');
-  const guide=document.querySelector('#path-guide');
-  if(!logo||!guide)return;
-  const home=document.createComment('campaign-logo-desktop-slot');
-  logo.before(home);
-  const mobile=matchMedia('(max-width:767px)');
-  const place=()=>{if(mobile.matches)guide.before(logo);else home.after(logo);};
-  mobile.addEventListener('change',place);
-  place();
-})();

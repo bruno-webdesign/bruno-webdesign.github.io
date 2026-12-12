@@ -1,0 +1,200 @@
+.viewer-devices {
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  gap: 8px;
+  width: max-content;
+}
+
+.viewer-devices button {
+  --device-wash: transparent;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #7f707a;
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+.viewer-devices button:is(:hover, :focus-visible) {
+  --device-wash: #ede3ee;
+  color: #453242;
+}
+.viewer-devices button[aria-pressed="true"] {
+  --device-wash: #00000014;
+  color: #000;
+}
+
+.device-icon {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  transition: transform 160ms ease;
+}
+.viewer-devices button:hover .device-icon { transform: translateY(-1px); }
+
+.desktop-icon { width: 29px; height: 25px; }
+.desktop-icon::before {
+  content: "";
+  position: absolute;
+  inset: 1px 0 6px;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  background: linear-gradient(150deg, var(--device-wash), transparent 78%);
+}
+.desktop-icon::after {
+  content: "";
+  position: absolute;
+  bottom: 1px;
+  left: 50%;
+  width: 15px;
+  height: 1.5px;
+  border-radius: 4px;
+  background: currentColor;
+  transform: translateX(-50%);
+}
+.desktop-stand {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  width: 7px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-left: 1.5px solid currentColor;
+  transform: translateX(-50%) perspective(5px) rotateX(14deg);
+}
+
+.phone-icon {
+  width: 16px;
+  height: 25px;
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+  background: linear-gradient(155deg, var(--device-wash), transparent 80%);
+}
+.phone-icon::before,
+.phone-icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 1.5px;
+  border-radius: 4px;
+  background: currentColor;
+  transform: translateX(-50%);
+}
+.phone-icon::before { top: 2.5px; width: 3px; }
+.phone-icon::after { bottom: 2.2px; width: 5px; }
+
+@media (max-width: 760px) {
+  .viewer-devices { gap: 2px; }
+  .viewer-devices button { width: 36px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewer-devices button, .device-icon { transition: none; }
+  .viewer-devices button:hover .device-icon { transform: none; }
+}
+
+.viewer-screen {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  background: white;
+}
+.viewer-stage[data-device="celular"] .viewer-screen {
+  overflow: visible;
+  background: transparent;
+}
+.viewer-stage[data-device="celular"] .viewer-screen::before,
+.viewer-stage[data-device="celular"] .viewer-screen::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+.viewer-stage[data-device="celular"] .viewer-screen::before {
+  /* The original composition backs the camera and corners with a dark plate. */
+  inset: calc(100% * 42 / 2604) calc(100% * 42 / 1260);
+  border-radius: calc(100% * 96 / 1176) / calc(100% * 96 / 2520);
+  background: #101110;
+}
+.viewer-stage[data-device="celular"] .viewer-screen::after {
+  inset: 0;
+  background: url("../../portfolio/assets/rakestra-gestao/rakestra-app-frame.png") center / contain no-repeat;
+  filter: drop-shadow(0 10px 18px #32212d24);
+}
+.viewer-phone-status,
+.viewer-phone-navigation { display: none; }
+.viewer-stage[data-device="celular"] .viewer-phone-status {
+  position: absolute;
+  z-index: 1;
+  inset-inline: 0;
+  /* Align the indicators with the center of the camera in the mock. */
+  top: calc(100% * 86 / 2604);
+  height: calc(100% * 66 / 2604);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: calc(100% * 108 / 1260);
+  color: #f5f5f5;
+  font: 600 calc(14px * var(--phone-scale, 1)) / 1 Roboto, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.viewer-phone-indicators {
+  display: flex;
+  align-items: center;
+  gap: .28em;
+}
+.viewer-phone-wifi {
+  width: .95em;
+  height: .72em;
+  background: radial-gradient(circle at 50% 100%, currentColor 15%, transparent 17% 32%, currentColor 34% 46%, transparent 48% 63%, currentColor 65% 78%, transparent 80%);
+  clip-path: polygon(0 20%, 100% 20%, 50% 100%);
+}
+.viewer-phone-signal {
+  display: flex;
+  align-items: flex-end;
+  gap: .12em;
+  width: 1.08em;
+  height: .86em;
+}
+.viewer-phone-signal > span {
+  flex: 1;
+  height: 100%;
+  border-radius: 999px;
+  background: currentColor;
+}
+.viewer-phone-signal > :nth-child(1) { height: 25%; }
+.viewer-phone-signal > :nth-child(2) { height: 50%; }
+.viewer-phone-signal > :nth-child(3) { height: 75%; }
+.viewer-phone-battery {
+  min-width: 2.35em;
+  padding: .08em .4em;
+  border-radius: 1em;
+  background: linear-gradient(to right, #f5f5f5 84%, #7f7f7f 84%);
+  color: #101110;
+  font-size: .68em;
+  font-weight: 750;
+  text-align: center;
+}
+.viewer-stage[data-device="celular"] .viewer-phone-navigation {
+  position: absolute;
+  z-index: 1;
+  inset-inline: var(--phone-screen-side-inset);
+  bottom: var(--phone-screen-bottom-inset);
+  height: var(--phone-navigation-height);
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  padding-bottom: calc(6px * var(--phone-scale, 1));
+  pointer-events: none;
+}
+.viewer-phone-navigation::before {
+  width: calc(108px * var(--phone-scale, 1));
+  height: calc(4px * var(--phone-scale, 1));
+  border-radius: 999px;
+  background: #f5f5f5;
+  content: "";
+}

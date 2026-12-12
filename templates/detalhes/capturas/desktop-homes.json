@@ -1,0 +1,416 @@
+{
+  "nove-patios": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 120
+      }
+    ]
+  },
+  "alva": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "abertura.webp",
+        "height": 800
+      },
+      {
+        "file": "nosso-olhar.webp",
+        "height": 824
+      },
+      {
+        "file": "cuidados-estetica.webp",
+        "height": 1097
+      },
+      {
+        "file": "restauracao.webp",
+        "height": 800
+      },
+      {
+        "file": "prevencao.webp",
+        "height": 800
+      },
+      {
+        "file": "recepcao.webp",
+        "height": 1202
+      },
+      {
+        "file": "tecnologia.webp",
+        "height": 1256
+      },
+      {
+        "file": "equipe.webp",
+        "height": 1525
+      },
+      {
+        "file": "por-que-a-alva.webp",
+        "height": 900
+      },
+      {
+        "file": "relatos.webp",
+        "height": 664
+      },
+      {
+        "file": "foto-final-e-rodape.webp",
+        "height": 2343
+      }
+    ]
+  },
+  "dobra": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 551
+      }
+    ]
+  },
+  "matiz": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 800
+      },
+      {
+        "file": "10.webp",
+        "height": 616
+      }
+    ]
+  },
+  "pingo": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 800
+      },
+      {
+        "file": "10.webp",
+        "height": 611
+      }
+    ]
+  },
+  "dito": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 490
+      }
+    ]
+  },
+  "vespera": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 77
+      }
+    ]
+  },
+  "miga": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 176
+      }
+    ]
+  },
+  "taco-da-rua": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 105
+      }
+    ]
+  },
+  "haste": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 800
+      },
+      {
+        "file": "10.webp",
+        "height": 800
+      },
+      {
+        "file": "11.webp",
+        "height": 800
+      },
+      {
+        "file": "12.webp",
+        "height": 800
+      },
+      {
+        "file": "13.webp",
+        "height": 800
+      },
+      {
+        "file": "14.webp",
+        "height": 682
+      }
+    ]
+  }
+}

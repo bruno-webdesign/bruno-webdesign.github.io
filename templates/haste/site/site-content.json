@@ -1,0 +1,84 @@
+{
+  "id": "haste",
+  "name": "Haste Flores",
+  "short": "haste",
+  "sector": "Floricultura e presentes",
+  "theme": "haste",
+  "ref": "flower-01",
+  "reference": "BISUI",
+  "lead": "Ateliê floral · flores da estação",
+  "title": "Flores<br>na sua<br>mesa.",
+  "intro": "Para presentear, receber em casa ou mudar um canto da sala. Arranjos feitos com as flores que a estação oferece.",
+  "action": "Consultar uma data",
+  "section": "Escolha um jeito de presentear.",
+  "sectionIntro": "Um buquê para entregar em mãos ou flores que já chegam no vaso.",
+  "categories": [
+    "Todos",
+    "Buquês",
+    "Arranjos"
+  ],
+  "items": [
+    {
+      "id": "claro",
+      "name": "Buquê Manhã",
+      "category": "Buquês",
+      "price": 148,
+      "unit": "buquê médio · a partir de",
+      "description": "Rosas em tom pêssego, margaridas e folhagens. Envolvemos em papel claro e incluímos um cartão com a sua mensagem.",
+      "ingredients": "Rosas, margaridas e folhagens, conforme a estação. Embalagem de papel e cartão.",
+      "cell": 0
+    },
+    {
+      "id": "vaso",
+      "name": "Arranjo de mesa",
+      "category": "Arranjos",
+      "price": 185,
+      "unit": "com vaso de vidro · a partir de",
+      "description": "Hastes soltas, alturas diferentes e espaço entre as flores. Um arranjo leve para deixar na mesa sem esconder quem está do outro lado.",
+      "ingredients": "Flores da estação em tons claros e rosados. Vaso de vidro incluído.",
+      "cell": 1
+    },
+    {
+      "id": "rosa",
+      "name": "Buquê Tarde",
+      "category": "Buquês",
+      "price": 168,
+      "unit": "buquê médio · a partir de",
+      "description": "Flores rosadas e vinho, com folhagens em verde acinzentado. Uma combinação para quem gosta de cor mais fechada.",
+      "ingredients": "Flores em tons de rosa e vinho, folhagens e embalagem de papel, conforme disponibilidade.",
+      "cell": 2
+    }
+  ],
+  "storyTitle": "Pode contar<br>para quem é.",
+  "story": "Diga o que a pessoa gosta, a ocasião e quanto pretende investir. A gente sugere as flores disponíveis e combina o tamanho com você.",
+  "facts": [
+    [
+      "Flores da estação",
+      "As variedades podem mudar. Combinamos a proposta antes de montar."
+    ],
+    [
+      "Com uma mensagem",
+      "O cartão acompanha o arranjo. Você escolhe o que escrever."
+    ],
+    [
+      "Data e entrega",
+      "Consulte a data e a região antes de confirmar a encomenda."
+    ]
+  ],
+  "faqs": [
+    [
+      "O arranjo fica igual ao da foto?",
+      "A foto mostra uma combinação possível. As flores mudam com a estação e a disponibilidade; o tamanho e os tons são combinados antes da montagem."
+    ],
+    [
+      "Posso escolher outra combinação?",
+      "Sim. Informe as cores que você prefere, a ocasião e a faixa de valor. A proposta considera as flores disponíveis."
+    ],
+    [
+      "A consulta reserva a data?",
+      "A data depende de confirmação do ateliê. Nesta demonstração, você prepara um resumo para copiar; nenhuma mensagem ou reserva é enviada."
+    ]
+  ],
+  "officialLogo": "b",
+  "logoUrl": "/templates/haste/site/assets/logo-b-dark.svg"
+}

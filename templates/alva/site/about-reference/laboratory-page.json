@@ -1,0 +1,72 @@
+{
+  "heroDescription": "Onde o trabalho manual encontra a precisão digital. Cada restauração é planejada a partir da forma, da cor e das características do sorriso de quem vai usá-la.",
+  "heroMedia": {
+    "isVideo": true,
+    "content": "/templates/alva/site/about-reference/images/alva/laboratorio.mp4",
+    "poster": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+    "mobile": {
+      "content": "/templates/alva/site/about-reference/images/alva/laboratorio-mobile.mp4",
+      "poster": "/templates/alva/site/about-reference/images/alva/laboratorio-mobile.webp"
+    }
+  },
+  "benefits": [
+    "Prazos mais curtos com produção e ajustes no mesmo fluxo.",
+    "Dentistas e técnicos trabalham lado a lado.",
+    "Ferramentas digitais ajudam a verificar o encaixe e a forma.",
+    "Ajustes coordenados entre o consultório e a bancada."
+  ],
+  "animatedDescription": "No laboratório, ferramentas digitais e trabalho de bancada se complementam. O desenho orienta a forma, enquanto os ajustes manuais ajudam a acertar a textura, a cor e o acabamento de cada peça.",
+  "aboutLabImage": {
+    "normal": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg",
+    "medium": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg"
+  },
+  "aboutDescription": "<p>O trabalho começa com os registros feitos no consultório. Fotografias e modelos digitais ajudam a equipe a comparar proporções, observar a mordida e planejar a restauração.</p><p>Na bancada, o desenho ganha forma. Cada peça é conferida quanto ao encaixe e às características do sorriso, com atenção à maneira como a luz passa pela cerâmica.</p><p>O laboratório e o consultório acompanham juntos as provas e os ajustes. Quando uma peça precisa mudar, a equipe revisa o desenho ou o acabamento antes da entrega.</p><p>As imagens desta página ilustram etapas de um laboratório odontológico no estudo autoral da Alva.</p>",
+  "faqs": [
+    1,
+    2,
+    3
+  ],
+  "technologies": [
+    2,
+    4,
+    5
+  ],
+  "gallery": [
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+      "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+    },
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+    },
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+    },
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+    },
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+    },
+    {
+      "normal": "/templates/alva/site/assets/detalhe.webp",
+      "medium": "/templates/alva/site/assets/detalhe.webp"
+    }
+  ],
+  "ctaBgImage": {
+    "normal": "/templates/alva/site/assets/consulta.webp",
+    "medium": "/templates/alva/site/assets/consulta.webp"
+  },
+  "meta": {
+    "title": "Laboratório | Alva Odontologia",
+    "description": "Onde o trabalho manual encontra a precisão digital. Cada restauração é planejada a partir da forma, da cor e das características do sorriso de quem vai usá-la.",
+    "ogTitle": "Laboratório | Alva Odontologia",
+    "ogDescription": "Onde o trabalho manual encontra a precisão digital. Cada restauração é planejada a partir da forma, da cor e das características do sorriso de quem vai usá-la.",
+    "ogImage": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+    "ogImageAlt": "Laboratório | Alva Odontologia"
+  }
+}

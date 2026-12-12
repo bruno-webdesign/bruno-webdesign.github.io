@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html data-original-version="dobra-fidelidade-02" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><meta content="Dobra, estudo autoral de branding e web design para pilates e movimento." name="description"/><title>Agendar aula · Dobra Pilates</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link as="font" crossorigin="" href="assets/fonts/reference-overused/400.ttf" rel="preload" type="font/ttf"/><script>if(new URLSearchParams(location.search).has('captura'))document.documentElement.dataset.captureMode='true';</script><link href="site.css?v=dobra-mobile-menu" rel="stylesheet"/><script src="site.js?v=dobra-footer-columns" type="module"></script><link href="/templates/fidelidade-assets/fonts.css" rel="stylesheet"/><link href="original.css?v=dobra-menu-icon" rel="stylesheet"/><link href="agenda.css?v=mobile-2" rel="stylesheet"/></head><body data-fidelity="dobra" data-page="contato"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><nav aria-label="Principal" class="desktop-nav"><a href="estudio.html">O estúdio</a><a href="aulas.html">Aulas</a><a href="cafe.html">Café</a><a href="precos.html">Valores</a></nav><a aria-label="Dobra, início" class="brand" href="index.html"><img alt="Dobra, Pilates e Movimento" class="brand-logo" data-color="ameixa" height="76" src="assets/logo-a-ameixa.svg" width="172"/></a><div class="header-actions"><a class="button header-trial" href="contato.html">Agendar aula</a><button aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle" type="button"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button></div></header><button aria-label="Fechar menu" class="menu-scrim" hidden="" tabindex="-1" type="button"></button><nav aria-label="Menu mobile" hidden="" id="mobile-nav"><button aria-label="Fechar menu" class="menu-close" type="button">×</button><a aria-current="page" class="button" href="contato.html">Agendar aula</a><a href="index.html">Início</a><a href="estudio.html">O estúdio</a><a href="aulas.html">Aulas</a><a href="cafe.html">Café</a><a href="precos.html">Valores</a></nav><main id="conteudo">
+<section class="agenda" id="agenda" aria-labelledby="agenda-title">
+  <h1 class="agenda-visually-hidden" id="agenda-title">Agendar aula</h1>
+  <div class="agenda-date-controls" role="group" aria-label="Navegação por data">
+    <button type="button" data-week="-1" disabled aria-label="Semana anterior">‹</button>
+    <details class="agenda-disclosure agenda-week-picker">
+      <summary aria-label="Escolher uma data" aria-describedby="agenda-week"><span id="agenda-week" aria-live="polite">Semana atual</span></summary>
+      <div class="agenda-panel agenda-calendar" role="group" aria-label="Calendário mensal">
+        <div class="agenda-calendar-header">
+          <strong id="agenda-month" aria-live="polite"></strong>
+          <div class="agenda-calendar-month-nav" role="group" aria-label="Navegação por mês">
+            <button type="button" data-month="-1" aria-label="Mês anterior">‹</button>
+            <button type="button" data-month="1" aria-label="Próximo mês">›</button>
+          </div>
+        </div>
+        <div id="agenda-month-days" class="agenda-month-days"></div>
+      </div>
+    </details>
+    <button type="button" data-week="1" disabled aria-label="Próxima semana">›</button>
+  </div>
+  <div class="agenda-filters" role="group" aria-label="Filtrar aulas">
+    <div class="agenda-filter-strip">
+      <label class="agenda-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15 15 5 5"/></svg>
+        <input type="search" id="agenda-search" placeholder="Buscar aulas" aria-label="Buscar aulas"/>
+      </label>
+      <details class="agenda-disclosure" id="agenda-modality"><summary>Modalidade</summary></details>
+      <details class="agenda-disclosure" id="agenda-level"><summary>Nível</summary></details>
+      <details class="agenda-disclosure" id="agenda-instructor"><summary>Instrutor</summary></details>
+      <details class="agenda-disclosure" id="agenda-room"><summary>Sala</summary></details>
+    </div>
+  </div>
+  <div id="agenda-days" class="agenda-days" role="group" aria-label="Dias da semana"></div>
+  <div class="agenda-list-heading">
+    <h2 id="agenda-day-title">Aulas do dia</h2>
+    <p id="agenda-count" role="status">Carregando horários…</p>
+  </div>
+  <ul id="agenda-list" class="agenda-list" aria-labelledby="agenda-day-title"></ul>
+</section>
+<dialog class="dobra-dialog agenda-dialog" id="agenda-details" aria-labelledby="agenda-details-title" closedby="any">
+  <div class="dobra-dialog-scroll agenda-dialog-scroll" role="region" aria-label="Informações da aula" tabindex="0" data-lenis-prevent>
+    <header class="agenda-dialog-heading">
+      <h2 id="agenda-details-title" tabindex="-1" autofocus></h2>
+      <div class="agenda-dialog-when">
+        <p>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4m9-4v4m-13 3h17m-12 4h2m3 0h2"/></svg>
+          <time id="agenda-details-date"></time>
+        </p>
+        <p>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v6l3.5 2"/></svg>
+          <span id="agenda-details-time"></span>
+        </p>
+      </div>
+      <p class="agenda-dialog-room">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+        <a href="https://www.openstreetmap.org/#map=13/-25.4305/-49.2715" target="_blank" rel="noopener noreferrer" id="agenda-details-room"></a>
+      </p>
+      <span class="agenda-level" id="agenda-details-level"></span>
+    </header>
+    <div class="agenda-dialog-content">
+      <figure class="agenda-dialog-location">
+        <iframe class="agenda-map" title="Mapa da região central de Curitiba" data-src="https://www.openstreetmap.org/export/embed.html?bbox=-49.301%2C-25.451%2C-49.242%2C-25.410&amp;layer=mapnik" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        <figcaption>Curitiba, PR <a href="https://www.openstreetmap.org/#map=13/-25.4305/-49.2715" target="_blank" rel="noopener noreferrer">Abrir mapa</a></figcaption>
+      </figure>
+      <section class="agenda-dialog-section" aria-labelledby="agenda-description-title">
+        <h3 id="agenda-description-title">Descrição</h3>
+        <p id="agenda-details-description"></p>
+      </section>
+      <section class="agenda-dialog-section" aria-labelledby="agenda-conditions-title">
+        <h3 id="agenda-conditions-title">Condições</h3>
+        <ul>
+          <li>O pedido de aula faz parte de uma demonstração.</li>
+          <li id="agenda-details-occupancy"></li>
+          <li id="agenda-details-condition"></li>
+        </ul>
+      </section>
+      <section class="agenda-dialog-section" aria-labelledby="agenda-instructor-title">
+        <h3 id="agenda-instructor-title">Instrutor</h3>
+        <div class="agenda-dialog-teacher">
+          <span class="agenda-teacher-initial" id="agenda-teacher-initial" aria-hidden="true"></span>
+          <span id="agenda-details-teacher"></span>
+        </div>
+      </section>
+    </div>
+  </div>
+  <footer class="agenda-dialog-actions">
+    <form method="dialog"><button class="agenda-close" type="submit" aria-label="Fechar detalhes">Fechar</button></form>
+    <a class="agenda-dialog-continue" id="agenda-continue" href="#contato-demonstrativo">Agendar</a>
+  </footer>
+</dialog>
+<section class="contact-section section" id="solicitacao" tabindex="-1"><aside><p class="eyebrow">Quero experimentar</p><h2>Uma aula.<br/>Um começo.</h2><p>Você pode escolher uma modalidade e um horário, ou pedir ajuda para combinar.</p><div class="demo-note"><strong>Demonstração do estudo</strong><p>Nenhum dado será enviado ou armazenado.</p></div></aside><div class="form-area"><form id="trial-form" novalidate=""><p class="form-error" hidden="" id="form-error" role="alert"></p><div class="field"><label for="nome">Seu nome <span>(obrigatório)</span></label><input autocomplete="off" id="nome" maxlength="80" name="nome" required=""/><small class="field-error" id="nome-error"></small></div><div class="field"><label for="modalidade">Modalidade <span>(preferência)</span></label><select id="modalidade" name="modalidade"><option value="ajuda">Quero ajuda para escolher</option><option value="aparelhos">Pilates em aparelhos</option><option value="solo">Solo e mobilidade</option></select></div><div class="field"><label for="turma">Horário <span>(preferência)</span></label><select id="turma" name="turma"><option value="outro">Outro horário / combinar na conversa</option></select><p aria-live="polite" id="preference-summary" role="status"></p></div><fieldset><legend>Como prefere receber o retorno?</legend><div class="radio-row"><label><input checked="" name="meio" type="radio" value="whatsapp"/> WhatsApp</label><label><input name="meio" type="radio" value="email"/> E-mail</label></div></fieldset><div class="field"><label for="retorno" id="return-label">WhatsApp com DDD <span>(obrigatório)</span></label><input autocomplete="off" id="retorno" inputmode="numeric" maxlength="120" name="retorno" placeholder="(41) 90000-0000" required="" type="tel"/><small class="field-error" id="retorno-error"></small></div><button class="button solid" type="submit">Revisar solicitação </button><p class="form-help">Não envie informações de saúde. A demonstração não envia mensagens nem reserva uma aula.</p></form><section hidden="" id="request-review" tabindex="-1"><p class="eyebrow">Confira sua preferência</p><h2>Está como<br/>você imaginou?</h2><dl id="request-summary"></dl><button class="button solid" id="confirm-request" type="button">Concluir demonstração</button><button class="text-link" id="edit-request" type="button">Editar os dados ←</button><p class="form-help">Concluir não confirma uma sessão.</p></section><section hidden="" id="request-success" tabindex="-1"><p class="eyebrow">Demonstração concluída</p><h2>Você percorreu<br/>o primeiro passo.</h2><p>Em um estúdio em funcionamento, o retorno serviria para conversar sobre sua preferência e confirmar os detalhes da primeira visita.</p><p>Nenhum contato foi enviado. Nenhuma aula foi reservada.</p><button class="text-link" id="restart-request" type="button">Preencher outra vez</button></section></div></section></main><footer class="site-footer">
+  <div class="footer-grid">
+    <a aria-label="Dobra, início" href="index.html"><img alt="Dobra, Pilates e Movimento" class="brand-logo" data-color="ameixa" width="200" height="129" src="assets/logo-c-ameixa.svg"/></a>
+    <div class="footer-links">
+      <p class="footer-label" id="footer-explore">Mais</p>
+      <nav aria-labelledby="footer-explore">
+        <a href="aulas.html">Aulas</a>
+        <a href="cafe.html">Café</a>
+        <a href="estudio.html">O estúdio</a>
+        <a href="precos.html">Valores</a>
+        <a href="contato.html">Agendar aula</a>
+      </nav>
+    </div>
+    <div class="footer-links">
+      <p class="footer-label" id="footer-social" lang="en">Socials</p>
+      <nav class="footer-social" aria-labelledby="footer-social">
+        <button type="button" data-social-channel aria-haspopup="dialog" aria-controls="social-dialog">Facebook</button>
+        <a href="instagram/index.html">Instagram</a>
+        <button type="button" data-social-channel aria-haspopup="dialog" aria-controls="social-dialog">LinkedIn</button>
+        <button type="button" data-social-channel aria-haspopup="dialog" aria-controls="social-dialog">TikTok</button>
+      </nav>
+    </div>
+    <section class="footer-newsletter" aria-labelledby="footer-newsletter-title">
+      <h2 id="footer-newsletter-title">Receba novidades sobre aulas, eventos e promoções</h2>
+      <div class="footer-newsletter-fields">
+        <input class="footer-email" id="footer-email" type="email" autocomplete="email" aria-label="E-mail para novidades" placeholder="E-mail"/>
+        <button class="button footer-submit" type="button" disabled>Enviar</button>
+      </div>
+    </section>
+  </div>
+  <div class="study-credit">
+    <p>© Dobra 2026</p>
+  </div>
+  <dialog class="footer-dialog" id="social-dialog" aria-labelledby="social-dialog-title">
+    <h2 id="social-dialog-title">Redes sociais</h2>
+    <p>Canal demonstrativo do projeto Dobra.</p>
+    <form method="dialog"><button class="button" type="submit">Fechar</button></form>
+  </dialog>
+</footer><script src="original.js?v=dobra-rolagem" type="module"></script></body></html>
+

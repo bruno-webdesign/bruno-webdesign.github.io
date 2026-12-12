@@ -1,0 +1,19 @@
+const params=new URLSearchParams(location.search),logo=['a','b','d'].includes(params.get('logo'))?params.get('logo'):'d';document.documentElement.dataset.logo=logo;
+if (logo !== 'd') {
+  document.querySelectorAll('.brand-logo').forEach(image => {
+    image.src = `assets/logo-${logo}-${image.dataset.color}.svg`;
+  });
+}
+function brandURL(file,values={}){const u=new URL(file,location.href);for(const[key,value]of Object.entries(values))if(value)u.searchParams.set(key,value);if(params.has('logo'))u.searchParams.set('logo',logo);return u.href;}
+if(params.has('logo'))document.querySelectorAll('a[href]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);if(u.origin===location.origin&&u.pathname.endsWith('.html')&&!u.pathname.endsWith('revisao.html')){u.searchParams.set('logo',logo);a.href=u.href;}});
+const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#mobile-nav');function closeMenu(){menu?.setAttribute('aria-expanded','false');menu?.setAttribute('aria-label','Abrir menu');if(nav)nav.hidden=true;}menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');nav.hidden=!open;});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+const data=await(await fetch('site-content.json')).json(),topicNames=Object.fromEntries(data.topics.map(t=>[t.id,t.name]));topicNames['nao-sei']='Ainda não sei';
+const options=[...document.querySelectorAll('[name=tema]')],status=document.querySelector('.topic-status'),form=document.querySelector('#contact-form');
+function selectedTopics(){return options.filter(i=>i.checked).map(i=>i.value);}
+function syncTopics(message='',updateURL=true){const chosen=selectedTopics();if(status)status.textContent=message||(chosen.includes('nao-sei')?'Você escolheu começar sem definir um assunto.':chosen.length?`${chosen.length} ${chosen.length===1?'assunto escolhido':'assuntos escolhidos'}.`:'Nenhum assunto escolhido. Você pode começar sem definir.');const request=document.querySelector('.selection-request');if(request)request.href=brandURL('conversa.html',chosen.length?{temas:chosen.join(',')}:{});if(updateURL&&!form&&options.length){const u=new URL(location.href);if(chosen.length)u.searchParams.set('temas',chosen.join(','));else u.searchParams.delete('temas');history.replaceState(null,'',u);}}
+if(options.length){let initial=(params.get('temas')||'').split(',').filter(id=>topicNames[id]);if(initial.includes('nao-sei'))initial=['nao-sei'];options.forEach(i=>{i.checked=initial.includes(i.value);i.addEventListener('change',()=>{let message='';if(i.checked&&i.value==='nao-sei'){const hadTopics=options.some(other=>other!==i&&other.checked);options.forEach(other=>{if(other!==i)other.checked=false;});message=hadTopics?'Os assuntos anteriores foram retirados. Você escolheu começar sem definir.':'Você escolheu começar sem definir um assunto.';}else if(i.checked){const unsure=options.find(other=>other.value==='nao-sei');if(unsure?.checked){unsure.checked=false;message='Ainda não sei foi desmarcado para manter os assuntos escolhidos.';}}syncTopics(message);});});syncTopics('',false);}
+if (form) {
+  const { initContactForm } = await import('./conversa.js?v=contato-ref');
+  initContactForm(form, topicNames, params);
+}
+document.documentElement.dataset.siteReady='true';if(params.has('captura')){document.querySelectorAll('img').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.getAttribute('src')?i.decode().catch(()=>{}):Promise.resolve()));await document.fonts.ready;document.documentElement.dataset.captureReady='true';}

@@ -1,0 +1,344 @@
+.page-cabanas {
+  --catalog-header-height: 112px;
+  --catalog-booking-inline-height: 96px;
+  --catalog-booking-docked-height: 72px;
+  --catalog-scroll-inset: calc(var(--catalog-header-height) + var(--catalog-booking-docked-height) + 16px);
+}
+
+.catalog-hero > .booking-dock-anchor {
+  position: absolute;
+  bottom: var(--catalog-booking-inline-height);
+  left: 0;
+  pointer-events: none;
+}
+
+.page-cabanas .hero.catalog-hero.is-booking-docked {
+  z-index: 34;
+  overflow: visible;
+}
+
+.page-cabanas:has(.catalog-hero.is-booking-docked):not(.menu-open) .site-header {
+  background: rgb(0 0 0 / .92);
+}
+
+.page-cabanas .desktop-nav [aria-current="page"]::after {
+  border-bottom-color: currentColor;
+}
+
+.catalog-hero.is-booking-docked > :is(.booking-wrap, .mobile-booking) {
+  position: fixed;
+  inset: var(--catalog-header-height) 0 auto;
+  background: #323327;
+}
+
+.catalog-hero.is-booking-docked > .booking-wrap .booking-bar {
+  max-width: none;
+  min-height: var(--catalog-booking-docked-height);
+  margin: 0;
+  padding: 12px 5.56vw;
+}
+
+.catalog-hero.is-booking-docked > .booking-wrap .booking-cabin-trigger {
+  padding-inline: 6px 16px;
+}
+
+.catalog-hero.is-booking-docked > .booking-wrap .booking-cabin-trigger .booking-option-caption {
+  display: none;
+}
+
+.catalog-hero.is-booking-docked > .booking-wrap .booking-popover {
+  top: calc(100% + 19px);
+  bottom: auto;
+  max-height: var(--booking-panel-height, 75vh);
+}
+
+.destination-catalog {
+  width: min(100% - 32px, 1000px);
+  margin: 0 auto;
+  padding-block: clamp(42px, 5vw, 72px);
+  scroll-margin-top: var(--catalog-scroll-inset);
+}
+
+.catalog-results-title {
+  display: flex;
+  align-items: center;
+  grid-column: 1 / -1;
+  grid-row: 1;
+  gap: 16px;
+  margin: 0;
+  font-size: 64px;
+  line-height: 1;
+}
+
+.catalog-results-title > span {
+  display: inline-grid;
+  min-width: 44px;
+  min-height: 64px;
+  padding-inline: 8px;
+  place-items: center;
+  background: var(--cream);
+  color: var(--black);
+  font-size: 40px;
+}
+
+.catalog-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .936fr);
+  align-items: start;
+  gap: 32px;
+}
+
+.catalog-list-panel { display: contents; }
+
+.catalog-results .catalog-list {
+  display: grid;
+  grid-area: 2 / 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px 32px;
+}
+
+.catalog-place {
+  scroll-margin-top: var(--catalog-scroll-inset);
+}
+
+.catalog-results .catalog-list .cabin-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.catalog-results .cabin-card {
+  padding-bottom: 16px;
+  border-bottom: 0;
+}
+
+.catalog-results .cabin-image {
+  aspect-ratio: 117 / 139;
+}
+
+.catalog-results .destination-arrow {
+  right: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.catalog-results .destination-arrow--previous {
+  left: 0;
+  right: auto;
+}
+
+.catalog-results .destination-arrow::before {
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+  content: "";
+}
+
+.catalog-results .destination-arrow--previous::before { transform: rotate(-135deg); }
+
+.catalog-results .destination-dots { bottom: 8px; }
+.catalog-results .destination-dots button { width: 16px; }
+
+@media (pointer: coarse) {
+  .catalog-results .destination-dots button { width: 24px; }
+}
+
+.catalog-card-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+  padding-top: 24px;
+}
+
+.catalog-card-copy h3 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.catalog-card-copy .destination-features {
+  font-size: 14px;
+  line-height: 1;
+  gap: 16px;
+}
+
+.catalog-card-copy .destination-features li { gap: 8px; }
+
+.catalog-card-location {
+  padding-block: 12px;
+  font-size: 14px;
+  line-height: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.catalog-card-rate {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.catalog-card-rate strong {
+  display: block;
+  font: 600 30px/32px VesperaGreed, sans-serif;
+}
+
+.catalog-map {
+  position: sticky;
+  top: var(--catalog-scroll-inset);
+  grid-area: 2 / 2;
+  min-width: 0;
+  color: #202d24;
+}
+
+.catalog-map-frame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.catalog-map-surface {
+  position: relative;
+  height: clamp(280px, calc(100dvh - var(--catalog-scroll-inset) - 88px), 540px);
+  overflow: hidden;
+  background: #e7ecde;
+  isolation: isolate;
+}
+
+.catalog-map-surface:empty::before {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  padding: 24px;
+  text-align: center;
+  font: 500 14px/22px VesperaPublic, sans-serif;
+  content: attr(data-message);
+}
+
+.catalog-map-surface .leaflet-tile-pane { filter: saturate(.75); }
+.catalog-map-surface .leaflet-control-attribution { margin: 0 12px 4px 0; }
+
+.catalog-map-surface .leaflet-marker-icon.catalog-pin {
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #1c382c;
+  color: #fff;
+  font: 600 16px/1 VesperaPublic, sans-serif;
+  box-shadow: 0 2px 7px #12352a60;
+}
+
+.catalog-map-surface .catalog-pin.is-selected {
+  border-color: #1c382c;
+  background: var(--cream);
+  color: #1c382c;
+}
+
+.catalog-map-surface .leaflet-popup-content {
+  margin: 14px 18px;
+  font: 400 14px/21px VesperaPublic, sans-serif;
+}
+
+.catalog-map-surface .leaflet-popup-content a {
+  display: inline-block;
+  margin-top: 6px;
+  color: #28523d;
+  text-decoration: underline;
+}
+
+.catalog-map-provider {
+  position: absolute;
+  right: 12px;
+  bottom: 30px;
+  left: 12px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #1c382c;
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+@media (max-width: 800px) {
+  .page-cabanas {
+    --catalog-header-height: 96px;
+    --catalog-booking-inline-height: 84px;
+    --catalog-booking-docked-height: 54px;
+  }
+  .catalog-hero.is-booking-docked > .mobile-booking {
+    min-height: var(--catalog-booking-docked-height);
+    padding: 7px 16px;
+    border-top: 0;
+  }
+  .destination-catalog { width: 100%; padding-block: 0; }
+  .catalog-results { display: block; }
+  .catalog-map { position: static; }
+  .catalog-map-frame { border-radius: 0; }
+  .catalog-map-surface { height: 320px; }
+  .catalog-map-surface .leaflet-control-attribution { margin-bottom: 18px; }
+
+  .catalog-list-panel {
+    display: block;
+    position: relative;
+    margin-top: -14px;
+    padding: 32px 16px 48px;
+    border-radius: 20px 20px 0 0;
+    background: var(--black);
+  }
+
+  .catalog-results-title { font-size: 34px; margin: 0 16px 32px; }
+  .catalog-results-title > span { min-width: 36px; min-height: 72px; font-size: 32px; }
+  .catalog-results .cabin-image { aspect-ratio: 1.41; }
+}
+
+@media (max-width: 600px) {
+  .catalog-results .catalog-list {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 52px;
+  }
+  .catalog-results .catalog-place:not(:last-child) .cabin-card {
+    border-bottom: 1px solid var(--cream);
+  }
+  .catalog-card-copy { padding: 16px 16px 0; }
+}
+.stay-request-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(calc(100% - 24px), 796px);
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-top: 88px;
+  border: 1px solid var(--line);
+  background: var(--black);
+  color: var(--cream);
+}
+
+.stay-request-dialog::backdrop { background: rgb(0 0 0 / .7); }
+body:has(.stay-request-dialog[open]) { overflow: hidden; }
+
+.stay-request-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px clamp(16px, 4vw, 32px);
+  border-bottom: 1px solid var(--line);
+  background: var(--black);
+}
+
+.stay-request-header h2 { margin: 0; font-size: clamp(26px, 4vw, 36px); line-height: 1.1; }
+.stay-request-header .stay-request-close { width: 44px; min-height: 44px; padding: 0; font-size: 23px; }
+.stay-request-body { padding: 24px clamp(16px, 4vw, 32px) 32px; }

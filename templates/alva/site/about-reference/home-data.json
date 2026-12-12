@@ -1,0 +1,484 @@
+{
+  "technologies": [
+    {
+      "id": 1,
+      "name": "Fotografia clínica",
+      "heroDescription": "As imagens ajudam a conversar sobre a aparência do sorriso e a documentar o ponto de partida.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/detalhe.webp",
+        "medium": "/templates/alva/site/assets/detalhe.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/detalhe.webp",
+        "medium": "/templates/alva/site/assets/detalhe.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-fotografia-mobile.webp"
+      },
+      "previewDescription": "As imagens ajudam a conversar sobre a aparência do sorriso e a documentar o ponto de partida.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=fotografia-clinica",
+      "slug": "fotografia-clinica",
+      "benefits": [
+        "Registros do sorriso",
+        "Referência para acompanhar mudanças",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Registros do sorriso",
+          "description": "Fotografias feitas em ângulos diferentes mostram a aparência dos dentes e do sorriso de forma consistente."
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Fotografia clínica | Alva Odontologia",
+        "description": "Fotografias feitas em ângulos diferentes mostram a aparência dos dentes e do sorriso de forma consistente.",
+        "ogTitle": "Fotografia clínica | Alva Odontologia",
+        "ogDescription": "Fotografias feitas em ângulos diferentes mostram a aparência dos dentes e do sorriso de forma consistente.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+        "ogImageAlt": "Fotografia clínica | Alva Odontologia"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Scanner intraoral",
+      "heroDescription": "Um modelo digital pode ajudar a mostrar o que se observa na boca durante a avaliação.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-scanner-mobile.webp"
+      },
+      "previewDescription": "Um modelo digital pode ajudar a mostrar o que se observa na boca durante a avaliação.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=escaneamento-intraoral",
+      "slug": "escaneamento-intraoral",
+      "benefits": [
+        "Modelo digital da boca",
+        "Visualização dos detalhes do encaixe",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Modelo digital da boca",
+          "description": "Uma câmera registra a superfície dos dentes e cria um modelo tridimensional que pode ser visualizado na tela.",
+          "image": {
+            "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+            "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Scanner intraoral | Alva Odontologia",
+        "description": "Uma câmera registra a superfície dos dentes e cria um modelo tridimensional que pode ser visualizado na tela.",
+        "ogTitle": "Scanner intraoral | Alva Odontologia",
+        "ogDescription": "Uma câmera registra a superfície dos dentes e cria um modelo tridimensional que pode ser visualizado na tela.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+        "ogImageAlt": "Scanner intraoral | Alva Odontologia"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Imagem digital",
+      "heroDescription": "Quando indicado, o exame de imagem complementa o que é observado na consulta.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/ambiente.webp",
+        "medium": "/templates/alva/site/assets/ambiente.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/ambiente.webp",
+        "medium": "/templates/alva/site/assets/ambiente.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-radiografia-mobile.webp"
+      },
+      "previewDescription": "Quando indicado, o exame de imagem complementa o que é observado na consulta.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=imagem-digital",
+      "slug": "imagem-digital",
+      "benefits": [
+        "Imagens para avaliação",
+        "Registros que complementam o exame clínico",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Imagens para avaliação",
+          "description": "A imagem digital permite examinar áreas que podem exigir atenção e explicar o que a equipe observa.",
+          "image": {
+            "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+            "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Imagem digital | Alva Odontologia",
+        "description": "A imagem digital permite examinar áreas que podem exigir atenção e explicar o que a equipe observa.",
+        "ogTitle": "Imagem digital | Alva Odontologia",
+        "ogDescription": "A imagem digital permite examinar áreas que podem exigir atenção e explicar o que a equipe observa.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+        "ogImageAlt": "Imagem digital | Alva Odontologia"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Planejamento digital",
+      "heroDescription": "Os registros da avaliação ajudam a apresentar opções, etapas e limites de cada caminho.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/clinica.webp",
+        "medium": "/templates/alva/site/assets/clinica.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/clinica.webp",
+        "medium": "/templates/alva/site/assets/clinica.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg"
+      },
+      "previewDescription": "Os registros da avaliação ajudam a apresentar opções, etapas e limites de cada caminho.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=planejamento-digital",
+      "slug": "planejamento-digital",
+      "benefits": [
+        "Etapas do tratamento",
+        "Avaliação compartilhada antes de decidir",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Etapas do tratamento",
+          "description": "A equipe reúne imagens e modelos para organizar as etapas e apresentar as opções discutidas na consulta.",
+          "image": {
+            "normal": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg",
+            "medium": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg"
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Planejamento digital | Alva Odontologia",
+        "description": "A equipe reúne imagens e modelos para organizar as etapas e apresentar as opções discutidas na consulta.",
+        "ogTitle": "Planejamento digital | Alva Odontologia",
+        "ogDescription": "A equipe reúne imagens e modelos para organizar as etapas e apresentar as opções discutidas na consulta.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/tecnologia-cad.jpg",
+        "ogImageAlt": "Planejamento digital | Alva Odontologia"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Seleção de materiais",
+      "heroDescription": "A escolha de forma, cor e material considera o que foi observado e discutido durante a consulta.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/acolhimento.webp",
+        "medium": "/templates/alva/site/assets/acolhimento.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/acolhimento.webp",
+        "medium": "/templates/alva/site/assets/acolhimento.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-laboratorio-ceramica.webp"
+      },
+      "previewDescription": "A escolha de forma, cor e material considera o que foi observado e discutido durante a consulta.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=selecao-de-materiais",
+      "slug": "selecao-de-materiais",
+      "benefits": [
+        "Cor, forma e função",
+        "Atenção à textura e ao acabamento",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Cor, forma e função",
+          "description": "A escolha do material considera onde a peça será usada, como ela encaixa e a aparência dos dentes ao redor.",
+          "image": {
+            "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+            "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Seleção de materiais | Alva Odontologia",
+        "description": "A escolha do material considera onde a peça será usada, como ela encaixa e a aparência dos dentes ao redor.",
+        "ogTitle": "Seleção de materiais | Alva Odontologia",
+        "ogDescription": "A escolha do material considera onde a peça será usada, como ela encaixa e a aparência dos dentes ao redor.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+        "ogImageAlt": "Seleção de materiais | Alva Odontologia"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Evolução clínica",
+      "heroDescription": "Comparar registros de momentos diferentes ajuda a orientar a próxima conversa.",
+      "previewImage": {
+        "normal": "/templates/alva/site/assets/hero-atendimento.webp",
+        "medium": "/templates/alva/site/assets/hero-atendimento.webp"
+      },
+      "heroImage": {
+        "normal": "/templates/alva/site/assets/hero-atendimento.webp",
+        "medium": "/templates/alva/site/assets/hero-atendimento.webp",
+        "mobile": "/templates/alva/site/about-reference/images/alva/tecnologia-evolucao-mobile.webp"
+      },
+      "previewDescription": "Comparar registros de momentos diferentes ajuda a orientar a próxima conversa.",
+      "localUrl": "/templates/alva/site/tecnologia-detalhe.html?item=registro-de-acompanhamento",
+      "slug": "registro-de-acompanhamento",
+      "benefits": [
+        "Registros ao longo do cuidado",
+        "Histórico para as próximas consultas",
+        "Planejamento e decisões em conjunto"
+      ],
+      "about": [
+        {
+          "title": "Registros ao longo do cuidado",
+          "description": "As anotações e imagens de cada visita ajudam a retomar o que foi avaliado e a combinar as etapas seguintes.",
+          "image": {
+            "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+            "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+          }
+        }
+      ],
+      "gallery": [
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg",
+          "medium": "/templates/alva/site/about-reference/images/alva/laboratorio-poster.jpg"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        },
+        {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        },
+        {
+          "normal": "/templates/alva/site/assets/detalhe.webp",
+          "medium": "/templates/alva/site/assets/detalhe.webp"
+        }
+      ],
+      "faqs": [
+        1,
+        2,
+        3
+      ],
+      "ctaBgImage": {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp"
+      },
+      "meta": {
+        "title": "Evolução clínica | Alva Odontologia",
+        "description": "As anotações e imagens de cada visita ajudam a retomar o que foi avaliado e a combinar as etapas seguintes.",
+        "ogTitle": "Evolução clínica | Alva Odontologia",
+        "ogDescription": "As anotações e imagens de cada visita ajudam a retomar o que foi avaliado e a combinar as etapas seguintes.",
+        "ogImage": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+        "ogImageAlt": "Evolução clínica | Alva Odontologia"
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "solution": {
+        "title": "Primeira consulta"
+      },
+      "patientName": "Exemplo ilustrativo",
+      "text": "Tive espaço para fazer perguntas e contar o que eu vinha percebendo. Saí com uma ideia mais clara de como seria a próxima etapa."
+    },
+    {
+      "id": 2,
+      "solution": {
+        "title": "Estética dental"
+      },
+      "patientName": "Exemplo ilustrativo",
+      "text": "Pude explicar o que eu gostava no meu sorriso e o que me incomodava. Ver as possibilidades me ajudou a decidir com calma."
+    },
+    {
+      "id": 3,
+      "solution": {
+        "title": "Restauração dental"
+      },
+      "patientName": "Exemplo ilustrativo",
+      "text": "A conversa sobre as opções me ajudou a entender o que precisava de atenção e o que poderia ficar para depois."
+    },
+    {
+      "id": 4,
+      "solution": {
+        "title": "Prevenção bucal"
+      },
+      "patientName": "Exemplo ilustrativo",
+      "text": "Falamos sobre os cuidados que já faziam parte da minha rotina e escolhemos o que valia a pena ajustar primeiro."
+    }
+  ]
+}

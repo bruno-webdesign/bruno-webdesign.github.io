@@ -1,0 +1,80 @@
+.concept-story {
+  width: min(calc(100% - 48px), 744px);
+  max-width: none;
+  margin-inline: auto;
+  padding-bottom: 72px;
+}
+
+.concept-story > header { margin-bottom: 64px; }
+.concept-story > header h1 { margin: 0 0 10px; }
+
+.concept-deck {
+  margin: 0;
+  font: 600 clamp(30px, 3vw, 40px)/1.08 VesperaGreed, Impact, sans-serif;
+}
+
+.concept-story .story-photo {
+  height: auto;
+  aspect-ratio: 100 / 53;
+  margin: 0 0 68px;
+}
+
+.concept-story .story-photo img {
+  display: block;
+  object-position: 50% 54%;
+}
+
+.concept-story .story-content > section {
+  margin: 0;
+  scroll-margin-top: 24px;
+}
+
+.concept-story .story-content > section + section { margin-top: 68px; }
+
+.concept-story .story-content h2 {
+  margin-bottom: 16px;
+  font-size: clamp(37px, 3.5vw, 48px);
+  line-height: 1.1;
+}
+
+.concept-story .story-content h3 {
+  margin: 24px 0 8px;
+  font: 650 16px/24px VesperaPublic, sans-serif;
+}
+
+.concept-story .story-content p:last-child { margin-bottom: 0; }
+
+.concept-story a { text-decoration: underline; text-underline-offset: 4px; }
+.concept-story a:hover { text-decoration-thickness: 2px; }
+
+.concept-team {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.concept-team li { padding-block: 16px; }
+.concept-team li + li { border-top: 1px solid var(--line); }
+.concept-team li p { margin: 5px 0; }
+
+.page-arredores .nav-link[aria-current="page"]::after { border-bottom-color: currentColor; }
+
+@media (max-width: 800px) {
+  .concept-story {
+    width: 100%;
+    margin-inline: auto;
+    padding-bottom: 56px;
+  }
+
+  .concept-story > header { margin-bottom: 48px; }
+  .concept-story > header h1 { margin-bottom: 32px; }
+  .concept-deck { font-size: 40px; line-height: 1; }
+
+  .concept-story .story-photo {
+    aspect-ratio: 375 / 340;
+    margin-bottom: 48px;
+  }
+
+  .concept-story .story-content { padding-inline: 18px; }
+  .concept-story .story-content > section + section { margin-top: 52px; }
+}

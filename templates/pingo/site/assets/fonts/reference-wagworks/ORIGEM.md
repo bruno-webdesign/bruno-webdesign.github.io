@@ -1,0 +1,1 @@
+Recursos observados em https://www.wagworks.co.uk/. Uso nesta revisão local de fidelidade. Licença de redistribuição/publicação não verificada; não identificados como fontes OFL. Não propagar a planos nem publicar estes arquivos sem resolver esse ponto.

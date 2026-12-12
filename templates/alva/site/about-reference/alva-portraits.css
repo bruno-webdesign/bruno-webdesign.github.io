@@ -1,0 +1,23 @@
+#conteudo .founders .card-founder {
+  min-width: 0;
+  min-height: 0;
+  overflow: clip;
+}
+
+#conteudo .founder-card-img {
+  min-height: 0;
+}
+
+#conteudo :is(.founders, .skilled-professionals) img[src*="/equipe-"][src$=".png"] {
+  object-fit: contain;
+  object-position: center bottom;
+}
+@media (max-width: 800px) {
+  #conteudo .skilled-professionals .top-details-wrap {
+    min-block-size: 17.125rem;
+  }
+
+  #conteudo .chronology .sticky {
+    min-block-size: 44.5rem;
+  }
+}

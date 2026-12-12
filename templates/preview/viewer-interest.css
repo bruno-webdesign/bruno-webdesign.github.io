@@ -1,0 +1,57 @@
+.viewer-interest {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px 4px 4px;
+  border: 1px solid #5a5a5a;
+  border-radius: 8px;
+  background: #1800af url("../../servicos/assets/process-reference/02-background.jpg") center 79% / 100% auto no-repeat;
+  box-shadow: inset 0 1px 1px #fff4;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.viewer-interest-face {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 5px;
+  background: var(--help-yellow, #fbc207);
+}
+.viewer-interest-face img { display: block; width: 17px; height: 15px; }
+.viewer-interest-arrow { transition: transform 220ms cubic-bezier(.23, 1, .32, 1); }
+.viewer-interest:is(:hover, :focus-visible, [data-interest-cue]) {
+  border-color: var(--help-yellow, #fbc207);
+  box-shadow: inset 0 1px 1px #fff4, 0 0 0 1px var(--help-yellow, #fbc207);
+}
+.viewer-interest:is(:hover, :focus-visible, [data-interest-cue]) .viewer-interest-face { animation: interest-face-jiggle 460ms ease-in-out; }
+.viewer-interest:not([aria-expanded="true"]):is(:hover, :focus-visible, [data-interest-cue]) .viewer-interest-arrow { transform: translateY(2px); }
+.viewer-interest[aria-expanded="true"] .viewer-interest-arrow { transform: rotate(180deg); }
+
+@keyframes interest-face-jiggle {
+  0%, 100% { transform: rotate(0deg); }
+  18% { transform: rotate(-8deg); }
+  37% { transform: rotate(8deg); }
+  56% { transform: rotate(-5deg); }
+  74% { transform: rotate(3deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewer-interest, .viewer-interest-arrow { transition: none; }
+  .viewer-interest:is(:hover, :focus-visible, [data-interest-cue]) .viewer-interest-face { animation: none; }
+  .viewer-interest:not([aria-expanded="true"]):is(:hover, :focus-visible, [data-interest-cue]) .viewer-interest-arrow { transform: none; }
+}
+
+@media (max-width: 760px) {
+  .viewer-interest { gap: 6px; padding-right: 6px; font-size: 12px; }
+  .viewer-interest-face { width: 26px; height: 26px; }
+}

@@ -1,0 +1,39 @@
+{
+  "heroText": "Tecnologia para planejar o seu sorriso em cada detalhe",
+  "heroImages": [
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/tecnologia-rafael.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/tecnologia-rafael.webp"
+    },
+    {
+      "normal": "/templates/alva/site/about-reference/images/alva/tecnologia-helena.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/tecnologia-helena.webp"
+    }
+  ],
+  "description": "Fotografia, escaneamento e planejamento digital ajudam a equipe a visualizar os detalhes de cada caso. Os registros facilitam a comunicação entre consultório e laboratório e ajudam a explicar as opções de cuidado antes de decidir os próximos passos.",
+  "technologies": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "laboratory": {
+    "title": "<h3>Laboratório<br>Alva</h3><p>cerâmica odontológica</p>",
+    "description": "O trabalho entre consultório e laboratório aproxima o planejamento clínico da produção de cada peça. Assim, a equipe pode acompanhar de perto os ajustes de forma, cor e encaixe.",
+    "smallDescription": "Precisão em cada etapa, do desenho ao acabamento.",
+    "bgImage": {
+      "normal": "/templates/alva/site/about-reference/images/alva/tecnologia-laboratorio-ceramica.webp",
+      "medium": "/templates/alva/site/about-reference/images/alva/tecnologia-laboratorio-ceramica.webp"
+    }
+  },
+  "meta": {
+    "title": "Tecnologia | Alva Odontologia",
+    "description": "Fotografia, escaneamento e planejamento digital ajudam a equipe a visualizar os detalhes de cada caso e a conversar sobre as opções de cuidado.",
+    "ogTitle": "Tecnologia | Alva Odontologia",
+    "ogDescription": "Fotografia, escaneamento e planejamento digital ajudam a equipe a visualizar os detalhes de cada caso e a conversar sobre as opções de cuidado.",
+    "ogImage": "/templates/alva/site/about-reference/images/alva/tecnologia-rafael.webp",
+    "ogImageAlt": "Tecnologia | Alva Odontologia"
+  }
+}

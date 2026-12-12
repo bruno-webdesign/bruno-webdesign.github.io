@@ -1,0 +1,23 @@
+{
+  "minimumRevisions": 3,
+  "faixas": [
+    { "maxPages": 1, "price": 299 },
+    { "maxPages": 3, "price": 499 },
+    { "maxPages": 5, "price": 699 },
+    { "maxPages": 8, "price": 999 }
+  ],
+  "complementos": [
+    { "id": "textos" },
+    { "id": "imagens" },
+    { "id": "marca" },
+    { "id": "formulario_site" },
+    { "id": "blog" },
+    { "id": "medicao" },
+    { "id": "local" },
+    {
+      "id": "cuidado",
+      "description": "Verificações de acesso, certificado e links, cópia de segurança ou histórico de versões e até 2 alterações simples de conteúdo por mês."
+    },
+    { "id": "landing_anuncios" }
+  ]
+}

@@ -1,0 +1,198 @@
+.cafe-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "photo copy";
+  min-height: 644px;
+}
+
+.cafe-panel-shakes {
+  grid-template-areas: "copy photo";
+}
+
+.cafe-panel-photo {
+  display: block;
+  grid-area: photo;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  contain: size;
+  object-fit: cover;
+  object-position: 50% 57%;
+}
+
+.cafe-panel-copy {
+  grid-area: copy;
+  display: grid;
+  place-items: center;
+  padding: clamp(36px, 5vw, 90px);
+  overflow: clip;
+  background: #90c8f0;
+  color: #382844;
+  text-align: center;
+  transition: background-color .3s ease;
+}
+
+@media (hover: hover) {
+  .cafe-panel-copy:hover {
+    background-color: #d5eaf8;
+  }
+}
+
+.cafe-copy-content {
+  display: grid;
+  justify-items: center;
+  gap: 22px;
+  width: 100%;
+  max-width: 490px;
+}
+
+.cafe-panel-shakes .cafe-copy-content {
+  max-width: 408px;
+}
+
+.cafe-copy-content.is-pending {
+  opacity: 0;
+}
+
+.cafe-copy-content.is-revealing {
+  /* Quartic ease-out sampled at tenth intervals. */
+  animation: cafe-copy-in 1s linear(0, .3439, .5904, .7599, .8704, .9375, .9744, .9919, .9984, .9999, 1) both;
+  animation-delay: var(--cafe-reveal-delay, 250ms);
+}
+
+.cafe-panel-intro .cafe-copy-content {
+  --cafe-reveal-delay: 1500ms;
+}
+
+.cafe-copy-content:has(:focus-visible) {
+  opacity: 1;
+  animation: none;
+}
+
+@keyframes cafe-copy-in {
+  from { opacity: 0; transform: translateY(100px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cafe-copy-content.is-pending,
+  .cafe-copy-content.is-revealing {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+body[data-fidelity=dobra] .cafe-panel-copy :is(h1, h2) {
+  max-width: 18ch;
+  margin: 0;
+  font-size: clamp(36px, 4vw, 60px);
+  font-weight: 600;
+  line-height: 1.03;
+  letter-spacing: -.035em;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+.cafe-panel-copy p {
+  max-width: 37ch;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+body[data-fidelity=dobra] .cafe-panel-copy .button {
+  max-width: 100%;
+  margin-top: 8px;
+  min-height: 44px;
+  border-color: #382844;
+  color: #382844;
+}
+
+body[data-fidelity=dobra] .cafe-panel-copy .button:is(:hover, :focus-visible) {
+  background: #382844;
+  color: white;
+}
+
+.cafe-menu {
+  width: min(560px, calc(100% - 32px));
+  color: var(--ink);
+}
+
+.cafe-menu-note {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+
+.cafe-menu-items {
+  padding: 4px var(--dialog-padding);
+}
+
+.cafe-menu dl {
+  margin: 0;
+}
+
+.cafe-menu dt {
+  padding-top: 14px;
+  border-top: 1px solid #e3e9ee;
+  font-weight: 600;
+}
+
+.cafe-menu dt:first-child {
+  border-top: 0;
+}
+
+.cafe-menu dd {
+  margin: 4px 0 14px;
+  color: #526172;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+@media (max-width: 991px) {
+  .cafe-panel {
+    min-height: 480px;
+  }
+}
+
+@media (max-width: 767px) {
+  .cafe-panel,
+  .cafe-panel-shakes {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "copy";
+    min-height: 0;
+  }
+
+  .cafe-panel-photo {
+    height: auto;
+    max-height: 480px;
+    contain: none;
+    aspect-ratio: 1;
+  }
+
+  .cafe-panel-copy {
+    min-height: 340px;
+    padding: 42px 30px 48px;
+    color: #282828;
+  }
+
+  .cafe-panel-shakes .cafe-panel-copy {
+    min-height: 380px;
+  }
+
+  .cafe-copy-content {
+    gap: 16px;
+  }
+
+  .cafe-panel-copy p {
+    font-size: 16px;
+  }
+  body[data-fidelity=dobra] .cafe-panel-copy :is(h1, h2) { font-size: 30px; }
+  body[data-fidelity=dobra] .cafe-panel-copy .button {
+    border-color: #282828;
+    color: #282828;
+  }
+  body[data-fidelity=dobra] .cafe-panel-copy .button:is(:hover, :focus-visible) {
+    background: #282828;
+    color: white;
+  }
+}

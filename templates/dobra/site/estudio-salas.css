@@ -1,0 +1,158 @@
+.editorial-opening .carousel-buttons button {
+  display: grid;
+  place-items: center;
+}
+
+.editorial-opening .carousel-buttons button:first-child svg {
+  transform: rotate(180deg);
+}
+
+.studio-rooms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2vw, 30px);
+  padding: clamp(42px, 6vw, 86px) clamp(30px, 4.4vw, 60px);
+  background: var(--lilac);
+}
+
+.studio-room {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+  padding: 0;
+  color: var(--ink);
+  background: transparent;
+  text-align: start;
+}
+
+.studio-room-photo {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.studio-room-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+@media (hover: hover) {
+  .studio-room:hover img {
+    transform: scale(1.035);
+  }
+}
+
+.studio-room-caption {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+body:has(.studio-gallery[open]) {
+  overflow: hidden;
+}
+
+.studio-gallery {
+  width: min(calc(100% - 24px), 950px);
+  max-height: calc(100dvh - 24px);
+  padding: clamp(14px, 2.5vw, 26px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  background: white;
+  color: var(--ink);
+}
+
+.studio-gallery::backdrop {
+  background: rgb(0 0 0 / .68);
+}
+
+.studio-gallery-header,
+.studio-gallery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+body[data-fidelity=dobra] .studio-gallery h2 {
+  margin: 0;
+  font-size: clamp(20px, 2.6vw, 30px);
+  line-height: 1.15;
+}
+
+.studio-gallery-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid #c2c2c2;
+  color: inherit;
+  background: white;
+  font-size: 25px;
+  transition: background-color .2s ease;
+}
+
+.studio-gallery-button:hover {
+  background-color: var(--lilac);
+}
+
+.studio-gallery-photo {
+  display: block;
+  width: 100%;
+  height: min(56dvh, 520px);
+  margin-block: 12px;
+  object-fit: contain;
+  background: #f6f3f0;
+}
+
+.studio-gallery-thumbs {
+  display: flex;
+  gap: 8px;
+}
+
+.studio-gallery-thumbs button {
+  padding: 2px;
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.studio-gallery-thumbs button[aria-current="true"] {
+  border-color: var(--ink);
+}
+
+.studio-gallery-thumbs img {
+  display: block;
+  width: clamp(36px, 12vw, 66px);
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.studio-gallery-count {
+  margin: 10px 0 0;
+  color: #595351;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .editorial-opening .carousel-buttons svg {
+    width: 28px;
+    height: auto;
+  }
+
+  .studio-rooms {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .studio-gallery-photo {
+    height: auto;
+    max-height: 52dvh;
+    aspect-ratio: 4 / 3;
+  }
+}

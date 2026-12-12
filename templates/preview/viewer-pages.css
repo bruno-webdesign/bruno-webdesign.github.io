@@ -1,0 +1,74 @@
+.viewer-page {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  width: min(100%, 280px);
+  gap: 8px;
+  color: #50434c;
+  font-size: 12px;
+  font-weight: 600;
+}
+.viewer-page select {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+  height: 34px;
+  margin: 0;
+  padding: 0 7px;
+  resize: none;
+  overflow: hidden;
+  white-space: nowrap;
+  border: 1px solid var(--rule, #ddd1d8);
+  border-radius: 6px;
+  background: #fff;
+  color: #241f23;
+  font: 500 13px system-ui, sans-serif;
+}
+
+@media (max-width: 1000px) {
+  .viewer-page { flex-direction: column; align-items: stretch; gap: 2px; }
+  .viewer-page > span { font-size: 10px; }
+  .viewer-page select { flex: none; height: 30px; font-size: 12px; }
+}
+
+@supports (appearance: base-select) and selector(::picker(select)) {
+  :is(#model-sector, #template-page),
+  :is(#model-sector, #template-page)::picker(select) {
+    appearance: base-select;
+  }
+  :is(#model-sector, #template-page) {
+    display: flex;
+    align-items: center;
+  }
+  :is(#model-sector, #template-page)::picker-icon {
+    width: 5px;
+    height: 5px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    content: "";
+    transform: translateY(-1px) rotate(45deg);
+  }
+  :is(#model-sector, #template-page)::picker(select) {
+    margin-block-start: 4px;
+    padding: 4px;
+    border: 1px solid #ddd1d8;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 18px #241f2326;
+  }
+  :is(#model-sector, #template-page) option {
+    padding: 7px 8px;
+    border-radius: 6px;
+  }
+  #template-page option[value="pagina-unica.html"] {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    margin-block-end: 4px;
+    background-color: #fff;
+    box-shadow: 0 1px #ddd1d8;
+  }
+  #template-page option[value="pagina-unica.html"]:hover:not(:checked) { background-color: #f3eff1; }
+  :is(#model-sector, #template-page) option:checked { background: #e8e8e8; }
+  :is(#model-sector, #template-page) option::checkmark { display: none; }
+}

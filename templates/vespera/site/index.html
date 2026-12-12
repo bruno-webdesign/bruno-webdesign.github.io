@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html data-original-version="vespera-hover-por-botao" lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><meta content="Véspera Cabanas, estudo autoral de branding e web design para pequenas hospedagens." name="description"/><title>Início · Véspera Cabanas</title><link href="assets/favicon.svg" rel="icon"/><script>if(new URLSearchParams(location.search).has('captura'))document.documentElement.classList.add('capture');</script><script src="site.js?v=vespera-newsletter-local" type="module"></script><link href="original.css?v=vespera-rodape-ativo" rel="stylesheet"/><link href="presente.css?v=vespera-texto-animado" rel="stylesheet"/><link href="destinos.css?v=1" rel="stylesheet"/></head><body class="original page-index" data-fidelity="vespera" data-original-page="index"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a aria-label="Véspera, início" class="brand" href="index.html"><img alt="Véspera, cabanas na serra" class="brand-logo" data-color="branco" height="64" src="assets/logo-c-branco.svg" width="154"/></a><nav aria-label="Principal" class="desktop-nav"><a class="nav-link" href="destinos.html">Destinos</a><a class="nav-link" href="cartoes-presente.html">Cartões-presente</a><a class="nav-link" href="arredores.html">Conceito</a></nav><button aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" class="menu-toggle"><span></span><span></span><span></span></button><a aria-label="Buscar destino" class="nav-search" href="destinos.html#lista"><span aria-hidden="true"></span></a></header><nav aria-label="Menu mobile" hidden="" id="mobile-nav"><a class="mobile-nav-link" href="destinos.html">Destinos</a><a class="mobile-nav-link" href="cartoes-presente.html">Cartões-presente</a><a class="mobile-nav-link" href="arredores.html">Conceito</a><div class="menu-search"><input aria-label="Buscar destino" autocomplete="off" id="menu-search" placeholder="Buscar destino" type="search"/><div class="menu-results" hidden=""><a class="menu-result" href="sao-francisco-de-paula.html">São Francisco de Paula</a><a class="menu-result" href="cambara-do-sul.html">Cambará do Sul</a><a class="menu-result" href="sao-joaquim.html">São Joaquim</a></div><p class="menu-empty" hidden="">Nenhum destino com esse nome.</p></div></nav><main id="conteudo"><section class="hero home-hero"><video aria-hidden="true" autoplay class="hero-video" data-src="assets/hero-serra.mp4" loop muted playsinline poster="assets/hero-serra-poster.webp" preload="none"></video><div class="hero-shade"></div><div class="hero-copy"><h1>Seu tempo na serra.</h1><p>Seis cabanas em três destinos na serra.</p></div><div class="booking-wrap"><form action="destinos.html#pedido" class="booking-bar" id="consulta" method="get"><div class="field booking-option booking-cabin"><div class="booking-option-row">
+  <div class="booking-option-fallback"><label for="bar-cabana">Sua cabana</label><select id="bar-cabana" name="cabana"><option value="">Escolher depois</option><optgroup label="São Francisco de Paula"><option value="campo" data-capacity="2" data-cabin-name="Campo">Campo · até 2</option><option value="horizonte" data-capacity="4" data-cabin-name="Horizonte">Horizonte · até 4</option></optgroup><optgroup label="Cambará do Sul"><option value="escarpa" data-capacity="2" data-cabin-name="Escarpa">Escarpa · até 2 pessoas</option><option value="mirante" data-capacity="2" data-cabin-name="Mirante">Mirante · até 2 pessoas</option></optgroup><optgroup label="São Joaquim"><option value="macieira" data-capacity="2" data-cabin-name="Macieira">Macieira · até 2 pessoas</option><option value="pomar" data-capacity="2" data-cabin-name="Pomar">Pomar · até 2 pessoas</option></optgroup></select></div>
+  <button class="booking-option-control booking-option-trigger booking-cabin-trigger" type="button" aria-expanded="false" aria-controls="booking-cabin-options" hidden>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>
+    <span><span class="booking-option-caption">Sua cabana</span><span class="booking-cabin-label">Escolher depois</span></span>
+    <span class="booking-chevron" aria-hidden="true"></span>
+  </button>
+</div>
+<div class="booking-popover booking-cabin-list" id="booking-cabin-options" role="group" aria-label="Cabanas" hidden></div></div><div class="field booking-option booking-guests"><div class="booking-option-row"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M3 21v-2a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v2z"/></svg><div class="booking-option-fallback"><label for="bar-pessoas">Hóspedes</label><select id="bar-pessoas" name="pessoas"><option value="1">1 pessoa</option><option selected="" value="2">2 pessoas</option><option value="3">3 pessoas</option><option value="4">4 pessoas</option></select></div><button class="booking-option-control booking-option-trigger booking-guests-trigger" type="button" aria-expanded="false" aria-controls="booking-guest-options" hidden>
+    <span><span class="booking-option-caption">H&#243;spedes</span><span class="booking-guest-label"></span></span>
+    <span class="booking-chevron" aria-hidden="true"></span>
+  </button></div><div class="booking-popover booking-guest-picker" id="booking-guest-options" hidden>
+    <div class="booking-stepper" role="group" aria-label="N&#250;mero de h&#243;spedes">
+      <span>N&#250;mero de h&#243;spedes</span>
+      <div class="booking-stepper-controls">
+        <button type="button" data-guest-step="-1" aria-label="Diminuir n&#250;mero de h&#243;spedes">&#8722;</button>
+        <output aria-live="polite"></output>
+        <button type="button" data-guest-step="1" aria-label="Aumentar n&#250;mero de h&#243;spedes">+</button>
+      </div>
+    </div>
+  </div></div><div class="booking-dates">
+  <div class="booking-native-dates"><div class="field"><label for="bar-chegada">Chegada</label><input id="bar-chegada" name="chegada" type="date"/></div><div class="field"><label for="bar-saida">Saída</label><input id="bar-saida" name="saida" type="date"/></div></div>
+  <button class="booking-dates-trigger" type="button" aria-controls="hero-calendar" aria-expanded="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 13h2m2 0h2m2 0h2m-10 4h2m2 0h2m2 0h2"/></svg>
+    <span class="booking-date-label">Chegada e sa&#237;da</span><span class="booking-chevron" aria-hidden="true"></span>
+  </button>
+  <div class="preference-calendar hero-calendar" id="hero-calendar" data-start="bar-chegada" data-end="bar-saida" data-week-start="monday" hidden>
+    <div class="calendar-nav">
+      <button aria-label="Meses anteriores" data-calendar="prev" type="button">&#8249;</button>
+      <button aria-label="Pr&#243;ximos meses" data-calendar="next" type="button">&#8250;</button>
+    </div>
+    <div class="calendar-months"></div>
+    <p class="calendar-status" role="status"></p>
+    <button class="calendar-clear" type="button">Limpar datas</button>
+  </div>
+</div><button class="booking-reset" type="reset">Limpar campos</button><button class="button pale" type="submit"><span class="button-arrow-reveal" aria-hidden="true"><svg class="button-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span><span>Planejar estadia</span></button><p class="bar-error" hidden="" role="alert"></p></form></div><dialog class="booking-dialog" aria-labelledby="booking-dialog-title">
+  <div class="booking-dialog-header">
+    <h2 id="booking-dialog-title">Planejar estadia</h2>
+    <button class="booking-close" type="button" aria-label="Fechar painel de reserva">&#215;</button>
+  </div>
+</dialog><a class="mobile-booking" href="destinos.html#pedido"><span>Planejar estadia<small>Cabana, hóspedes e datas</small></span></a></section><section class="home-intro"><figure><img alt="Interior conceitual da Campo com cama de linho claro e mesa junto ao vidro" class="" decoding="async" loading="lazy" src="assets/interior.webp"/></figure><div><h2>Ficar por aqui,<br/>sem preencher<br/>todos os dias.</h2><p>Uma varanda para o café. Um caminho entre as árvores. Espaço para ficar dentro quando o tempo fecha.</p><p>Imagine uma pequena hospedagem nas serras gaúcha e catarinense, com seis cabanas independentes e estadias a partir de duas noites.</p><a class="button outline" href="destinos.html"><span>Conheça os destinos</span><svg class="button-arrow" width="13" height="12" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-cheia"/></svg></a></div></section><section class="mosaic-section" id="nossas-cabanas"><div class="section-head"><h2>Nossas cabanas <span>6</span></h2><a class="button outline" href="sao-francisco-de-paula.html#outras-cabanas"><span>Ver as cabanas</span><svg class="button-arrow" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></a></div><div class="mosaic-grid"><a class="mosaic-card" href="campo.html"><img alt="Cabana Campo fictícia com vidro frontal e deck sobre o gramado" decoding="async" loading="lazy" src="assets/campo.webp"/><div><h3>Campo</h3><p>Até 2 pessoas · 40 m²</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a><a class="mosaic-card" href="horizonte.html"><img alt="Os dois volumes da Horizonte na crista de uma colina" decoding="async" loading="lazy" src="assets/horizonte-dois-volumes.webp"/><div><h3>Horizonte</h3><p>Até 4 pessoas · 48 m²</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a><a class="mosaic-card" href="escarpa.html"><img alt="Cabana Escarpa de pedra, diante dos cânions" decoding="async" loading="lazy" src="assets/destino-cambara-do-sul-1.webp"/><div><h3>Escarpa</h3><p>Até 2 pessoas · Cambará do Sul</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a><a class="mosaic-card" href="mirante.html"><img alt="Fachada de vidro da Mirante aberta para a encosta" decoding="async" loading="lazy" src="assets/mirante-capa.webp"/><div><h3>Mirante</h3><p>Até 2 pessoas · Cambará do Sul</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a><a class="mosaic-card" href="macieira.html"><img alt="Cabana Macieira com varanda coberta entre macieiras" decoding="async" loading="lazy" src="assets/destino-sao-joaquim-1.webp"/><div><h3>Macieira</h3><p>Até 2 pessoas · São Joaquim</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a><a class="mosaic-card" href="pomar.html"><img alt="Cabana Pomar de madeira clara entre macieiras" decoding="async" loading="lazy" src="assets/pomar-capa.webp"/><div><h3>Pomar</h3><p>Até 2 pessoas · São Joaquim</p></div><span aria-hidden="true" class="mosaic-arrow"><svg class="mosaic-arrow-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></span></a></div></section><section class="gift-band" id="cartoes-presente" aria-labelledby="gift-band-title">
+  <img alt="" class="gift-band-photo" src="assets/presente-lago.webp" loading="lazy" decoding="async" width="2172" height="724"/>
+  <div class="gift-band-inner">
+    <div class="gift-band-copy">
+      <p aria-hidden="true">Presenteie com</p>
+      <h2 id="gift-band-title" aria-label="Presenteie com aventura, tempo, experiências e relaxamento"><span class="gift-band-word" aria-hidden="true">Aventura</span></h2>
+      <p class="gift-band-description">Um presente para viver. Um motivo para viajar.<br/>Para alguém importante. Inclusive você.</p>
+      <a class="button outline" href="cartoes-presente.html"><span>Comprar agora</span><svg class="button-arrow" width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></a>
+    </div>
+    <div class="gift-stack" aria-hidden="true">
+      <div class="gift-art"><img alt="" height="24" src="assets/logo-c-grafite.svg" width="120"/><div><strong>R$ 600</strong>Cartão-presente</div></div>
+      <div class="gift-art gift-art--clay"><img alt="" height="24" src="assets/logo-c-grafite.svg" width="120"/><div><strong>R$ 400</strong>Cartão-presente</div></div>
+      <div class="gift-art gift-art--sage"><img alt="" height="24" src="assets/logo-c-grafite.svg" width="120"/><div><strong>R$ 250</strong>Cartão-presente</div></div>
+    </div>
+  </div>
+</section><section class="destinations" id="novos-destinos" aria-labelledby="destinations-title">
+  <div class="destination-inner">
+    <h2 class="destination-heading" id="destinations-title">Novos destinos <span>2</span></h2>
+    <div class="destination-grid">
+<article class="destination-card">
+<div class="destination-gallery" role="group" aria-label="Fotos de Cambará do Sul">
+  <a class="destination-slide" draggable="false" aria-hidden="false" href="cambara-do-sul.html" aria-label="Conhecer Cambará do Sul"><img alt="Cabana de pedra escura entre o campo e um cânion ao longe" src="assets/destino-cambara-do-sul-1.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="cambara-do-sul.html" aria-label="Conhecer Cambará do Sul"><img alt="Varanda envidraçada da cabana com vista para os campos" src="assets/destino-cambara-do-sul-2.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="cambara-do-sul.html" aria-label="Conhecer Cambará do Sul"><img alt="Interior de madeira com janelas voltadas para a paisagem" src="assets/destino-cambara-do-sul-3.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="cambara-do-sul.html" aria-label="Conhecer Cambará do Sul"><img alt="Vista da varanda para o campo e as araucárias" src="assets/destino-cambara-do-sul-4.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <span class="destination-badge">Novo</span>
+  <div class="destination-shade" aria-hidden="true"></div>
+  <button class="destination-arrow destination-arrow--previous" type="button" aria-label="Foto anterior" hidden><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></button>
+  <button class="destination-arrow destination-arrow--next" type="button" aria-label="Próxima foto" hidden><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></button>
+  <div class="destination-dots" hidden><button type="button" aria-label="Ver foto 1" aria-current="true"></button><button type="button" aria-label="Ver foto 2" aria-current="false"></button><button type="button" aria-label="Ver foto 3" aria-current="false"></button><button type="button" aria-label="Ver foto 4" aria-current="false"></button></div>
+  <p class="sr-only destination-status" aria-live="polite">Foto 1 de 4</p>
+</div>
+  <div class="destination-info">
+    <h3><a href="cambara-do-sul.html">Cambará do Sul</a></h3>
+    <p class="destination-region">Campos de Cima da Serra · RS</p>
+<ul class="destination-features">
+  <li><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#cabana"/></svg>2<span class="sr-only"> cabanas</span></li>
+  <li><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#hospedes"/></svg>4<span class="sr-only"> hóspedes no total</span></li>
+  <li title="Aceita pets"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#pets"/></svg><span class="sr-only">Aceita pets</span></li>
+</ul>
+<div class="destination-rate"><p>A partir de</p><p><strong>R$ 540 / noite</strong></p></div>
+  </div>
+</article>
+<article class="destination-card">
+<div class="destination-gallery" role="group" aria-label="Fotos de São Joaquim">
+  <a class="destination-slide" draggable="false" aria-hidden="false" href="sao-joaquim.html" aria-label="Conhecer São Joaquim"><img alt="Cabana de madeira com telhado avermelhado entre fileiras de macieiras" src="assets/destino-sao-joaquim-1.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="sao-joaquim.html" aria-label="Conhecer São Joaquim"><img alt="Varanda coberta e fachada de madeira vistas de perto" src="assets/destino-sao-joaquim-2.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="sao-joaquim.html" aria-label="Conhecer São Joaquim"><img alt="Interior envidraçado com vista para as fileiras do pomar" src="assets/destino-sao-joaquim-3.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <a class="destination-slide" draggable="false" aria-hidden="true" inert href="sao-joaquim.html" aria-label="Conhecer São Joaquim"><img alt="Vista da varanda para o pomar e as colinas ao fim da tarde" src="assets/destino-sao-joaquim-4.webp" width="768" height="512" loading="lazy" decoding="async" draggable="false"/></a>
+  <span class="destination-badge">Novo</span>
+  <div class="destination-shade" aria-hidden="true"></div>
+  <button class="destination-arrow destination-arrow--previous" type="button" aria-label="Foto anterior" hidden><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></button>
+  <button class="destination-arrow destination-arrow--next" type="button" aria-label="Próxima foto" hidden><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="assets/setas-botoes.svg#direita-contorno"/></svg></button>
+  <div class="destination-dots" hidden><button type="button" aria-label="Ver foto 1" aria-current="true"></button><button type="button" aria-label="Ver foto 2" aria-current="false"></button><button type="button" aria-label="Ver foto 3" aria-current="false"></button><button type="button" aria-label="Ver foto 4" aria-current="false"></button></div>
+  <p class="sr-only destination-status" aria-live="polite">Foto 1 de 4</p>
+</div>
+  <div class="destination-info">
+    <h3><a href="sao-joaquim.html">São Joaquim</a></h3>
+    <p class="destination-region">Serra Catarinense · SC</p>
+<ul class="destination-features">
+  <li><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#cabana"/></svg>2<span class="sr-only"> cabanas</span></li>
+  <li><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#hospedes"/></svg>4<span class="sr-only"> hóspedes no total</span></li>
+  <li title="Aceita pets"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="assets/icones-destinos.svg#pets"/></svg><span class="sr-only">Aceita pets</span></li>
+</ul>
+<div class="destination-rate"><p>A partir de</p><p><strong>R$ 510 / noite</strong><span class="destination-discount">−25%</span></p><p><s>R$ 680 / noite</s></p></div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+<section class="blue-callout" aria-labelledby="blue-callout-title"><div class="blue-callout-copy"><img class="brand-logo blue-callout-logo" data-color="grafite" src="assets/logo-c-grafite.svg" width="154" height="64" alt="Véspera Cabanas" decoding="async" loading="lazy"/><h2 id="blue-callout-title">Escolha os dias.<br/>A cabana vem depois.</h2><a class="button outline" href="destinos.html#pedido"><span>Planejar estadia</span><svg class="button-arrow" width="24" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7m-7 0h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><figure><img alt="Cabana Horizonte fictícia com deck comprido e vista para colinas" class="" decoding="async" loading="lazy" src="assets/horizonte.webp"/></figure></section></main><footer class="site-footer">
+  <div class="footer-inner">
+    <section class="footer-news" aria-labelledby="footer-news-title">
+      <h2 id="footer-news-title">Novidades da Véspera</h2>
+      <form class="footer-newsletter">
+        <div class="footer-fields">
+          <div class="footer-email">
+            <label class="sr-only" for="footer-email">Seu e-mail</label>
+            <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5" width="19" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="m3 7 9 6 9-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <input id="footer-email" disabled name="email" type="email" autocomplete="email" placeholder="Seu e-mail" required/>
+          </div>
+          <div class="footer-state">
+            <label class="sr-only" for="footer-state">Seu estado</label>
+            <select id="footer-state" disabled name="estado" autocomplete="address-level1" required>
+              <option value="" selected disabled>Seu estado</option>
+              <option value="AC">Acre</option>
+              <option value="AL">Alagoas</option>
+              <option value="AP">Amapá</option>
+              <option value="AM">Amazonas</option>
+              <option value="BA">Bahia</option>
+              <option value="CE">Ceará</option>
+              <option value="DF">Distrito Federal</option>
+              <option value="ES">Espírito Santo</option>
+              <option value="GO">Goiás</option>
+              <option value="MA">Maranhão</option>
+              <option value="MT">Mato Grosso</option>
+              <option value="MS">Mato Grosso do Sul</option>
+              <option value="MG">Minas Gerais</option>
+              <option value="PA">Pará</option>
+              <option value="PB">Paraíba</option>
+              <option value="PR">Paraná</option>
+              <option value="PE">Pernambuco</option>
+              <option value="PI">Piauí</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="RN">Rio Grande do Norte</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="RO">Rondônia</option>
+              <option value="RR">Roraima</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="SP">São Paulo</option>
+              <option value="SE">Sergipe</option>
+              <option value="TO">Tocantins</option>
+            </select>
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="m3.5 6 4.5 4.5L12.5 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <button class="button" type="button" disabled>Quero receber novidades</button>
+        </div>
+        <p class="footer-newsletter-status" role="status"></p>
+      </form>
+    </section>
+    <nav class="footer-columns" aria-label="Links do rodapé">
+      <details class="footer-group" open>
+        <summary><h3>Destinos</h3><span aria-hidden="true">+</span></summary>
+        <div class="footer-group-body">
+          <a class="footer-link" href="sao-francisco-de-paula.html">São Francisco de Paula</a>
+          <a class="footer-link" href="cambara-do-sul.html">Cambará do Sul</a>
+          <a class="footer-link" href="sao-joaquim.html">São Joaquim</a>
+        </div>
+      </details>
+      <details class="footer-group" open>
+        <summary><h3>Cartões-presente</h3><span aria-hidden="true">+</span></summary>
+        <div class="footer-group-body">
+          <a class="footer-link" href="cartoes-presente.html#gift-fisico">Cartões físicos</a>
+          <a class="footer-link" href="cartoes-presente.html#embalagens">Embalagens</a>
+        </div>
+      </details>
+      <details class="footer-group" open>
+        <summary><h3>Conceito</h3><span aria-hidden="true">+</span></summary>
+        <div class="footer-group-body">
+          <a class="footer-link" href="arredores.html">Sobre a Véspera</a>
+          <a class="footer-link" href="arredores.html#equipe">A equipe</a>
+        </div>
+      </details>
+    </nav>
+    <div class="footer-bottom">
+      <div class="footer-signature">
+        <div class="footer-social">
+          <span>Siga a Véspera</span>
+          <ul class="footer-social-icons" role="list">
+            <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icones-redes.svg#facebook"/></svg><span class="sr-only">Facebook</span></li>
+            <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icones-redes.svg#instagram"/></svg><span class="sr-only">Instagram</span></li>
+            <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icones-redes.svg#pinterest"/></svg><span class="sr-only">Pinterest</span></li>
+            <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icones-redes.svg#linkedin"/></svg><span class="sr-only">LinkedIn</span></li>
+            <li><svg width="24" height="24" aria-hidden="true" focusable="false"><use href="assets/icones-redes.svg#tiktok"/></svg><span class="sr-only">TikTok</span></li>
+          </ul>
+        </div>
+        <a class="footer-brand" aria-label="Véspera, início" href="index.html"><img alt="Véspera, cabanas na serra" class="brand-logo" data-color="branco" height="44" src="assets/logo-c-branco.svg" width="116"/></a>
+      </div>
+    </div>
+  </div>
+</footer><script src="original.js?v=vespera-fluxo-destinos" type="module"></script><script src="destinos.js?v=1" type="module"></script></body></html>

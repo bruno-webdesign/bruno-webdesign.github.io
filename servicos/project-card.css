@@ -2,9 +2,6 @@
 .path-tabs button[data-path="sites"][aria-pressed="true"]{background:#1500ff;border-color:#1500ff;color:#fff}
 .path-tabs button[data-path="marca"][aria-pressed="true"]{background:#ff009a;border-color:#ff009a;color:#230d20}
 .path-tabs button[data-path="divulgacao"][aria-pressed="true"]{background:#ff8200;border-color:#ff8200;color:#241406}
-.offer-panel[data-path="sites"] .offer-label{background:#1500ff22;border-color:#8075ff66;color:#aaa1ff}
-.offer-panel[data-path="marca"] .offer-label{background:#ff009a15;border-color:#ff009a44;color:#ff72c8}
-.offer-panel[data-path="divulgacao"] .offer-label{background:#ff820015;border-color:#ff820044;color:#ffb35c}
 .offer-options button:nth-child(1){--option-bg:#101010}
 .offer-options button:nth-child(2){--option-bg:#282828}
 .offer-options button:nth-child(3){--option-bg:#404040}
@@ -30,6 +27,8 @@
 .price-summary{display:grid;gap:20px}
 .payment-label{font-size:13px;line-height:18px;color:#bdb7bb;margin:0 0 10px}
 .payment-total .price-row{margin-bottom:0}
+.payment-total .payment-installments,.contact-selected-totals .payment-installments{width:fit-content;margin:8px 0 0;padding:5px 9px;border-radius:6px;background:#ffdb29;color:#19150b;font-size:13px;font-weight:700;line-height:1.35}
+.contact-selected-totals .payment-installments{margin-top:2px}
 .pricing-art{overflow:visible}
 .pricing-project-card{position:absolute;left:-19%;top:-35px;width:400px;min-width:520px;max-width:none;container-type:inline-size;pointer-events:none;animation:project-card-turn 16.5s linear infinite;transform-origin:center;filter:drop-shadow(0 10px 14px #00000029)}
 /* Keep the approved card face, excluding the heavy shadow baked into the PNG. */
@@ -55,8 +54,12 @@
 .card-contact .avatar-smile>img{display:block;width:100%;height:100%;object-fit:contain;max-width:none}
 
 /* Original blue/purple reference smile, with a pink dimensional surface. */
-.faq-card .avatar.large-avatar.avatar-smile-purple{overflow:hidden;background:radial-gradient(circle at 28% 22%,#ffe1f1 0%,#ff75bd 22%,#ff0084 48%,#c50065 78%,#79003f 100%);box-shadow:inset 2px 3px 6px #fff9,inset -4px -5px 10px #78003d55,0 8px 16px #21005a33}
+.faq-card .avatar.large-avatar.avatar-smile-purple,.process-smile-pink{overflow:hidden;background:radial-gradient(circle at 28% 22%,#ffe1f1 0%,#ff75bd 22%,#ff0084 48%,#c50065 78%,#79003f 100%);box-shadow:inset 2px 3px 6px #fff9,inset -4px -5px 10px #78003d55,0 8px 16px #21005a33}
 .faq-card .avatar-smile-purple>img{display:block;width:100%;height:100%;object-fit:contain;max-width:none}
+.process-smile-green {
+  background: radial-gradient(circle at 28% 22%, #d9ffe1 0%, #76f490 22%, var(--brand-green) 48%, #049226 78%, #004f14 100%);
+  box-shadow: inset 2px 3px 6px #fff9, inset -4px -5px 10px #004f1455, 0 8px 16px #21005a33;
+}
 
 /* Contact fields stay on the page until the visitor sends the WhatsApp message. */
 .contact-details{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 20px}
@@ -112,25 +115,10 @@
 .hero-nav .btn-outline:hover{background-color:#fff;border-color:#fff;transform:none}
 @media(prefers-reduced-motion:reduce){.hero-nav .btn-outline{transition:none}}
 
-/* Reference carousel motion, with room to align the final card at the start. */
-.benefit-track{scroll-behavior:auto}
-.benefit-track::after{content:"";flex:0 0 var(--benefit-end-space,0px);align-self:stretch;pointer-events:none}
-.benefit-track.is-sliding{scroll-snap-type:none}
-.track-controls button{transition:transform .3s ease;background:#fff;transform:scale(1);transform-origin:center}
-@media(hover:hover) and (pointer:fine){.track-controls button:hover{background:#fff;transform:scale(.8)}}
-.track-controls button:active{transform:scale(.8)}
-@media(prefers-reduced-motion:reduce){.track-controls button{transition:none}.track-controls button:hover,.track-controls button:active{transform:none}}
-
-/* Extend the carousel viewport to the container border, keeping its left alignment. */
-.benefit-track{margin-right:-40px;padding-right:0}
-@media(max-width:767px){.benefit-track{margin-right:-20px;padding-right:0}}
-@media(max-width:359px){.benefit-track{margin-right:-16px;padding-right:0}}
-
 /* Three-position service selector: one track, one sliding selection. */
-.path-guide{text-align:center;color:#716a70;font-size:16px;line-height:22px;margin:32px auto 14px}
 .path-tabs.path-toggle{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;width:min(100%,570px);margin:0 auto 60px;padding:5px;border:1px solid #d2c8ce;border-radius:999px;background:#e2dbdf;box-shadow:inset 0 1px 3px #30252e0c}
 .path-tabs.path-toggle::before{content:"";position:absolute;z-index:-1;left:5px;top:5px;bottom:5px;width:calc((100% - 10px)/4);border-radius:999px;background:#1500ff;box-shadow:0 2px 5px #20102c20;transform:translateX(0);transition:transform 240ms cubic-bezier(.32,.72,0,1),background-color 200ms ease}
-.pricing{--brand-green:#07c632}
+:root{--brand-green:#07c632}
 .path-tabs.path-toggle:has([data-path="identidade"][aria-pressed="true"])::before{transform:translateX(100%);background:var(--brand-green)}
 .path-tabs.path-toggle:has([data-path="marca"][aria-pressed="true"])::before{transform:translateX(200%);background:#ff009a}
 .path-tabs.path-toggle:has([data-path="divulgacao"][aria-pressed="true"])::before{transform:translateX(300%);background:#ff8200}
@@ -142,7 +130,7 @@
 .path-tabs.path-toggle button:focus-visible{outline:2px solid #151015;outline-offset:2px}
 .path-tabs.path-toggle.is-keyboard::before{transition:none}
 @media(hover:hover) and (pointer:fine){.path-tabs.path-toggle button[data-path]:hover{color:#171017}.path-tabs.path-toggle button[data-path="sites"][aria-pressed="true"]:hover{color:#fff}}
-@media(max-width:767px){.path-guide{font-size:14px;line-height:20px;margin-top:28px}.path-tabs.path-toggle{margin-bottom:36px}}
+@media(max-width:767px){.path-tabs.path-toggle{margin-bottom:36px}}
 @media(max-width:490px){.path-tabs.path-toggle button[data-path]{font-size:13px;line-height:16px;padding-inline:4px;white-space:normal}}
 @media(prefers-reduced-motion:reduce){.path-tabs.path-toggle::before,.path-tabs.path-toggle button[data-path]{transition:none}}
 
@@ -153,9 +141,11 @@
 .offer-panel[data-path="divulgacao"]{--package-accent:#ff8200}
 .offer-panel[data-path] .offer-options button[data-option][aria-pressed="true"]{border-color:var(--package-accent);box-shadow:inset 0 0 0 1px var(--package-accent)}
 
-/* Show included deliveries beside the totals when the panel has enough room. */
+/* Deliveries sit below the totals and use the full panel width. */
 .offer-panel{container:offer-content / inline-size}
 .offer-values{min-width:0}
+.offer-overview .included ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(10px,3vw,24px)}
+.offer-overview .included li{overflow-wrap:anywhere}
 .offer-values .media-budget-note {
     margin: 10px 0 0;
     color: #d3d3d3;
@@ -163,15 +153,11 @@
 }
 @media(min-width:768px){
  @container offer-content (min-width:450px){
-  .offer-overview{display:grid;grid-template-columns:minmax(205px,.95fr) minmax(0,1.05fr);align-items:start;gap:24px;margin:0 0 24px}
-  .offer-overview>.included{min-width:0;margin:14px 0 0;padding:28px 18px 22px}
-  .offer-overview>.included>span{left:18px}
-  .offer-overview>.included ul{grid-template-columns:minmax(0,1fr);gap:10px}
   .offer-overview .price{font-size:clamp(44px,10cqi,58px)}
  }
 }
 
-/* Keep the Black Friday comparison visible, including when extras are selected. */
+/* Keep the price comparison visible, including when extras are selected. */
 .offer-options .option-pricing .option-regular{display:block;margin-bottom:2px;color:#aaa;font-weight:400;text-decoration-thickness:1px}
 .offer-options .option-pricing .option-current{display:block}
 .payment-total .regular-comparison{font-size:17px;line-height:22px;color:#aaa;margin:0 0 8px}
@@ -184,13 +170,11 @@
 /* Original reference smile, cropped at the lower-right edge of the pricing panel. */
 .package-corner-smile{position:absolute;right:0;bottom:0;width:150px;height:164px;overflow:hidden;border-bottom-right-radius:18px;color:var(--package-accent,#1500ff);pointer-events:none;z-index:0}
 .package-corner-smile>svg{position:absolute;right:-115px;bottom:-100px;display:block;width:265px;height:264px;max-width:none;stroke:none}
-.offer-panel>.offer-cta,.offer-panel>.panel-caption{position:relative;z-index:1;max-width:calc(100% - 115px)}
-.offer-panel>.panel-caption{min-height:32px}
+.offer-panel>.offer-cta{position:relative;z-index:1;max-width:calc(100% - 115px)}
 @media(max-width:600px){
  .package-corner-smile{width:101px;height:110px}
  .package-corner-smile>svg{width:178px;height:177px;right:-77px;bottom:-67px}
- .offer-panel>.offer-cta,.offer-panel>.panel-caption{max-width:calc(100% - 75px)}
- .offer-panel>.panel-caption{min-height:36px}
+ .offer-panel>.offer-cta{max-width:calc(100% - 75px)}
 }
 
 /* Reference smile on the package button, colored by the selected service. */
@@ -213,11 +197,14 @@
 .included li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;background:var(--package-accent,#d0d6e0);-webkit-mask:url("assets/comparison/linear-check.svg") center / contain no-repeat;mask:url("assets/comparison/linear-check.svg") center / contain no-repeat}
 .included li.feature-unavailable{color:#aaa}
 .included li.feature-unavailable::before{content:"";left:-2px;top:0;width:20px;height:20px;background:#aaa;-webkit-mask-image:url("assets/comparison/linear-x.svg");mask-image:url("assets/comparison/linear-x.svg")}
-.included .feature-note{display:block;margin-top:4px;font-size:12px;line-height:1.4;color:#aaa}
-.offer-overview>.grouped-included{grid-column:1/-1}
+.included li[data-included-addon]::before {
+  -webkit-mask-image: url("assets/comparison/linear-plus.svg");
+  mask-image: url("assets/comparison/linear-plus.svg");
+}
 .delivery-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .delivery-groups h4{margin:0 0 10px;color:inherit;font-size:.95rem}
-.offer-overview .delivery-groups ul{grid-template-columns:minmax(0,1fr)}
+.offer-overview .delivery-groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+.offer-overview .included .delivery-groups ul{grid-template-columns:minmax(0,1fr)}
 .grouped-included>ul:not(:empty){margin-top:16px}
 @media(max-width:540px){.delivery-groups{grid-template-columns:minmax(0,1fr)}}
 

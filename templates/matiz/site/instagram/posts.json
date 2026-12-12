@@ -1,0 +1,265 @@
+{
+  "project": "Matiz Cabelo e Cor",
+  "logoStatus": "A e B aguardam revisão de Bruno",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "postingOrder": [
+    "matiz-01",
+    "matiz-02",
+    "matiz-03",
+    "matiz-04",
+    "matiz-05",
+    "matiz-06"
+  ],
+  "feedOrder": [
+    "matiz-06",
+    "matiz-05",
+    "matiz-04",
+    "matiz-03",
+    "matiz-02",
+    "matiz-01"
+  ],
+  "posts": [
+    {
+      "id": "matiz-01",
+      "title": "Uma marca para o salão",
+      "caption": "A Matiz é um salão dedicado a cabelo e cor. A identidade visual e o site apresentam os serviços, o espaço e os trabalhos do salão para quem está escolhendo onde cuidar do cabelo.\n\n✂️ Seu salão tem uma personalidade que ainda não aparece na divulgação? 💬 Me conta como você quer que as clientes conheçam o espaço e o trabalho.\n\n#IdentidadeVisual #Branding #SalaoDeBeleza",
+      "slides": [
+        {
+          "id": "matiz-01-01",
+          "layout": "identity",
+          "title": "Matiz",
+          "label": "Identidade visual",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-01-02",
+          "layout": "type",
+          "title": "Seu cabelo,\ndo seu jeito.",
+          "label": "Tipografia e cores",
+          "theme": "butter"
+        },
+        {
+          "id": "matiz-01-03",
+          "layout": "stationery",
+          "title": "A marca nos\nseus encontros.",
+          "label": "Aplicações da identidade",
+          "theme": "rose"
+        },
+        {
+          "id": "matiz-01-04",
+          "layout": "responsive",
+          "title": "A mesma marca,\nem cada tela.",
+          "label": "Identidade e site",
+          "screen": "home-wide",
+          "phone": "home-phone",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "matiz-02",
+      "title": "Seu salão na primeira tela",
+      "caption": "No site da Matiz, a cliente pode conhecer o salão, consultar os serviços e ver referências de cabelo antes de pedir atendimento. A apresentação funciona no computador e no celular.\n\n📱 Se uma nova cliente precisa procurar em vários posts para conhecer seu salão, me chama para reunir essa apresentação em um site. 📩\n\n#WebDesign #SalaoDeBeleza #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "matiz-02-01",
+          "layout": "notebook",
+          "title": "Seu salão,\nna primeira tela.",
+          "label": "Home desktop",
+          "screen": "home-wide",
+          "theme": "coral"
+        },
+        {
+          "id": "matiz-02-02",
+          "layout": "screen",
+          "title": "Fotografia,\nforma e cor.",
+          "label": "Composição da abertura",
+          "screen": "home-wide",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-02-03",
+          "layout": "pair",
+          "title": "Uma direção,\ndois formatos.",
+          "label": "Home e serviços no celular",
+          "phone": "home-phone",
+          "phone2": "servicos-phone",
+          "theme": "butter"
+        },
+        {
+          "id": "matiz-02-04",
+          "layout": "mosaic",
+          "title": "Seu cabelo,\ndo seu jeito.",
+          "label": "Mosaico da identidade",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "matiz-03",
+      "title": "Uma galeria para explorar",
+      "caption": "Uma referência ajuda a explicar o corte ou a cor que alguém tem em mente. A Matiz tem uma galeria no site para apresentar os trabalhos e permitir que a cliente escolha uma imagem ao pedir atendimento.\n\n🖼️ Seus trabalhos ficam perdidos no feed? 💬 Vamos conversar sobre uma galeria que as clientes possam consultar antes de marcar.\n\n#WebDesign #SalaoDeBeleza #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "matiz-03-01",
+          "layout": "pair",
+          "title": "Uma referência\npara começar.",
+          "label": "Galeria e filtros",
+          "phone": "cabelos-phone",
+          "phone2": "filtro-phone",
+          "theme": "rose"
+        },
+        {
+          "id": "matiz-03-02",
+          "layout": "screen",
+          "title": "Explore por\ncor e intenção.",
+          "label": "Galeria desktop",
+          "screen": "galeria-wide",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-03-03",
+          "layout": "single",
+          "title": "Cada foto,\npor inteiro.",
+          "label": "Ampliação da referência",
+          "phone": "ampliacao-phone",
+          "theme": "wine"
+        },
+        {
+          "id": "matiz-03-04",
+          "layout": "duo",
+          "title": "Cor, luz\ne textura.",
+          "label": "Fotografias conceituais",
+          "image": "ruivo-cobre",
+          "detail": "textura",
+          "theme": "butter"
+        }
+      ]
+    },
+    {
+      "id": "matiz-04",
+      "title": "Apresentar os serviços",
+      "caption": "Cor, iluminação, corte e finalização são os serviços apresentados pela Matiz. O site explica as opções e oferece um contato para quem quer orientação antes de escolher.\n\n💬 Me conte quais serviços você precisa explicar em toda nova mensagem. 💻 Podemos apresentar as opções no site do salão.\n\n#WebDesign #SalaoDeBeleza #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "matiz-04-01",
+          "layout": "editorial",
+          "title": "Corte, cor\ne finalização.",
+          "label": "Páginas dos serviços",
+          "image": "cachos-castanhos",
+          "phone": "cor-phone",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-04-02",
+          "layout": "screen",
+          "title": "Conhecer antes\nde escolher.",
+          "label": "Visão dos serviços",
+          "screen": "servicos-wide",
+          "theme": "coral"
+        },
+        {
+          "id": "matiz-04-03",
+          "layout": "pair",
+          "title": "Uma ideia para\ncada momento.",
+          "label": "Cor e corte no celular",
+          "phone": "cor-phone",
+          "phone2": "corte-phone",
+          "theme": "butter"
+        },
+        {
+          "id": "matiz-04-04",
+          "layout": "screen",
+          "title": "Forma e rotina\nna conversa.",
+          "label": "Página de corte e finalização",
+          "screen": "corte-wide",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "matiz-05",
+      "title": "Conhecer o espaço e a primeira visita",
+      "caption": "Escolher um salão também envolve conhecer o espaço e saber como será o atendimento. A proposta do site da Matiz inclui uma apresentação do estúdio e informações sobre a primeira visita.\n\n🚪 As clientes perguntam como é o salão antes de marcar? Me chama para reunir no site o que elas precisam conhecer sobre o espaço e o atendimento. 📩\n\n#WebDesign #SalaoDeBeleza #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "matiz-05-01",
+          "layout": "photo-grid",
+          "title": "Pode chegar\ncom uma ideia.",
+          "label": "Estúdio e conversa",
+          "image": "estudio",
+          "detail": "conversa",
+          "theme": "butter"
+        },
+        {
+          "id": "matiz-05-02",
+          "layout": "screen",
+          "title": "Um espaço\npara conhecer.",
+          "label": "Página do estúdio",
+          "screen": "estudio-wide",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-05-03",
+          "layout": "pair",
+          "title": "Antes da\nprimeira visita.",
+          "label": "Estúdio e primeira visita mobile",
+          "phone": "estudio-phone",
+          "phone2": "visita-phone",
+          "theme": "rose"
+        },
+        {
+          "id": "matiz-05-04",
+          "layout": "screen",
+          "title": "Traga suas ideias\ne referências.",
+          "label": "Primeira visita",
+          "screen": "visita-wide",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "matiz-06",
+      "title": "Serviços e referências no pedido de contato",
+      "caption": "A cliente da Matiz pode indicar o serviço, escolher uma referência e informar quando prefere ir ao salão. A proposta de contato pelo site reúne essas informações para combinar o atendimento.\n\n🗓️ Quando combinar serviço, referência e dia vira uma troca longa de mensagens, um pedido pelo site pode ajudar. 💬 Me conta como você atende hoje para pensarmos nessa organização.\n\n#WebDesign #SalaoDeBeleza #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "matiz-06-01",
+          "layout": "single",
+          "title": "O que você quer\nfazer no cabelo?",
+          "label": "Agendamento no celular",
+          "phone": "agendamento-phone",
+          "theme": "wine"
+        },
+        {
+          "id": "matiz-06-02",
+          "layout": "pair",
+          "title": "Escolher, explorar\ne conversar.",
+          "label": "Menu e referência escolhida",
+          "phone": "menu-phone",
+          "phone2": "referencia-phone",
+          "theme": "paper"
+        },
+        {
+          "id": "matiz-06-03",
+          "layout": "single",
+          "title": "Confira\nas suas escolhas.",
+          "label": "Revisão da solicitação",
+          "phone": "revisao-phone",
+          "theme": "coral"
+        },
+        {
+          "id": "matiz-06-04",
+          "layout": "side",
+          "title": "Uma referência\najuda a explicar.",
+          "label": "Conclusão demonstrativa",
+          "phone": "conclusao-phone",
+          "theme": "paper"
+        }
+      ]
+    }
+  ]
+}

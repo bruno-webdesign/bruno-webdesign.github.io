@@ -1,0 +1,6 @@
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const menuButton=document.querySelector('.menu-toggle,.menu-button');
+if(menuButton){const syncMenu=()=>{document.body.style.overflow=menuButton.getAttribute('aria-expanded')==='true'?'hidden':''};new MutationObserver(syncMenu).observe(menuButton,{attributes:true,attributeFilter:['aria-expanded']});document.querySelector('.menu-dialog')?.addEventListener('close',()=>{document.body.style.overflow=''});}
+document.querySelector('#mobile-nav')?.addEventListener('click',e=>{if(e.target.closest('a'))document.body.style.overflow=''});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.style.overflow=''});
+const gallery=document.querySelector('.class-grid');if(gallery){const arrows=document.createElement('div');arrows.className='class-arrows';arrows.innerHTML='<button type="button" aria-label="Aulas anteriores">⟵</button><button type="button" aria-label="Próximas aulas">⟶</button>';gallery.after(arrows);const syncArrows=()=>{arrows.hidden=gallery.scrollWidth<=gallery.clientWidth+2};new ResizeObserver(syncArrows).observe(gallery);syncArrows();arrows.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*(i?1:-1)*.75,behavior:motion.matches?'instant':'smooth'})))}

@@ -1,0 +1,68 @@
+{
+  "project": "Matiz Cabelo e Cor",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "estudio.html",
+      "name": "O estúdio"
+    },
+    {
+      "file": "servicos.html",
+      "name": "Serviços"
+    },
+    {
+      "file": "artigos.html",
+      "name": "Artigos"
+    },
+    {
+      "file": "staff-nina-duarte.html",
+      "name": "Nina Duarte"
+    },
+    {
+      "file": "staff-clara-reis.html",
+      "name": "Clara Reis"
+    },
+    {
+      "file": "staff-rafael-nunes.html",
+      "name": "Rafael Nunes"
+    },
+    {
+      "file": "staff-beatriz-lima.html",
+      "name": "Beatriz Lima"
+    },
+    {
+      "file": "artigo-leave-in-e-condicionador.html",
+      "name": "Leave-in e condicionador. Quando usar cada um?"
+    },
+    {
+      "file": "artigo-antes-de-mudar-a-cor.html",
+      "name": "O que conversar antes de mudar a cor do cabelo"
+    },
+    {
+      "file": "artigo-finalizar-cachos-sem-pesar.html",
+      "name": "Como finalizar cachos sem pesar"
+    },
+    {
+      "file": "artigo-secar-o-cabelo-com-menos-calor.html",
+      "name": "Secador e chapinha. Como usar menos calor"
+    },
+    {
+      "file": "artigo-corte-em-camadas.html",
+      "name": "Corte em camadas para a sua rotina"
+    }
+  ],
+  "reference": {
+    "name": "Il Colorista",
+    "url": "https://ilcolorista.salon/",
+    "desktop": "../../../webdesign-2026/assets/sector-13-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-13-mobile.jpg"
+  },
+  "logos": [
+    "a",
+    "b"
+  ]
+}

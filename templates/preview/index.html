@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Prévia do site | Bruno Nascimento</title>
+  <link rel="icon" href="../brand/favicon.svg">
+  <link rel="stylesheet" href="viewer-devices.css">
+  <link rel="stylesheet" href="viewer-pages.css">
+  <link rel="stylesheet" href="viewer-interest.css">
+  <link rel="stylesheet" href="viewer.css">
+  <link rel="stylesheet" href="viewer-help.css">
+  <link rel="stylesheet" href="viewer-order.css">
+  <link rel="stylesheet" href="viewer-order-summary.css">
+  <script type="module" src="viewer.js"></script>
+</head>
+<body>
+  <header class="viewer-toolbar">
+    <div class="viewer-identity">
+      <a id="catalog-return" href="../#lista-modelos" aria-label="Voltar ao catálogo"><span aria-hidden="true">←</span></a>
+      <h1 id="template-name">Prévia do site</h1>
+      <button class="viewer-interest" id="template-interest" type="button" aria-expanded="false" aria-controls="viewer-order" hidden>
+        <span class="viewer-interest-face" aria-hidden="true"><img src="package-face.svg" alt="" width="17" height="15"></span>
+        <span>Quero este template</span><span class="viewer-interest-arrow" aria-hidden="true">↓</span>
+      </button>
+    </div>
+    <div class="viewer-devices" role="group" aria-label="Tamanho da prévia">
+      <button type="button" data-device="celular" aria-label="Celular" aria-pressed="false"><span class="device-icon phone-icon" aria-hidden="true"></span></button>
+      <button type="button" data-device="desktop" aria-label="Desktop" aria-pressed="true"><span class="device-icon desktop-icon" aria-hidden="true"><span class="desktop-stand"></span></span></button>
+    </div>
+    <div class="viewer-tools">
+      <label class="viewer-page" for="template-page">
+        <span>Páginas</span>
+        <select id="template-page" disabled></select>
+      </label>
+      <button class="viewer-contact" id="viewer-help-open" type="button" aria-label="Precisa de ajuda?" aria-haspopup="dialog" aria-controls="viewer-help" disabled>
+        <span class="viewer-contact-copy">Precisa de ajuda?</span>
+        <span class="viewer-smile" aria-hidden="true"><img src="../brand/assets/contact-smile/yellow-face.svg" alt="" width="32" height="32"></span>
+      </button>
+    </div>
+  </header>
+  <section class="viewer-order" id="viewer-order" aria-label="Tamanho do site" data-whatsapp-phone="5541988155435" inert>
+    <div class="viewer-order-clip">
+      <div class="viewer-order-strip">
+        <header class="viewer-order-header">
+          <h2 aria-live="polite" aria-atomic="true">
+            <span class="viewer-order-prompt">Escolha o tamanho <em>do seu site.</em></span>
+            <span class="viewer-order-price" hidden>
+              <span class="viewer-order-currency">R$</span>
+              <span class="viewer-order-amount"></span>
+            </span>
+          </h2>
+          <button class="viewer-order-submit" type="button" aria-haspopup="dialog" aria-controls="viewer-order-summary" hidden>
+            <span class="viewer-order-submit-dot" aria-hidden="true"></span>
+            <span class="viewer-order-submit-label">Escolher</span>
+          </button>
+        </header>
+        <div class="viewer-order-body">
+          <fieldset class="viewer-order-plan-group">
+            <legend>Tamanho do site</legend>
+            <div class="viewer-order-plans"></div>
+          </fieldset>
+        </div>
+        <button class="viewer-help-close viewer-order-close" type="button" aria-label="Recolher escolha de páginas">×</button>
+      </div>
+    </div>
+  </section>
+  <main id="viewer-stage" class="viewer-stage" data-device="desktop">
+    <div id="viewer-screen" class="viewer-screen" hidden>
+      <div class="viewer-phone-status" aria-hidden="true">
+        <time id="viewer-phone-time"></time>
+        <span class="viewer-phone-indicators">
+          <span class="viewer-phone-wifi"></span>
+          <span class="viewer-phone-signal"><span></span><span></span><span></span><span></span></span>
+          <span class="viewer-phone-battery">84</span>
+        </span>
+      </div>
+      <iframe id="template-frame" title="Prévia do site" sandbox="allow-same-origin allow-scripts allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox"></iframe>
+      <div class="viewer-phone-edge" data-phone-gesture="back-left" aria-hidden="true"></div>
+      <div class="viewer-phone-edge" data-phone-gesture="back-right" aria-hidden="true"></div>
+      <div class="viewer-phone-navigation" aria-hidden="true"></div>
+    </div>
+    <p id="preview-status" role="status">Carregando a prévia…</p>
+  </main>
+  <footer class="viewer-footer" aria-label="Controles da prévia" hidden>
+    <div class="viewer-footer-actions"></div>
+  </footer>
+  <dialog class="viewer-summary" id="viewer-order-summary" aria-labelledby="viewer-summary-title">
+    <div class="viewer-summary-scroll">
+      <header class="viewer-summary-header">
+        <span class="viewer-summary-size" id="viewer-summary-size"></span>
+        <form method="dialog">
+          <button class="viewer-help-close viewer-summary-close" type="submit" aria-label="Fechar resumo" autofocus>×</button>
+        </form>
+      </header>
+      <h2 id="viewer-summary-title"></h2>
+      <p class="viewer-summary-description">Site com template adaptado à sua marca.</p>
+      <div class="viewer-summary-overview">
+        <div class="viewer-summary-prices">
+          <p class="viewer-order-price viewer-summary-price viewer-summary-base-price">
+            <span class="viewer-order-currency">R$</span>
+            <span id="viewer-summary-base"></span>
+          </p>
+          <div class="viewer-summary-updated-prices" hidden></div>
+          <p class="viewer-summary-installments" aria-live="polite" aria-atomic="true"></p>
+          <div class="viewer-summary-monthly-price" hidden></div>
+        </div>
+        <section class="viewer-summary-included" aria-labelledby="viewer-summary-included-title">
+          <h3 id="viewer-summary-included-title">O que inclui</h3>
+          <ul>
+            <li id="viewer-summary-pages"></li>
+            <li>Template adaptado à sua marca</li>
+            <li>Aplicação dos textos e imagens que você enviar</li>
+            <li>Computador e celular</li>
+          </ul>
+          <ul class="viewer-summary-added" hidden></ul>
+        </section>
+      </div>
+      <details class="viewer-summary-section viewer-summary-site">
+        <summary>Detalhes do site</summary>
+        <ul>
+          <li id="viewer-summary-page-choice"></li>
+          <li>Adapto as cores, as fontes e o conteúdo do template à sua marca e organizo o site para computador e celular.</li>
+          <li>Publico o site e conecto o seu domínio.</li>
+        </ul>
+        <p><strong>Conteúdo e identidade.</strong> <span id="viewer-summary-materials"></span></p>
+        <p><strong>Domínio recomendado.</strong> Um endereço .com.br no <a href="https://registro.br/dominio/" target="_blank" rel="noopener noreferrer">Registro.br</a>, registrado em seu nome por R$ 40 para um ano.</p>
+        <p><strong>Hospedagem recomendada.</strong> Os arquivos do site podem ficar no plano gratuito da <a href="https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/" target="_blank" rel="noopener noreferrer">Cloudflare Workers Static Assets</a>, em sua conta. Posso aproveitar o domínio e a hospedagem que você já usa se forem compatíveis.</p>
+        <p><strong>Custos à parte.</strong> O registro do domínio, eventual hospedagem paga, e-mail profissional, ferramentas e verba de anúncios ficam a cargo do cliente, quando necessários.</p>
+        <p><strong>Pagamento.</strong> <span id="viewer-summary-payment"></span> Serviços recorrentes, como manutenção, são cobrados à parte por mês.</p>
+        <p><strong>Prazo e ajustes.</strong> O site com template inclui pelo menos três rodadas de ajustes. Use as que precisar e reúna os pedidos de cada rodada em uma lista. Combinamos o prazo na proposta.</p>
+      </details>
+      <details class="viewer-summary-section viewer-summary-extras">
+        <summary>Complementos</summary>
+        <div class="viewer-summary-addons"></div>
+      </details>
+      <div class="viewer-summary-totals" aria-live="polite" aria-atomic="true" hidden>
+        <p>Projeto e complementos <strong id="viewer-summary-total"></strong></p>
+        <p id="viewer-summary-monthly-row" hidden>Serviços mensais <strong id="viewer-summary-monthly"></strong></p>
+      </div>
+      <footer class="viewer-summary-footer">
+        <a class="viewer-summary-contact" target="_blank" rel="noopener noreferrer">
+          <span class="viewer-summary-contact-icon" aria-hidden="true"><img src="package-face.svg" width="28" height="24" alt=""></span>
+          <span>Continuar pelo WhatsApp <span aria-hidden="true">↗</span></span>
+        </a>
+        <span class="viewer-summary-corner" aria-hidden="true">
+          <svg width="265" height="264" viewBox="0 0 265 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="132.69" cy="131.967" rx="117.5" ry="117" transform="rotate(-7.67407 132.69 131.967)" fill="currentColor"/>
+            <g clip-path="url(#viewer-summary-smile-clip)">
+              <path d="M117.686 121.114C101.257 133.8 77.5712 130.755 64.8847 114.325C63.6885 112.776 63.9745 110.551 65.5237 109.355C67.0728 108.159 69.2978 108.445 70.494 109.994C80.7907 123.329 100.02 125.801 113.355 115.504C126.69 105.207 129.162 85.978 118.865 72.6432C117.669 71.094 117.955 68.869 119.504 67.6728C121.054 66.4766 123.279 66.7627 124.475 68.3118C137.161 84.7416 134.116 108.427 117.686 121.114Z" fill="black"/>
+              <path d="M62.3122 86.8531C58.0056 90.1785 56.8025 96.037 59.183 100.718C59.6829 101.7 60.9603 101.98 61.8344 101.305L73.5695 92.2433C76.2729 90.1558 75.4487 85.8789 72.1664 84.9493C68.8808 84.0222 65.2181 84.6093 62.3122 86.8531Z" fill="black"/>
+              <path d="M98.5469 58.8741C95.641 61.1179 94.1466 64.513 94.2132 67.9203C94.279 71.3336 98.2117 73.2102 100.915 71.1227L112.65 62.0613C113.524 61.3863 113.577 60.0798 112.753 59.3476C108.827 55.8606 102.854 55.5427 98.5477 58.8681L98.5469 58.8741Z" fill="black"/>
+            </g>
+            <defs>
+              <clipPath id="viewer-summary-smile-clip">
+                <rect width="75.2875" height="60.96" fill="white" transform="translate(50.6345 95.8701) rotate(-37.6741)"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </span>
+      </footer>
+    </div>
+  </dialog>
+  <template id="viewer-summary-price">
+    <p class="viewer-summary-price-row">
+      <span class="viewer-order-price viewer-summary-price">
+        <span class="viewer-order-currency">R$</span>
+        <span class="viewer-summary-price-whole"></span>
+        <span class="viewer-summary-price-cents" hidden><span class="viewer-summary-decimal">,</span><span class="viewer-summary-price-fraction"></span></span>
+      </span>
+      <span class="viewer-summary-price-term" hidden>/mês</span>
+    </p>
+  </template>
+  <template id="viewer-summary-addon">
+    <div class="viewer-summary-addon">
+      <label>
+        <input type="checkbox">
+        <span>
+          <strong></strong>
+          <small class="viewer-summary-addon-description"></small>
+          <small class="viewer-summary-addon-price"></small>
+        </span>
+      </label>
+      <div class="viewer-summary-quantity" role="group" hidden>
+        <button type="button" data-step="-1">−</button>
+        <output class="viewer-summary-count"></output>
+        <button type="button" data-step="1">+</button>
+        <span class="viewer-summary-subtotal"></span>
+      </div>
+    </div>
+  </template>
+  <script id="viewer-template-tiers" type="application/json">[{"maxPages": 1, "price": 299}, {"maxPages": 3, "price": 499}, {"maxPages": 5, "price": 699}, {"maxPages": 8, "price": 999}]</script>
+  <script id="viewer-template-addons" type="application/json">{"addons": [{"id": "textos", "title": "Textos para o site", "description": "De 2 a 5 textos para páginas ou seções do site, com até 1.500 palavras no total, títulos, chamadas para contato e uma bio de até 150 palavras. Redação a partir das informações fornecidas.", "quantity": {"price": 50, "min": 2, "max": 5, "previous": 5, "unit": "por texto"}}, {"id": "imagens", "title": "Tratamento de imagens", "description": "Ajustes de cor, luz, recorte e enquadramento das fotos fornecidas. Até 2 montagens simples e versões para site e redes sociais.", "quantity": {"price": 15.83, "min": 3, "previous": 12, "unit": "por imagem"}, "initial": 190, "monthly": 0, "feature": "Tratamento de imagens"}, {"id": "marca", "title": "Identidade visual", "description": "Logo principal e até 2 variações, paleta de cores e fontes, até 2 elementos gráficos exclusivos, guia de uso da marca e papel timbrado. Inclui arquivos vetoriais e versões digitais.", "initial": 1290, "monthly": 0, "feature": "Identidade visual do pacote Marca Essencial"}, {"id": "formulario_site", "title": "Formulário de contato", "description": "Formulário com até 5 campos, proteção antispam e envio ao e-mail indicado. Inclui teste de recebimento antes da entrega."}, {"id": "blog", "title": "Criação de blog", "description": "Área de artigos com uma página de publicações e um layout para cada artigo. Inclui configuração para buscas e compartilhamento e a publicação de até 3 textos prontos. Módulo à parte da contagem de páginas do site. Painel de publicação à parte.", "initial": 590, "monthly": 0}, {"id": "medicao", "title": "Medição do site", "description": "Configuração de Google Analytics 4, Tag Manager e Search Console para 1 site. Inclui teste de até 3 ações, como cliques no WhatsApp e envios de formulário, e um guia dos indicadores.", "initial": 490, "monthly": 0, "feature": "Medição do site: configuração em 1 site e até 3 ações de contato"}, {"id": "local", "title": "Perfil da Empresa no Google", "description": "Criação ou organização de 1 perfil com categorias, descrição, contatos, endereço ou área de atendimento, links e até 10 fotos fornecidas. Inclui orientação para receber avaliações. A aprovação depende do Google.", "initial": 190, "monthly": 0, "feature": "Perfil da Empresa no Google: 1 perfil e até 10 imagens"}, {"id": "cuidado", "title": "Manutenção do site", "description": "Verificações de acesso, certificado e links, cópia de segurança ou histórico de versões e até 2 alterações simples de conteúdo por mês.", "initial": 0, "monthly": 149, "feature": "Manutenção do site: verificações e até 2 alterações por mês"}, {"id": "landing_anuncios", "title": "Landing page para anúncios", "description": "Página independente para captar contatos de uma campanha, com design exclusivo, até 7 seções, 6 serviços e 10 imagens. Inclui WhatsApp e formulário de até 5 campos. Gestão dos anúncios à parte.", "initial": 1290, "monthly": 0, "feature": "Landing page para anúncios: 1 página com até 7 seções, WhatsApp e formulário"}], "packages": {"textos": {"id": "textos", "name": "Textos para apresentação do negócio", "price": 250, "includes": ["Organização das informações fornecidas pelo cliente.", "Até cinco textos para páginas ou seções do site, com limite total de 1.500 palavras.", "Títulos, chamadas para contato e adaptação do vocabulário ao público.", "Uma bio de até 150 palavras derivada da mesma apresentação."], "limits": "Entrevista técnica extensa, artigos, tradução e apuração de informações que o cliente não forneceu recebem orçamento separado."}, "imagens": {"id": "imagens", "name": "Preparação de imagens para divulgação", "price": 190, "includes": ["Tratamento básico de até 12 fotos fornecidas: cor, luz, recorte e enquadramento.", "Até duas montagens simples com fundo ou aplicação da marca, dentro dessas 12 imagens.", "Exportação para site e uma adaptação de formato para redes."], "limits": "Retoque avançado, reconstrução de produto, imagem inédita e modelagem 3D recebem orçamento separado."}, "marca": {"id": "marca", "name": "Identidade essencial", "price": 1290, "includes": ["Logo principal e até 2 variações do mesmo logo, cores, fontes e um guia de uso da marca.", "Até 2 elementos gráficos exclusivos.", "Papel timbrado com a identidade visual da empresa.", "Arquivos do logo em formato vetorial, para ampliar sem perder qualidade, e versões para uso digital."], "limits": "Entrega dos arquivos digitais. Impressão, compra de fontes ou imagens e peças extras são orçadas à parte."}, "formulario_site": {"id": "formulario_site", "name": "Formulário de contato", "price": 190}, "blog": {"id": "blog", "name": "Criação de blog", "price": 590}, "medicao": {"id": "medicao", "name": "Medição inicial do site", "price": 490, "includes": ["Configuração ou organização de GA4, Tag Manager e Search Console para um site.", "Até três eventos básicos, como clique para contato, envio de formulário e acesso a uma página de confirmação.", "Conferência dos eventos e guia dos indicadores disponíveis."], "limits": "Depende de acessos e de formulário funcional. Comércio eletrônico, integração com CRM e captura de vendas no atendimento têm escopo próprio. Sem duplicar configurações incluídas em outro pacote."}, "local": {"id": "local", "name": "Presença local no Google", "price": 190, "includes": ["Organização ou criação de um Perfil da Empresa elegível, com acesso do cliente.", "Categorias, descrição, contatos, endereço ou área de atendimento e até dez imagens fornecidas.", "Links de site e contato, orientação para avaliações e conferência dos dados publicados."], "limits": "Verificação e aprovação dependem da plataforma e da participação do responsável. Suspensão, disputa de propriedade e gestão contínua têm escopo próprio."}, "cuidado": {"id": "cuidado", "name": "Cuidado do site", "monthly": 149, "includes": ["Conferência do acesso ao site, certificado, links de contato e formulário existente.", "Cópia ou versionamento compatível com a estrutura do site e acompanhamento dos vencimentos dos serviços.", "Até duas alterações simples de conteúdo por mês, cada uma limitada a um texto de até 300 palavras ou uma imagem.", "Registro das verificações e dos pedidos concluídos."], "limits": "Manutenção para os pacotes Essencial, Sob Medida e Completo. Lojas virtuais e sistemas próprios têm orçamento separado. Hospedagem, domínio, e-mail e novas funções são separados. Correção de defeito da entrega original não consome cota de conteúdo."}, "landing_anuncios": {"id": "landing_anuncios", "name": "Landing page para anúncios", "price": 1290, "includes": ["Uma página de campanha independente para captar contatos, com design exclusivo, até 7 seções, até 6 serviços e até 10 imagens.", "Botão de WhatsApp e formulário de até 5 campos."], "limits": "O cliente fornece os textos e as imagens. Redação do zero e medição de conversões têm escopo separado."}}, "combos": [{"name": "Identidade e Site Sob Medida", "parts": ["marca", "site"], "price": 2990, "includes": ["Identidade essencial completa: logo principal e até 2 variações do mesmo logo, cores, tipografia, até 2 elementos gráficos exclusivos, guia curto e papel timbrado.", "Site Sob Medida com até 3 páginas, 5 seções por página, 10 serviços, galeria de fotos e formulário de contato.", "Aplicação da identidade aprovada no site e publicação."], "limits": "O cliente fornece textos e imagens. Redação completa e manutenção mensal são complementos. Limite do site: até 40 fotos no total, incluindo a galeria.", "separate_initial": 3280, "separate_monthly": 0, "initial_saving": 290, "monthly_saving": 0}, {"name": "Identidade com aplicações e Site Completo", "parts": ["marca_aplicacoes", "institucional"], "price": 5490, "includes": ["Identidade com aplicações completa, incluindo até 6 elementos gráficos exclusivos, seis templates, cartão, papel timbrado, assinatura e modelo de proposta.", "Site Completo com até 8 páginas, 8 seções por página, 20 serviços, galeria de fotos e formulário de contato.", "Aplicação da marca nos materiais e no site, com publicação."], "limits": "Os seis templates são modelos editáveis, sem gestão de publicações. Textos completos e mensalidades ficam separados. Limite do site: até 60 fotos no total, incluindo a galeria.", "separate_initial": 5980, "separate_monthly": 0, "initial_saving": 490, "monthly_saving": 0}, {"name": "Site institucional com textos", "parts": ["institucional", "textos"], "price": 3990, "includes": ["Site institucional com até 8 páginas e os mesmos limites do pacote avulso.", "Até cinco textos para as páginas, com limite total de 1.500 palavras, mais bio derivada.", "Organização das informações, imagens fornecidas, contato, formulário e publicação."], "limits": "O cliente valida as informações da empresa. Identidade nova, captação e conteúdo jurídico não entram neste conjunto.", "separate_initial": 4180, "separate_monthly": 0, "initial_saving": 190, "monthly_saving": 0}, {"name": "Catálogo e apresentação comercial", "parts": ["catalogo", "comercial", "imagens"], "price": 5290, "includes": ["Catálogo online com até 20 itens em quatro categorias, até cinco páginas fixas e contato para orçamento.", "Apresentação comercial de até dez slides, proposta editável e assinatura visual.", "Tratamento básico de 12 fotos e até duas montagens simples dentro desse lote.", "Arquivos editáveis dos materiais e publicação do catálogo."], "limits": "As outras imagens do catálogo, quando necessárias, chegam prontas do cliente. Redação completa, impressão e operação de loja são complementos.", "separate_initial": 5670, "separate_monthly": 0, "initial_saving": 380, "monthly_saving": 0}, {"name": "Site com conteúdo presença local e medição", "parts": ["site", "textos", "local", "medicao"], "price": 3190, "includes": ["Site de uma página personalizado, com até sete seções.", "Textos de apresentação com limite total de 1.500 palavras e bio derivada.", "Perfil da Empresa no Google para negócio elegível, com até dez imagens fornecidas.", "GA4, Tag Manager, Search Console e até três eventos básicos conferidos."], "limits": "O perfil depende da verificação da plataforma. Acompanhamento de resultados, anúncios e manutenção são opcionais.", "separate_initial": 3469, "separate_monthly": 0, "initial_saving": 279, "monthly_saving": 0}, {"name": "Site com cuidado mensal", "parts": ["site", "cuidado"], "price": 1890, "monthly": 149, "includes": ["Na implantação: Site de uma página personalizado, com publicação.", "Na mensalidade: Cuidado do site, com verificações e até duas alterações simples de conteúdo.", "Registro dos pedidos concluídos e acompanhamento de vencimentos."], "limits": "Preço inicial e mensalidade aparecem separados na proposta. Hospedagem, domínio e e-mail são custos externos; nenhuma nova página entra como alteração simples.", "separate_initial": 1990, "separate_monthly": 149, "initial_saving": 100, "monthly_saving": 0}, {"name": "Landing page para anúncios, medição e anúncios", "parts": ["landing_anuncios", "medicao", "anuncios"], "price": 1780, "monthly": 790, "includes": ["Na implantação: página personalizada com até sete seções, orientada para uma oferta e contato.", "Medição inicial com até três eventos, no escopo do pacote correspondente.", "Na mensalidade: até 3 campanhas simultâneas em Google Pesquisa ou Meta Ads, conforme o plano de Anúncios."], "limits": "O cliente fornece conteúdo e identidade; verba de anúncios separada. Redação do zero, captação e atendimento dos contatos são complementos. Operação responsável definida antes da venda.", "separate_initial": 1780, "separate_monthly": 790, "initial_saving": 0, "monthly_saving": 0}, {"name": "Site institucional painel e análise", "parts": ["institucional", "medicao", "dashboard", "analise"], "price": 4990, "monthly": 490, "includes": ["Na implantação: site institucional com até cinco páginas e configuração da medição.", "Dashboard com até duas páginas e seis indicadores, usando uma fonte organizada.", "Na mensalidade: leitura de resultados em até duas fontes configuradas, relatório e até três ações recomendadas."], "limits": "O valor de dados é exploratório. Alterações decorrentes da análise, integração de vendas e organização de bases recebem escopo próprio.", "separate_initial": 5270, "separate_monthly": 490, "initial_saving": 280, "monthly_saving": 0}, {"name": "Conteúdo publicado e leitura dos resultados", "parts": ["social", "analise"], "monthly": 1490, "includes": ["16 publicações de Instagram: 6 artes estáticas, 6 carrosséis de até 5 páginas e 4 Reels editados a partir do material fornecido. Inclui legendas e agendamento.", "Relatório semanal da conta e análise mensal de até seis indicadores em até duas fontes configuradas.", "Até três ações recomendadas na análise mensal."], "limits": "Ferramentas e medição precisam estar configuradas. Atendimento de comentários e directs, gravação de vídeos, edição de Reels adicionais, anúncios e mudanças no site não entram neste pacote.", "separate_initial": 0, "separate_monthly": 1680, "initial_saving": 0, "monthly_saving": 190}], "campaign": {"id": "black-friday-2026", "starts_at": "2026-11-14T00:00:00-03:00", "ends_at": "2026-12-01T00:00:00-03:00", "deadline_label": "30/11/2026", "part_prices": {"entrada": 479.9, "site": 1690, "institucional": 2990}, "combo_prices": {"marca+site": 2490, "institucional+marca_aplicacoes": 4490}, "monthly_prices": {"social": 749}, "payment": {"entry_percent": 50, "delivery_percent": 50}, "terms": ["Contratações até 30/11/2026. A agenda de execução é combinada na proposta.", "Projetos: 50% de entrada e 50% na entrega. Serviços mensais têm cobrança separada.", "Instagram: mensalidade promocional de R$ 749 para contratações até 30/11/2026.", "Nos projetos, o preço promocional é confirmado com a aprovação da proposta e o pagamento da entrada dentro do período da campanha.", "As entregas e as rodadas de ajustes de cada pacote permanecem as descritas.", "Os complementos mantêm seus valores. Para as mesmas entregas, aplico a condição mais vantajosa entre o total vigente e os combinados disponíveis, sem acumular descontos sobre a mesma parcela."]}}</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Fontes observadas e exportadas da referência Yann Couvreur no navegador integrado em 16/11/2026. Geometria regular400, medium500, bold600–700. Uso isolado nesta revisão local. A disponibilidade pública do recurso não comprova licença para redistribuição ou publicação; confirmar licença/substituição antes de qualquer publicação. Nenhum plano foi alterado.

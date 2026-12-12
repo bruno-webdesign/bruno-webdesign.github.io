@@ -1,0 +1,201 @@
+{
+  "hero": {
+    "words": [
+      "Escuta",
+      "Cuidado"
+    ],
+    "topText": "Alva Odontologia · Sobre nós",
+    "description": "Na Alva, o cuidado começa com uma conversa. Ouvimos o que trouxe você, explicamos o que a avaliação mostra e combinamos juntos os próximos passos.",
+    "smallDescription": "Odontologia em Curitiba, com atenção a cada pessoa."
+  },
+  "chronology": {
+    "expYears": 10,
+    "list": [
+      {
+        "title": "O ponto de partida",
+        "description": "A Alva nasceu como um projeto de odontologia que começa pelo que a pessoa percebe no dia a dia.",
+        "year": "01",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-01.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-01.webp"
+        }
+      },
+      {
+        "title": "Uma conversa com tempo",
+        "description": "Um ambiente reservado para falar sobre incômodos, expectativas e dúvidas.",
+        "year": "02",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-02.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-02.webp"
+        }
+      },
+      {
+        "title": "Avaliação individual",
+        "description": "Cada pessoa traz uma história. A avaliação orienta a conversa sobre o que merece atenção.",
+        "year": "03",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-03.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-03.webp"
+        }
+      },
+      {
+        "title": "Planejar antes de tratar",
+        "description": "A equipe conversa sobre as opções, seus limites e a sequência de cada etapa.",
+        "year": "04",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-04.webp"
+        }
+      },
+      {
+        "title": "Explicar com clareza",
+        "description": "Modelos e imagens ajudam a explicar o que foi observado e o que cada opção envolve.",
+        "year": "05",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-05.webp"
+        }
+      },
+      {
+        "title": "Receber com cuidado",
+        "description": "Da chegada à consulta, o espaço foi pensado para que você possa perguntar com tranquilidade.",
+        "year": "06",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-06.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-06.webp"
+        }
+      },
+      {
+        "title": "Tecnologia a serviço da avaliação",
+        "description": "Os recursos de imagem ajudam a reunir informações para decidir os próximos passos.",
+        "year": "07",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-07.webp"
+        }
+      },
+      {
+        "title": "Prevenir no dia a dia",
+        "description": "O acompanhamento considera a rotina da pessoa e os cuidados que ela consegue manter.",
+        "year": "08",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-08.webp"
+        }
+      },
+      {
+        "title": "Um espaço de acolhimento",
+        "description": "Materiais naturais, luz suave e escala próxima fazem parte da ideia de atendimento da Alva.",
+        "year": "09",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-09.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-09.webp"
+        }
+      },
+      {
+        "title": "O que nos orienta",
+        "description": "Escutar, avaliar e decidir junto. Essa é a proposta de cuidado da Alva.",
+        "year": "10",
+        "image": {
+          "normal": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-10.webp",
+          "medium": "/templates/alva/site/about-reference/images/alva/linha-do-tempo-10.webp"
+        }
+      }
+    ]
+  },
+  "sliderBlock": {
+    "blockName": "Missão",
+    "description": "Recebemos nossos pacientes em um ambiente acolhedor e profissional, com atendimento integral de alta qualidade. Aliamos formação contínua e tecnologia de ponta para oferecer tratamentos personalizados, pensados para alcançar resultados excepcionais. Com integridade e atendimento cinco estrelas, construímos relações duradouras com nossos pacientes e suas famílias.",
+    "instagramUrl": "/templates/alva/site/instagram/index.html",
+    "gallery": [
+      {
+        "normal": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "medium": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "alt": "Dentista durante uma avaliação odontológica",
+        "frame": "top-left"
+      },
+      {
+        "normal": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "medium": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "alt": "Mãos com luvas ajustam um alinhador sobre um modelo dental",
+        "frame": "top-right"
+      },
+      {
+        "normal": "/templates/alva/site/assets/consulta.webp",
+        "medium": "/templates/alva/site/assets/consulta.webp",
+        "alt": "Profissional conversa com uma visitante no consultório"
+      },
+      {
+        "normal": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "medium": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "alt": "Paciente ouve uma explicação na cadeira de atendimento",
+        "frame": "bottom-left"
+      },
+      {
+        "normal": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "medium": "/templates/alva/site/assets/galeria-atendimentos.png",
+        "alt": "Equipe prepara uma bandeja ao lado da cadeira de atendimento",
+        "frame": "bottom-right"
+      },
+      {
+        "normal": "/templates/alva/site/assets/acolhimento.webp",
+        "medium": "/templates/alva/site/assets/acolhimento.webp",
+        "alt": "Paciente recebida na clínica"
+      }
+    ]
+  },
+  "founders": {
+    "description": "Três áreas de cuidado que conversam entre si, da prevenção à restauração e à estética dental.",
+    "list": [
+      170,
+      171,
+      164
+    ]
+  },
+  "associates": {
+    "list": [
+      157,
+      156,
+      167,
+      133
+    ],
+    "description": "Quando profissionais compartilham o que observam, fica mais fácil explicar as opções e combinar os próximos passos com você.",
+    "smallDescription": "Equipe conceitual da Alva Odontologia."
+  },
+  "otherTeam": [
+    136,
+    97,
+    130,
+    168,
+    140,
+    143,
+    138,
+    139,
+    163
+  ],
+  "animBlock": {
+    "texts": [
+      "O cuidado começa pela escuta",
+      "Cada escolha passa pela avaliação",
+      "O próximo passo é uma conversa"
+    ],
+    "titles": [
+      "Avaliação individual",
+      "Decisões em conjunto"
+    ]
+  },
+  "meta": {
+    "title": "Sobre nós · Alva Odontologia",
+    "description": "Conheça a proposta da Alva Odontologia, um projeto autoral de atendimento odontológico em Curitiba.",
+    "ogTitle": "Sobre nós · Alva Odontologia",
+    "ogDescription": "Conheça a proposta da Alva Odontologia, um projeto autoral de atendimento odontológico em Curitiba.",
+    "ogImage": "/templates/alva/site/about-reference/images/alva/hero.jpg",
+    "ogImageAlt": "Retrato editorial conceitual da Alva",
+    "ogImageUrl": "/templates/alva/site/about-reference/images/alva/hero.jpg",
+    "twitterTitle": "Sobre nós · Alva Odontologia",
+    "twitterDescription": "Conheça a proposta da Alva Odontologia, um projeto autoral de atendimento odontológico em Curitiba.",
+    "twitterImage": "/templates/alva/site/about-reference/images/alva/hero.jpg",
+    "twitterImageAlt": "Retrato editorial conceitual da Alva",
+    "twitterCard": "summary_large_image"
+  }
+}

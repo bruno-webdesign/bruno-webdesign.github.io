@@ -1,0 +1,81 @@
+{
+  "project": "Pingo Banho e Tosa",
+  "version": "v1",
+  "pages": [
+    {
+      "file": "index.html",
+      "name": "Início"
+    },
+    {
+      "file": "nossa-historia.html",
+      "name": "Nossa história"
+    },
+    {
+      "file": "batel.html",
+      "name": "Batel"
+    },
+    {
+      "file": "tosa.html",
+      "name": "Tosa"
+    },
+    {
+      "file": "duvidas.html",
+      "name": "Perguntas frequentes"
+    },
+    {
+      "file": "planos.html",
+      "name": "Planos"
+    },
+    {
+      "file": "contato.html",
+      "name": "Contato"
+    }
+  ],
+  "reference": {
+    "name": "WagWorks · Grooming",
+    "url": "https://www.wagworks.co.uk/services/grooming/",
+    "desktop": "../../../webdesign-2026/assets/sector-18-desktop.jpg",
+    "mobile": "../../../webdesign-2026/assets/sector-18-mobile.jpg",
+    "home": {
+      "name": "WagWorks · Página inicial",
+      "url": "https://www.wagworks.co.uk/"
+    }
+  },
+  "logos": [
+    "a",
+    "b"
+  ],
+  "visits": [
+    {
+      "id": "chegada",
+      "tab": "Chegada",
+      "title": "Primeiro, vamos<br>nos conhecer.",
+      "text": "Você conta o que procura e apresenta seu cão. É a hora de conversar sobre o serviço e a primeira visita.",
+      "image": "chegada"
+    },
+    {
+      "id": "cuidado",
+      "tab": "Durante o cuidado",
+      "title": "Um cuidado<br>para combinar.",
+      "text": "Banho, tosa e preferências de acabamento entram na conversa antes de definir o atendimento.",
+      "image": "banho"
+    },
+    {
+      "id": "retorno",
+      "tab": "Retorno ao tutor",
+      "title": "Depois, uma conversa<br>sobre a visita.",
+      "text": "Na retirada, você pode conversar com a equipe sobre o atendimento e esclarecer as próximas dúvidas.",
+      "image": "cao-pequeno"
+    }
+  ],
+  "photoAlt": {
+    "cao-pequeno": "Cão pequeno de pelagem creme e caramelo no estúdio conceitual Pingo",
+    "cao-medio": "Cão de porte médio, preto e caramelo, junto à marcenaria do estúdio conceitual",
+    "cao-cacheado": "Cão de pelagem cacheada damasco sobre mesa baixa no estúdio conceitual",
+    "espaco": "Área de banho conceitual com azulejos creme e azul-claro, madeira e toalhas laranja",
+    "banho": "Cena conceitual de uma profissional dando banho em cão creme e caramelo",
+    "tosa": "Cena conceitual de escovação de um cão cacheado no estúdio",
+    "chegada": "Cena conceitual de tutora e profissional conversando com cão na recepção",
+    "materiais": "Toalhas laranja e creme, escova, pente e frasco sem marca no estúdio conceitual"
+  }
+}

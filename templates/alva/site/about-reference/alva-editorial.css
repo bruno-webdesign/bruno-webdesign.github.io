@@ -1,0 +1,90 @@
+[data-alva-editorial] {
+  background: var(--c-brand-navy);
+}
+
+[data-alva-editorial] #solicitacao,
+[data-alva-editorial] #duvidas {
+  scroll-margin-block-start: 2rem;
+}
+
+[data-alva-editorial] .page :is(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+[data-alva-editorial] .page .footer .logo {
+  background-image: url("../assets/logo-c-branco.svg");
+}
+
+[data-alva-editorial] .contact-feedback:not(:empty) { margin-top: 1rem; }
+.page-laboratorio video.inner-img { object-fit: cover; }
+.page-laboratorio .photo-details .p3 p + p { margin-top: 1em; }
+
+.page-tecnologia .hero .bg::after {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 8rem;
+  background: linear-gradient(to bottom, #14151d80, transparent);
+  content: "";
+}
+
+.page-tecnologia .laboratory .btn-learn-more .icon-wrap {
+  display: grid;
+  place-items: center;
+  color: var(--btn-color, var(--c-dark-base));
+}
+
+.page-tecnologia .laboratory .alva-plus-icon {
+  width: 12px;
+  height: 12px;
+  background:
+    linear-gradient(currentColor, currentColor) center / 12px 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1px 12px no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-tecnologia .laboratory .alva-plus-icon {
+    transition: transform .4s;
+  }
+
+  .page-tecnologia .laboratory .btn-learn-more:is(:hover, :focus-visible) .alva-plus-icon {
+    transform: rotate(90deg);
+  }
+}
+
+/* Let clicks reach the Voltar link in the gap between the header controls. */
+.page-tecnologia-detalhe > .site-header {
+  pointer-events: none;
+}
+
+.page-tecnologia-detalhe > .site-header :is(a, button) {
+  pointer-events: auto;
+}
+
+.wrap-modal[data-v-ccef6438] .preview-page > .header { visibility: hidden; }
+
+@media (max-width: 800px) {
+  .page-tecnologia-detalhe main .hero .btn-back-wrap {
+    inset: 4.25rem auto auto 1rem;
+    transform: none;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .page-tecnologia-detalhe main .hero {
+    padding-block-start: max(8rem, 120px);
+  }
+
+  .page-tecnologia-detalhe main .highlights {
+    min-block-size: 35rem;
+  }
+
+  .page-tecnologia-detalhe main .faq {
+    min-block-size: 48.75rem;
+  }
+
+  .page-laboratorio main .details {
+    min-block-size: 149rem;
+  }
+}

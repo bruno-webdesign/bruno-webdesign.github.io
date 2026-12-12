@@ -1,0 +1,91 @@
+.home-reference {
+  --alva-reference-rem: calc(16 / var(--viewport) * 100vw);
+}
+
+/* Give the banner its reference height before the lower sections mount. */
+#alva-reference-banner {
+  min-height: calc(75.125 * 100vw / 90);
+}
+
+/* Keep the banner covered while the single-page parallax initializes. */
+[data-single-page="alva"] #alva-reference-banner .banner .bg {
+  transform: translateY(0);
+}
+
+.home-reference .alva-ball-label {
+  font-family: Instrument, Georgia, serif;
+  font-size: 32px;
+}
+
+.home-reference .alva-ball-description {
+  font-family: InterTight, Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* The portrait extends past the frame so the horizontal parallax can crop it. */
+.home-reference .experts .experts-img {
+  max-width: none;
+}
+
+.home-reference .btn-meet-team .text {
+  flex: none;
+  padding-inline-end: 3px;
+  white-space: nowrap;
+}
+
+.home-reference .btn-meet-team .icon-wrap {
+  color: var(--btn-color, var(--c-dark-base));
+  display: grid;
+  flex: none;
+  place-items: center;
+}
+
+.home-reference .pre-footer .pre-footer-img {
+  object-fit: contain;
+  object-position: center bottom;
+  filter: grayscale(1);
+}
+
+.home-reference :is(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+html.lenis-stopped:has(#alva-reference-banner) {
+  overflow: hidden;
+}
+
+/* Let the footer arc overlap the portrait on both viewport sizes. */
+.page-index main + .site-footer {
+  margin-top: calc(-13.625 * 100vw / 90);
+  background: linear-gradient(transparent 0 26vw, var(--footer) 26vw);
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .home-reference .pre-footer .title-line > span:not(.small-tip) {
+    white-space: nowrap;
+  }
+
+  .home-reference .pre-footer .title-line:nth-child(2) > span:last-child {
+    transform: scaleX(.8);
+    transform-origin: right center;
+  }
+}
+
+@media (max-width: 1023px) {
+  #alva-reference-banner {
+    min-height: calc(500 * 100vw / 375);
+  }
+
+  .home-reference section.pre-footer {
+    background: linear-gradient(155deg, #14151d 12%, #3d414b 36%, #eae8e8 59%);
+  }
+
+  .home-reference .pre-footer .pre-footer-img {
+    height: 86%;
+    top: 14%;
+    object-fit: cover;
+    object-position: 58% center;
+  }
+}

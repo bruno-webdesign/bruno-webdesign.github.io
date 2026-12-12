@@ -1,0 +1,271 @@
+{
+  "project": "Dobra Pilates e Movimento",
+  "logoStatus": "A e B para revisão; nenhuma opção aprovada",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "postingOrder": [
+    "dobra-01",
+    "dobra-02",
+    "dobra-03",
+    "dobra-04",
+    "dobra-05",
+    "dobra-06"
+  ],
+  "feedOrder": [
+    "dobra-06",
+    "dobra-05",
+    "dobra-04",
+    "dobra-03",
+    "dobra-02",
+    "dobra-01"
+  ],
+  "posts": [
+    {
+      "id": "dobra-01",
+      "title": "Uma marca para o estúdio",
+      "theme": "lilac",
+      "caption": "A Dobra é um estúdio de pilates com aulas em aparelhos e no solo. A proposta de identidade e site organiza a apresentação do estúdio, das modalidades e dos horários para quem está procurando onde praticar.\n\n🧘 Seu estúdio tem um jeito de trabalhar que ainda não aparece na divulgação? 💬 Vamos conversar sobre como apresentar isso.\n\n#IdentidadeVisual #Branding #Pilates",
+      "slides": [
+        {
+          "id": "dobra-01-01",
+          "layout": "identity",
+          "title": "Dobra",
+          "label": "Identidade visual",
+          "image": "aula-aparelhos",
+          "theme": "lilac"
+        },
+        {
+          "id": "dobra-01-02",
+          "layout": "type",
+          "title": "Pilates para\na sua rotina.",
+          "label": "Tipografia e cores",
+          "theme": "lilac"
+        },
+        {
+          "id": "dobra-01-03",
+          "layout": "stationery",
+          "title": "A marca,\nnos encontros.",
+          "label": "Aplicações da identidade",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-01-04",
+          "layout": "screen",
+          "title": "A identidade\nem cada página.",
+          "label": "Marca e web design",
+          "screen": "home-wide",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "dobra-02",
+      "title": "Um site para se apresentar",
+      "theme": "peach",
+      "caption": "Conhecer o espaço, entender as aulas e consultar os horários são parte da escolha de um estúdio. O site da Dobra reúne essas informações e oferece um contato para quem quer saber mais antes de ir.\n\n💬 Se você manda fotos, horários e explicações em várias mensagens quando alguém pergunta pelas aulas, podemos reunir essa apresentação no site. 📩 Me chama no direct.\n\n#WebDesign #Pilates #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "dobra-02-01",
+          "layout": "notebook",
+          "title": "Seu estúdio,\nna primeira tela.",
+          "label": "Home desktop",
+          "screen": "home-wide",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-02-02",
+          "layout": "screen",
+          "title": "Fotografia,\ntexto e detalhe.",
+          "label": "Composição da abertura",
+          "screen": "home-wide",
+          "theme": "lilac"
+        },
+        {
+          "id": "dobra-02-03",
+          "layout": "responsive",
+          "title": "Desktop e\nmobile, juntos.",
+          "label": "Design responsivo",
+          "screen": "home-wide",
+          "phone": "home-phone",
+          "theme": "paper"
+        },
+        {
+          "id": "dobra-02-04",
+          "layout": "photo-grid",
+          "title": "Uma presença\ncom a sua marca.",
+          "label": "Direção de arte",
+          "image": "orientacao",
+          "detail": "detalhe",
+          "theme": "lilac"
+        }
+      ]
+    },
+    {
+      "id": "dobra-03",
+      "title": "Apresentar as aulas",
+      "theme": "paper",
+      "caption": "A Dobra oferece pilates em aparelhos e aulas no solo. Cada modalidade tem uma apresentação no site, para que a pessoa conheça as opções e possa pedir ajuda se ainda não souber qual escolher.\n\n❓ Me conte quais dúvidas aparecem sobre as modalidades do seu estúdio. 💻 Podemos explicar essas diferenças no site para quem ainda não sabe qual aula escolher.\n\n#WebDesign #Pilates #Branding",
+      "slides": [
+        {
+          "id": "dobra-03-01",
+          "layout": "editorial-phone",
+          "title": "Mostre como\né a sua aula.",
+          "label": "Páginas das modalidades",
+          "image": "solo",
+          "phone": "aparelhos-phone",
+          "theme": "paper"
+        },
+        {
+          "id": "dobra-03-02",
+          "layout": "screen",
+          "title": "Dois formatos,\numa identidade.",
+          "label": "Apresentação das aulas",
+          "screen": "aulas-wide",
+          "theme": "lilac"
+        },
+        {
+          "id": "dobra-03-03",
+          "layout": "pair",
+          "title": "Pilates no solo\nou nos aparelhos.",
+          "label": "Aparelhos e solo",
+          "phone": "aparelhos-phone",
+          "phone2": "solo-phone",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-03-04",
+          "layout": "photo-grid",
+          "title": "Um espaço\npara conhecer.",
+          "label": "Conteúdo e fotografia",
+          "image": "sala-solo",
+          "detail": "materiais",
+          "theme": "paper"
+        }
+      ]
+    },
+    {
+      "id": "dobra-04",
+      "title": "Um horário na rotina",
+      "theme": "lilac",
+      "caption": "Encontrar um horário que caiba na semana faz parte da procura por uma aula. Na Dobra, o visitante consulta a grade pelo site e indica o horário de sua preferência ao pedir contato.\n\n🗓️ Responder sobre horários ocupa boa parte das mensagens do estúdio? Me chama para colocar a grade num lugar fácil de consultar. 💬\n\n#WebDesign #Pilates #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "dobra-04-01",
+          "layout": "screen",
+          "title": "Um horário\nna sua rotina.",
+          "label": "Grade semanal",
+          "screen": "grade-wide",
+          "theme": "lilac"
+        },
+        {
+          "id": "dobra-04-02",
+          "layout": "screen",
+          "title": "Filtros para\nencontrar.",
+          "label": "Dia, período e modalidade",
+          "screen": "grade-filtrada-wide",
+          "theme": "paper"
+        },
+        {
+          "id": "dobra-04-03",
+          "layout": "pair",
+          "title": "A semana,\ntambém no celular.",
+          "label": "Consulta de horários",
+          "phone": "grade-phone",
+          "phone2": "grade-filtrada-phone",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-04-04",
+          "layout": "side",
+          "title": "Outro horário?\nVocê pode\nconversar.",
+          "label": "Estado sem resultados",
+          "phone": "grade-vazia-phone",
+          "theme": "lilac"
+        }
+      ]
+    },
+    {
+      "id": "dobra-05",
+      "title": "Conhecer a primeira aula",
+      "theme": "peach",
+      "caption": "Quem ainda não faz pilates pode ter dúvidas sobre a primeira aula. O site da Dobra dedica uma página a essa visita, com informações sobre a prática e o espaço do estúdio.\n\n🔎 Se você responde às mesmas perguntas de quem nunca fez pilates, podemos reunir essas orientações no site. 💬 Me conte o que seus novos alunos costumam perguntar.\n\n#WebDesign #Pilates #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "dobra-05-01",
+          "layout": "photo-grid",
+          "title": "Primeira aula,\nprimeiro contato.",
+          "label": "Experiência de chegada",
+          "image": "encontro",
+          "detail": "detalhe",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-05-02",
+          "layout": "screen",
+          "title": "Antes da\nprimeira aula.",
+          "label": "Página da primeira aula",
+          "screen": "primeira-wide",
+          "theme": "paper"
+        },
+        {
+          "id": "dobra-05-03",
+          "layout": "journey",
+          "title": "Veja como\né a aula.",
+          "label": "Percurso da primeira visita",
+          "theme": "plum"
+        },
+        {
+          "id": "dobra-05-04",
+          "layout": "side",
+          "title": "As perguntas\ntambém fazem\nparte.",
+          "label": "Dúvidas antes da visita",
+          "phone": "duvidas-phone",
+          "theme": "lilac"
+        }
+      ]
+    },
+    {
+      "id": "dobra-06",
+      "title": "Aulas e horários pelo celular",
+      "theme": "plum",
+      "caption": "Na proposta do site da Dobra, a pessoa pode consultar as aulas pelo celular e pedir contato sobre a modalidade e o horário que prefere. O pedido reúne o interesse pela aula e a preferência de horário.\n\n📱 Os interessados chegam pelo Instagram e não encontram como consultar as aulas no celular? Vamos organizar essa apresentação; me manda uma mensagem. 📩\n\n#WebDesign #Pilates #IdentidadeVisual",
+      "slides": [
+        {
+          "id": "dobra-06-01",
+          "layout": "single",
+          "title": "Encontre seu horário\nde pilates.",
+          "label": "Solicitação no celular",
+          "phone": "contato-phone",
+          "theme": "plum"
+        },
+        {
+          "id": "dobra-06-02",
+          "layout": "pair",
+          "title": "Um site que\nacompanha você.",
+          "label": "Menu e navegação",
+          "phone": "menu-phone",
+          "phone2": "home-phone",
+          "theme": "paper"
+        },
+        {
+          "id": "dobra-06-03",
+          "layout": "side",
+          "title": "Confira\na sua\nescolha.",
+          "label": "Revisão da preferência",
+          "phone": "revisao-phone",
+          "theme": "peach"
+        },
+        {
+          "id": "dobra-06-04",
+          "layout": "side",
+          "title": "Seu pedido\nde aula,\nconferido.",
+          "label": "Conclusão demonstrativa",
+          "phone": "confirmacao-phone",
+          "theme": "lilac"
+        }
+      ]
+    }
+  ]
+}

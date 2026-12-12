@@ -1,0 +1,30 @@
+// Official D: preserve the approved PNG; A remains selectable for history.
+const brandParams=new URLSearchParams(location.search),brandVariant=['a','d'].includes(brandParams.get('logo'))?brandParams.get('logo'):'d',brandCapture=brandParams.has('captura');
+document.documentElement.dataset.logo=brandVariant;
+document.querySelectorAll('img[src^="assets/logo-a-"]').forEach(i=>{i.src=i.getAttribute('src').replace('logo-a-','logo-'+brandVariant+'-');});
+const brandIcon=document.querySelector('link[rel="icon"]');if(brandIcon)brandIcon.href='assets/logo-'+brandVariant+'-carvao.svg';
+document.querySelectorAll('a[href]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);if(u.origin===location.origin&&u.pathname.endsWith('.html')&&!/\/(revisao|mobile)\.html$/.test(u.pathname)){u.searchParams.set('logo',brandVariant);a.href=u.href;}});
+if(brandCapture)document.querySelectorAll('img').forEach(i=>i.loading='eager');
+const menu=document.querySelector('#menu-dialog'),menuButton=document.querySelector('.menu-button');
+if(menu&&menuButton){menuButton.addEventListener('click',()=>{menu.showModal();menuButton.setAttribute('aria-expanded','true');});menu.addEventListener('close',()=>menuButton.setAttribute('aria-expanded','false'));menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.close()));}
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{const filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let count=0;document.querySelectorAll('[data-category]').forEach(card=>{card.hidden=filter!=='all'&&card.dataset.category!==filter;if(!card.hidden)count++;});document.querySelectorAll('.projects,.portfolio-grid').forEach(g=>g.classList.toggle('is-filtered',filter!=='all'));const status=document.querySelector('.filter-status');if(status)status.textContent=`${count} projeto${count===1?'':'s'} conceitua${count===1?'l':'is'}`;}));
+const form=document.querySelector('#project-form');
+if(form){
+ const field=name=>form.elements.namedItem(name),emailGroup=document.querySelector('#field-email'),phoneGroup=document.querySelector('#field-telefone'),confirmation=document.querySelector('#form-confirmation');
+ const messages={nome:'Informe seu nome.',email:'Informe um e-mail válido para retorno.',telefone:'Informe um WhatsApp com DDD.',cidade:'Informe a cidade do imóvel.',servico:'Selecione o serviço que você procura.',descricao:'Conte um pouco sobre o que você imagina.',area:'Informe uma área maior que zero, em metros quadrados.'};
+ function clearError(name){const input=field(name),error=document.querySelector('#error-'+name);if(input&&input.setAttribute)input.removeAttribute('aria-invalid');if(error)error.textContent='';}
+ function contactMethod(){const whats=field('retorno').value==='whatsapp';emailGroup.hidden=whats;phoneGroup.hidden=!whats;field('email').required=!whats;field('email').disabled=whats;field('telefone').required=whats;field('telefone').disabled=!whats;clearError('email');clearError('telefone');}
+ form.querySelectorAll('[name=retorno]').forEach(r=>r.addEventListener('change',contactMethod));contactMethod();
+ const service=new URLSearchParams(location.search).get('servico');if(['casas','interiores','reforma'].includes(service))field('servico').value=service;
+ function validate(name){const input=field(name);if(!input||input.disabled)return true;let valid=input.checkValidity();if(input.required&&!input.value.trim())valid=false;if(name==='telefone'&&!input.disabled&&input.value.replace(/\D/g,'').length<10)valid=false;input.setAttribute('aria-invalid',String(!valid));const error=document.querySelector('#error-'+name);if(error)error.textContent=valid?'':messages[name];return valid;}
+ const names=['nome','email','telefone','cidade','servico','descricao','area'];
+ for(const name of names){const input=field(name);input.addEventListener('input',()=>{if(input.getAttribute('aria-invalid')==='true')validate(name);});input.addEventListener('blur',()=>{if(input.value||input.getAttribute('aria-invalid')==='true')validate(name);});}
+ form.addEventListener('submit',e=>{e.preventDefault();let firstInvalid=null;for(const name of names)if(!validate(name)&&!firstInvalid)firstInvalid=field(name);if(firstInvalid){document.querySelector('#form-status').textContent='Confira os campos indicados para continuar.';firstInvalid.focus();return;}
+  document.querySelector('#form-status').textContent='';const whats=field('retorno').value==='whatsapp';const rows=[['Nome',field('nome').value],['Retorno',whats?'WhatsApp: '+field('telefone').value:'E-mail: '+field('email').value],['Cidade',field('cidade').value],['Serviço',field('servico').selectedOptions[0].textContent],['O que você imagina',field('descricao').value]];if(field('area').value)rows.push(['Área aproximada',field('area').value+' m²']);if(field('prazo').value)rows.push(['Quando pretende começar',field('prazo').value]);const summary=document.querySelector('#request-summary');summary.replaceChildren();for(const [term,content] of rows){const group=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=term;dd.textContent=content;group.append(dt,dd);summary.append(group);}form.hidden=true;confirmation.hidden=false;confirmation.tabIndex=-1;confirmation.focus();confirmation.scrollIntoView({behavior:'instant',block:'start'});
+ });
+ document.querySelector('#edit-request').addEventListener('click',()=>{confirmation.hidden=true;form.hidden=false;field('nome').focus();});
+ document.querySelector('#new-request').addEventListener('click',()=>{form.reset();for(const name of names)clearError(name);contactMethod();confirmation.hidden=true;form.hidden=false;field('nome').focus();});
+}
+
+Promise.all([...document.images].filter(i=>brandCapture||i.loading!=='lazy'||i.complete).map(i=>i.decode().catch(()=>{}))).then(()=>document.fonts.ready).then(()=>{document.documentElement.dataset.siteReady='true';});

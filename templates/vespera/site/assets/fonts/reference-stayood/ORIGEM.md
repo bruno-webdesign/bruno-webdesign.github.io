@@ -1,0 +1,1 @@
+Recursos observados em https://stayood.com/ e exportados pelo navegador integrado; origens no manifesto de preflight. Greed Condensed: licença de publicação não verificada, uso apenas na revisão local. Public Sans: família aberta; incluir licença correspondente antes de publicar. Recursos isolados, sem propagação aos planos ou autorização de produção.
