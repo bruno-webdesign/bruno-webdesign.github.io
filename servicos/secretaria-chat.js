@@ -30,7 +30,7 @@
     send.disabled = true;
     input.value = '';
     showMessage(question, true);
-    const waiting = showMessage('Consultando os serviços…');
+    const waiting = showMessage('Estou conferindo…');
     const messages = [...conversation, { role: 'user', content: question }].slice(-8);
     try {
       const response = await fetch(endpoint, {
@@ -43,7 +43,7 @@
       waiting.textContent = answer;
       conversation.splice(0, conversation.length, ...messages, { role: 'assistant', content: answer.slice(0, 1200) });
     } catch {
-      waiting.textContent = 'O chat está indisponível agora. Você pode tentar de novo ou falar com o Bruno pelo botão de contato da página.';
+      waiting.textContent = 'Não consegui responder agora. Você pode tentar de novo ou falar comigo pelo botão de contato da página.';
       if (!input.value) input.value = question;
     } finally {
       send.disabled = false;
