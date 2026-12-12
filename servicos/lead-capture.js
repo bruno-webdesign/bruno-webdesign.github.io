@@ -21,8 +21,8 @@
   function mountWidget(){
     if(!ready||!document.querySelector('#contact-dialog').open||widgetId!==null||!window.turnstile)return;
     widgetId=window.turnstile.render(widget,{sitekey:config.siteKey,action:'lead',theme:'light',size:'flexible',
-      callback:value=>{token=value;status.hidden=true;},'expired-callback':()=>{token='';},
-      'error-callback':()=>{token='';say('Não foi possível verificar o formulário. Tente novamente ou continue pelo WhatsApp.',true);allowFallback();}});
+      callback:value=>{token=value;if(!saved)status.hidden=true;},'expired-callback':()=>{token='';},
+      'error-callback':()=>{token='';if(!saved){say('Não foi possível verificar o formulário. Tente novamente ou continue pelo WhatsApp.',true);allowFallback();}}});
   }
   new MutationObserver(mountWidget).observe(document.querySelector('#contact-dialog'),{attributes:true,attributeFilter:['open']});
   fallback.addEventListener('click',event=>{if(valid()){fallback.href=link.href;}else event.preventDefault();});
