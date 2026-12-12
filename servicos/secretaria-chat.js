@@ -6,6 +6,7 @@
   const endpoint = 'https://bruno-webdesign-catalogo.bruniversamente.workers.dev/api/chat';
   const log = dialog.querySelector('.secretaria-chat-log');
   const greeting = log.firstElementChild;
+  const suggestions = log.querySelector('.secretaria-chat-suggestions');
   const status = dialog.querySelector('.secretaria-chat-status');
   const form = dialog.querySelector('form');
   const input = form.elements.question;
@@ -42,11 +43,20 @@
   dialog.querySelector('.secretaria-chat-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => trigger.focus());
 
+  suggestions?.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button || send.disabled) return;
+    input.value = button.textContent.trim();
+    form.requestSubmit();
+    if (event.detail === 0) input.focus({ preventScroll: true });
+  });
+
   form.addEventListener('submit', async event => {
     event.preventDefault();
     const question = input.value.trim();
     if (!question || send.disabled) return;
     send.disabled = true;
+    suggestions?.setAttribute('hidden', '');
     input.value = '';
     appendMessage(newMessage(question, true));
     const waiting = showTyping();
