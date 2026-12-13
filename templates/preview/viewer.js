@@ -136,6 +136,10 @@ async function start() {
   const response = await fetch(new URL('templates.json', import.meta.url));
   if (!response.ok) throw new Error('Catálogo indisponível');
   const templates = await response.json();
+  if (!Object.hasOwn(templates, slug) && location.hostname === '127.0.0.1' && location.port === '8776') {
+    const local = await fetch('templates-local.json');
+    if (local.ok) Object.assign(templates, await local.json());
+  }
   if (!Object.hasOwn(templates, slug)) {
     status.textContent = 'Escolha um template no catálogo para ver a prévia.';
     return;

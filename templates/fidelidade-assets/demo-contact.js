@@ -21,15 +21,18 @@ Object.assign(feedback.style, {
 });
 
 let hideTimer;
+const contactMessages = new Map([
+  ['map', 'Localização demonstrativa.'],
+  ['order', 'Pedido demonstrativo. Nenhuma mensagem foi enviada.'],
+]);
 
-function showContactFeedback(link) {
+export function showContactFeedback(trigger) {
   clearTimeout(hideTimer);
   if (feedback.showPopover && feedback.matches(':popover-open')) feedback.hidePopover();
-  const context = link.closest('dialog[open]') || document.body;
+  const context = trigger.closest('dialog[open]') || document.body;
   context.append(feedback);
-  feedback.textContent = link.dataset.demoContact === 'order'
-    ? 'Pedido demonstrativo. Nenhuma mensagem foi enviada.'
-    : 'Contato demonstrativo. Nenhuma mensagem foi enviada.';
+  feedback.textContent = contactMessages.get(trigger.dataset.demoContact)
+    ?? 'Contato demonstrativo. Nenhuma mensagem foi enviada.';
   feedback.hidden = false;
   feedback.showPopover?.();
   hideTimer = setTimeout(() => {

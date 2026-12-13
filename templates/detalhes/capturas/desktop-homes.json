@@ -412,5 +412,100 @@
         "height": 682
       }
     ]
+  },
+  "ginga": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 773
+      }
+    ]
+  },
+  "veio": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 800
+      },
+      {
+        "file": "07.webp",
+        "height": 800
+      },
+      {
+        "file": "08.webp",
+        "height": 800
+      },
+      {
+        "file": "09.webp",
+        "height": 70
+      }
+    ]
+  },
+  "lume": {
+    "width": 1440,
+    "frames": [
+      {
+        "file": "01.webp",
+        "height": 800
+      },
+      {
+        "file": "02.webp",
+        "height": 800
+      },
+      {
+        "file": "03.webp",
+        "height": 800
+      },
+      {
+        "file": "04.webp",
+        "height": 800
+      },
+      {
+        "file": "05.webp",
+        "height": 800
+      },
+      {
+        "file": "06.webp",
+        "height": 293
+      }
+    ]
   }
 }

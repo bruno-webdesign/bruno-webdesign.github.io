@@ -1,0 +1,1 @@
+CSS passivo e quatro SharpGrotesk observados na Dance Base em16/11/2026. URLs não-fontes, SVGs de marca e fonte FontAwesome removidos. Fontes disponíveis localmente não equivalem a licença de publicação. Origem/hashes brutos em preflight/recursos-manifesto.json. Sem JavaScript remoto ou runtime comercial.

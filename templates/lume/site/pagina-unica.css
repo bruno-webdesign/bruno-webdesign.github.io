@@ -1,0 +1,208 @@
+[data-single-page="lume"] {
+  --single-surface-bg: #f7f5f1;
+  --single-surface-ink: #a83d25;
+  --lume-accent: #e04c26;
+}
+
+[data-single-page="lume"] dialog.single-dialog[data-single-surface="window"] {
+  --single-reading-window-height: 700px;
+  width: min(970px, calc(100% - 32px));
+  height: min(var(--single-reading-window-height), calc(100dvh - 32px));
+}
+
+[data-single-page="lume"] .single-dialog[data-single-surface="drawer"] {
+  border-inline-start: 1px solid #b87360;
+}
+
+[data-single-page="lume"] dialog[data-single-switching],
+[data-single-page="lume"] dialog[data-single-switching]::backdrop {
+  transition: none;
+}
+
+[data-single-page="lume"] .single-dialog-header h2 {
+  font-family: "Untitled Sans Test", Arial, sans-serif;
+  font-weight: 400;
+  color: var(--lume-accent);
+}
+
+.lume-dialog-close[data-single-close] {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+
+.lume-dialog-close[data-single-close]:is(:hover, :focus-visible) {
+  background: var(--lume-accent);
+  color: var(--single-surface-bg);
+}
+
+.lume-dialog-close[data-single-back] {
+  font-size: 0;
+}
+
+.lume-dialog-close[data-single-back]::before,
+.lume-dialog-close[data-single-back]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+}
+
+.lume-dialog-close[data-single-back]::before {
+  left: 50%;
+  width: 15px;
+  height: 1px;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+
+.lume-dialog-close[data-single-back]::after {
+  left: 30%;
+  width: 8px;
+  height: 8px;
+  border-block-end: 1px solid currentColor;
+  border-inline-start: 1px solid currentColor;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+[data-single-page="lume"] .single-dialog-body {
+  scrollbar-color: #76544a transparent;
+  scrollbar-width: thin;
+  overflow-wrap: anywhere;
+}
+
+[data-single-page="lume"] .lume-single-project .single-photo-stage {
+  height: min(49dvh, 490px);
+  padding-inline: 50px;
+}
+
+.lume-single-project .single-photo-stage button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.lume-single-project .single-photo-stage button:is(:hover, :focus-visible) {
+  background: rgb(224 76 38 / 10%);
+}
+
+.lume-single-project .single-photo-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  width: min(100%, 480px);
+  margin-inline: auto;
+  gap: 6px;
+}
+
+.lume-single-project .single-photo-thumbnails button {
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+}
+
+.lume-single-project .single-dialog-body > details {
+  margin-block-start: 20px;
+  border-block: 1px solid rgb(168 61 37 / 30%);
+}
+
+.lume-single-project details summary {
+  padding: 10px 0;
+}
+
+.lume-single-project .lume-project-credits {
+  margin-block: 8px 16px;
+}
+
+.lume-single-project .lume-related {
+  padding: 24px 0 0;
+}
+
+.lume-single-project .lume-related-track {
+  min-width: 0;
+}
+
+.lume-single-biography {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(18px, 4vw, 42px);
+}
+
+.lume-biography-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.lume-biography-copy :is(.biography__text, .biography__text-clients) {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.lume-biography-copy .clients-title {
+  margin: 20px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgb(168 61 37 / 30%);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.lume-biography-copy .biography__text-clients {
+  font-style: italic;
+}
+
+.lume-single-contact .lume-consult-form {
+  margin-top: 16px;
+}
+
+.lume-single-contact .lume-summary[hidden],
+.lume-single-contact .lume-consult-form[hidden] {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  [data-single-page="lume"] dialog.single-dialog[data-single-surface="window"] {
+    width: calc(100% - 24px);
+  }
+
+  [data-single-page="lume"] .lume-single-project .single-photo-stage {
+    height: min(72vw, 46dvh);
+    padding: 0 34px;
+  }
+
+  [data-single-page="lume"] .lume-single-project .single-photo-stage [data-single-slide] {
+    top: 50%;
+    bottom: auto;
+    width: 32px;
+    transform: translateY(-50%);
+  }
+
+  [data-single-page="lume"] .lume-single-project .single-photo-stage [data-single-slide="-1"] { left: 0; }
+  [data-single-page="lume"] .lume-single-project .single-photo-stage [data-single-slide="1"] { right: 0; }
+
+  .lume-single-project .single-photo-thumbnails {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .lume-single-biography {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lume-biography-portrait {
+    max-height: 42dvh;
+    object-position: center 32%;
+  }
+}

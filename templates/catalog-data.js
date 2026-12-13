@@ -1,4 +1,31 @@
 export const brandDetails = {
+  ginga: {
+    name: "Ginga", logo: "media/ginga/favicon.svg", areas: ["Dança", "Escolas", "Atividades físicas"],
+    description: "Apresente as modalidades, os professores e o espaço da escola. Os alunos podem filtrar as turmas por dia, modalidade e nível e preparar uma consulta com o horário escolhido.",
+    features: [
+      "Grade de aulas com filtros por dia, modalidade e nível",
+      "Fichas das modalidades e perfis da equipe",
+      "Galeria do espaço e formulário de consulta com a turma selecionada",
+    ],
+  },
+  veio: {
+    name: "Veio", logo: "media/veio/favicon.svg", areas: ["Marcenaria", "Interiores", "Móveis sob medida"],
+    description: "Mostre os ambientes que você projeta, explique como trabalha e ajude o cliente a organizar as informações para pedir um orçamento.",
+    features: [
+      "Fichas de cozinhas, despensas, banheiros e armários",
+      "Galeria de ambientes com fotos inteiras e miniaturas",
+      "Formulário de consulta com campos para ambiente, medidas e prazo",
+    ],
+  },
+  lume: {
+    name: "Lume", logo: "media/lume/favicon.svg", areas: ["Fotografia", "Filme", "Direção criativa"],
+    description: "Reúna retratos, editoriais e filmes em um portfólio com filtros. Mostre um ensaio em detalhe e receba as informações para preparar uma produção.",
+    features: [
+      "Portfólio com filtros para retratos, editoriais e filmes",
+      "Galeria de ensaio com fotos inteiras e ficha técnica",
+      "Clipping, biografia e formulário para preparar um briefing",
+    ],
+  },
   "nove-patios": {
     name: "Nove Pátios", logo: "media/nove-patios/logo-d-carvao.svg", areas: ["Arquitetura", "Design", "Fotografia", "Arte"],
     description: "Mostre cada projeto de arquitetura ou interiores em uma página própria, com fotos grandes e espaço para explicar as decisões de projeto. Se você trabalha com fotografia ou arte, use esse formato para apresentar ensaios ou séries.",
@@ -92,15 +119,15 @@ export const brandDetails = {
 };
 
 export const featuredCategories = [
-  { id: 'arquitetura', name: 'Arquitetura & hospedagem', projects: ['nove-patios', 'vespera'],
+  { id: 'arquitetura', name: 'Arquitetura & hospedagem', projects: ['nove-patios', 'vespera', 'veio'],
     previews: ['nove-patios-home', 'nove-patios-estudio', 'vespera-home'] },
-  { id: 'saude', name: 'Sa\u00fade & bem-estar', projects: ['alva', 'dobra'],
+  { id: 'saude', name: 'Sa\u00fade & bem-estar', projects: ['alva', 'dobra', 'ginga'],
     previews: ['alva-clinica', 'dobra-aulas', 'alva-tratamentos'] },
   { id: 'beleza', name: 'Beleza & cuidados', projects: ['matiz'],
     previews: ['matiz-servicos', 'matiz-home', 'matiz-cabelos'] },
   { id: 'alimentacao', name: 'Gastronomia', projects: ['taco-da-rua', 'miga'],
     previews: ['miga-doces', 'taco-cozinha', 'taco-cardapio'] },
-  { id: 'comercio-servicos', name: 'Com\u00e9rcio & servi\u00e7os', projects: ['dito', 'haste', 'pingo'],
+  { id: 'comercio-servicos', name: 'Com\u00e9rcio & servi\u00e7os', projects: ['dito', 'haste', 'pingo', 'lume'],
     previews: ['dito-home', 'haste-home', 'pingo-espaco'] },
 ];
 

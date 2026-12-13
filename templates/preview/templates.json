@@ -828,5 +828,169 @@
         "group": ""
       }
     ]
+  },
+  "ginga": {
+    "name": "Ginga",
+    "root": "/templates/ginga/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início"
+      },
+      {
+        "file": "aulas.html",
+        "name": "Aulas e horários"
+      },
+      {
+        "file": "modalidades.html",
+        "name": "Modalidades"
+      },
+      {
+        "file": "urbanas.html",
+        "name": "Danças urbanas",
+        "group": "Modalidades"
+      },
+      {
+        "file": "contemporaneo.html",
+        "name": "Contemporâneo",
+        "group": "Modalidades"
+      },
+      {
+        "file": "ballet-adulto.html",
+        "name": "Ballet adulto",
+        "group": "Modalidades"
+      },
+      {
+        "file": "escola.html",
+        "name": "A escola"
+      },
+      {
+        "file": "equipe.html",
+        "name": "Nossos professores",
+        "group": "A escola"
+      },
+      {
+        "file": "conselho.html",
+        "name": "Nossos bastidores",
+        "group": "A escola"
+      },
+      {
+        "file": "espaco.html",
+        "name": "Nosso espaço",
+        "group": "A escola"
+      },
+      {
+        "file": "primeira-aula.html",
+        "name": "Sua primeira aula"
+      },
+      {
+        "file": "opcoes-e-valores.html",
+        "name": "Opções e valores"
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato"
+      }
+    ]
+  },
+  "veio": {
+    "name": "Veio",
+    "root": "/templates/veio/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Início"
+      },
+      {
+        "file": "sobre.html",
+        "name": "Sobre"
+      },
+      {
+        "file": "servicos.html",
+        "name": "Serviços"
+      },
+      {
+        "file": "cozinhas.html",
+        "name": "Cozinhas",
+        "group": "Serviços"
+      },
+      {
+        "file": "despensas.html",
+        "name": "Despensas",
+        "group": "Serviços"
+      },
+      {
+        "file": "banheiros.html",
+        "name": "Banheiros",
+        "group": "Serviços"
+      },
+      {
+        "file": "armarios.html",
+        "name": "Armários",
+        "group": "Serviços"
+      },
+      {
+        "file": "galeria.html",
+        "name": "Galeria"
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato"
+      }
+    ]
+  },
+  "lume": {
+    "name": "Lume",
+    "root": "/templates/lume/site/",
+    "home": "index.html",
+    "pages": [
+      {
+        "file": "index.html",
+        "name": "Portfólio"
+      },
+      {
+        "file": "novidades.html",
+        "name": "Clipping"
+      },
+      {
+        "file": "estudio.html",
+        "name": "Biografia"
+      },
+      {
+        "file": "contato.html",
+        "name": "Contato"
+      },
+      {
+        "file": "luz-de-janela.html",
+        "name": "Luz de janela",
+        "group": "Projetos"
+      },
+      {
+        "file": "cor-em-cena.html",
+        "name": "Cor em cena",
+        "group": "Projetos"
+      },
+      {
+        "file": "fora-de-casa.html",
+        "name": "Fora de casa",
+        "group": "Projetos"
+      },
+      {
+        "file": "quando-a-luz-muda.html",
+        "name": "Quando a luz muda",
+        "group": "Projetos"
+      },
+      {
+        "file": "rua-agora.html",
+        "name": "Rua, agora",
+        "group": "Projetos"
+      },
+      {
+        "file": "galeria-e-loja.html",
+        "name": "Galeria e loja"
+      }
+    ]
   }
 }
